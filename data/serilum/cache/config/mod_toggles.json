@@ -1,0 +1,10 @@
+{
+	"justmobheads": {
+		"collective_list": true,
+		"mod_config": true
+	},
+	"justplayerheads": {
+		"collective_list": true,
+		"mod_config": true
+	}
+}

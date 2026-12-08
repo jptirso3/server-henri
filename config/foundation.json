@@ -1,0 +1,11 @@
+{
+  "infoTooltips": {
+    "enableImprovedTooltips": true,
+    "enableRarityColors": true,
+    "showItemInfo": true,
+    "showArmorSetInfo": true,
+    "enableAttributeIcons": true,
+    "showBlockNotices": true,
+    "showTutorials": true
+  }
+}

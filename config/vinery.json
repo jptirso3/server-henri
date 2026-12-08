@@ -1,0 +1,103 @@
+{
+  "blocks": {
+    "totalFermentationTime": 6000,
+    "maxFluidLevel": 100,
+    "maxFluidIncrease": 25,
+    "applePressMashingTime": 600,
+    "applePressFermentationTime": 800,
+    "cherryGrowthChance": 40,
+    "appleGrowthChance": 40,
+    "grapeGrowthChance": 50,
+    "grapeGrowthMultiplier": 1.0,
+    "enableGrapevineLeaves": true,
+    "grapevinePotStomps": 12,
+    "grapevinePotHeavyArmorBonus": 10,
+    "enableGrapevinePotSplash": true
+  },
+  "wine": {
+    "enableWineAging": true,
+    "ageOnlyInStorage": false,
+    "cellarAgingMultiplier": 1.5,
+    "daysPerYear": 24,
+    "yearsPerEffectLevel": 6,
+    "maxLevel": 5,
+    "durationPerYear": 200,
+    "maxDuration": 15000,
+    "effects": [
+      "vinery:apple_cider|minecraft:strength|0|1800",
+      "vinery:apple_wine|minecraft:resistance|0|1800",
+      "vinery:mead|minecraft:haste|0|1800",
+      "vinery:glowing_wine|minecraft:glowing|0|1800",
+      "vinery:solaris_wine|minecraft:health_boost|0|1800",
+      "vinery:kelp_cider|vinery:water_walker|0|1800",
+      "vinery:eiswein|vinery:frosty_armor|0|1800",
+      "vinery:aegis_wine|vinery:armor_effect|0|1800",
+      "vinery:villagers_fright|minecraft:bad_omen|0|1800",
+      "vinery:clark_wine|vinery:double_jump|0|1800",
+      "vinery:jellie_wine|vinery:jellie|0|1800",
+      "vinery:noir_wine|minecraft:jump_boost|0|1800",
+      "vinery:red_wine|minecraft:slow_falling|0|1800",
+      "vinery:strad_wine|minecraft:night_vision|0|1800",
+      "vinery:cherry_wine|minecraft:invisibility|0|1800",
+      "vinery:cristel_wine|minecraft:water_breathing|0|1800",
+      "vinery:lilitu_wine|vinery:party_effect|0|1800",
+      "vinery:jo_special_mixture|vinery:climbing_effect|0|1800",
+      "vinery:bolvar_wine|vinery:lava_walker|0|1800",
+      "vinery:magnetic_wine|vinery:magnet|0|1800",
+      "vinery:stal_wine|vinery:health_effect|0|1800",
+      "vinery:chenet_wine|vinery:climbing_effect|0|1800",
+      "vinery:bottle_mojang_noir|vinery:experience_effect|0|1800",
+      "vinery:chorus_wine|vinery:teleport|0|10",
+      "vinery:creepers_crush|vinery:creeper_effect|0|100",
+      "vinery:mellohi_wine|minecraft:instant_health|0|1"
+    ]
+  },
+  "wanderingTrader": {
+    "spawnChance": 50,
+    "spawnWithMules": true,
+    "spawnDelay": 48000
+  },
+  "villagerTrades": {
+    "level1Trades": [
+      "vinery:red_grape|buy|15|1|4|5",
+      "vinery:white_grape|buy|15|1|4|5",
+      "vinery:red_grape_seeds|sell|2|1|1|5",
+      "vinery:white_grape_seeds|sell|2|1|1|5"
+    ],
+    "level2Trades": [
+      "vinery:wine_bottle|sell|1|1|4|7",
+      "vinery:cherry|buy|12|1|4|6",
+      "vinery:apple_mash|sell|1|1|4|6"
+    ],
+    "level3Trades": [
+      "vinery:white_grape_bag|sell|7|1|2|10",
+      "vinery:red_grape_bag|sell|7|1|2|10",
+      "vinery:cherry_bag|sell|7|1|2|10",
+      "vinery:apple_bag|sell|7|1|2|10"
+    ],
+    "level4Trades": [
+      "vinery:window|sell|12|1|2|10",
+      "vinery:dark_cherry_beam|sell|6|4|2|10",
+      "vinery:grapevine_pot|sell|6|1|2|10",
+      "vinery:taiga_grape_seeds_red|sell|2|1|2|5",
+      "vinery:taiga_grape_seeds_white|sell|2|1|2|5"
+    ],
+    "level5Trades": [
+      "vinery:wine_box|sell|10|1|2|10",
+      "vinery:lilitu_wine|sell|4|1|2|10",
+      "vinery:winemaker_apron|sell|18|1|1|15",
+      "vinery:straw_hat|sell|12|1|1|12"
+    ]
+  },
+  "infoTooltips": {
+    "needStrawHat": false,
+    "showGrapevinePotInfo": true,
+    "showStorageInfo": true
+  },
+  "effects": {
+    "completionistBannerEffect": {
+      "bannerGiveEffect": true,
+      "bannerShowTooltip": true
+    }
+  }
+}
