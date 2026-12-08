@@ -225,3 +225,75 @@
 [19:06:40] [main/ERROR]: No data fixer registered for hatdisplay
 [19:06:40] [main/INFO]: Loaded 293 hat entries from simplehats.json
 [19:06:40] [main/INFO]: Generated 294 hat items from hat entries.
+[19:06:40] [main/ERROR]: No data fixer registered for 
+[19:06:40] [main/ERROR]: No data fixer registered for vinery:mule
+[19:06:40] [main/ERROR]: No data fixer registered for vinery:wandering_winemaker
+[19:06:40] [main/INFO]: [voicechat] Compatibility version 20
+[19:06:40] [main/INFO]: [voicechat] Loading plugins
+[19:06:40] [main/INFO]: [voicechat] Loaded 0 plugin(s)
+[19:06:40] [main/INFO]: [voicechat] Initializing plugins
+[19:06:40] [main/INFO]: [voicechat] Initialized 0 plugin(s)
+[19:06:41] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[19:06:43] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/unobtainium as it is missing following references: #c:unobtainium (from bettertrims), #c:storage_blocks/unobtainium (from bettertrims)
+[19:06:43] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/manganese as it is missing following references: #c:ingots/manganese (from bettertrims), #c:storage_blocks/manganese (from bettertrims)
+[19:06:43] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/mythril as it is missing following references: #c:ingots/mythril (from bettertrims), #c:storage_blocks/mythril (from bettertrims)
+[19:06:43] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/kyber as it is missing following references: #c:ingots/kyber (from bettertrims), #c:storage_blocks/kyber (from bettertrims)
+[19:06:43] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/hallowed as it is missing following references: #c:ingots/hallowed (from bettertrims), #c:storage_blocks/hallowed (from bettertrims)
+[19:06:43] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/steel as it is missing following references: #c:ingots/steel (from bettertrims), #c:storage_blocks/steel (from bettertrims)
+[19:06:43] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/stormyx as it is missing following references: #c:ingots/stormyx (from bettertrims), #c:storage_blocks/stormyx (from bettertrims)
+[19:06:43] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/orichalcum as it is missing following references: #c:ingots/orichalcum (from bettertrims), #c:storage_blocks/orichalcum (from bettertrims)
+[19:06:43] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/silver as it is missing following references: #c:ingots/silver (from bettertrims), #c:storage_blocks/silver (from bettertrims)
+[19:06:43] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/runite as it is missing following references: #c:ingots/runite (from bettertrims), #c:storage_blocks/runite (from bettertrims)
+[19:06:43] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/celestium as it is missing following references: #c:ingots/celestium (from bettertrims), #c:storage_blocks/celestium (from bettertrims)
+[19:06:43] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/osmium as it is missing following references: #c:ingots/osmium (from bettertrims), #c:storage_blocks/osmium (from bettertrims)
+[19:06:43] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/banglum as it is missing following references: #c:ingots/banglum (from bettertrims), #c:storage_blocks/banglum (from bettertrims)
+[19:06:43] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/palladium as it is missing following references: #c:ingots/palladium (from bettertrims), #c:storage_blocks/palladium (from bettertrims)
+[19:06:43] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/prometheum as it is missing following references: #c:ingots/prometheum (from bettertrims), #c:storage_blocks/prometheum (from bettertrims)
+[19:06:43] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/tin as it is missing following references: #c:ingots/tin (from bettertrims), #c:storage_blocks/tin (from bettertrims)
+[19:06:43] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/starrite as it is missing following references: #c:starrite (from bettertrims), #c:storage_blocks/starrite (from bettertrims)
+[19:06:43] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/star_platinum as it is missing following references: #c:star_platinum (from bettertrims), #c:storage_blocks/star_platinum (from bettertrims)
+[19:06:43] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/carmot as it is missing following references: #c:ingots/carmot (from bettertrims), #c:storage_blocks/carmot (from bettertrims)
+[19:06:43] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/platinum as it is missing following references: #c:ingots/platinum (from bettertrims), #c:storage_blocks/platinum (from bettertrims)
+[19:06:43] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/midas_gold as it is missing following references: #c:ingots/midas_gold (from bettertrims), #c:storage_blocks/midas_gold (from bettertrims)
+[19:06:43] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/quadrillum as it is missing following references: #c:ingots/quadrillum (from bettertrims), #c:storage_blocks/quadrillum (from bettertrims)
+[19:06:43] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/durasteel as it is missing following references: #c:ingots/durasteel (from bettertrims), #c:storage_blocks/durasteel (from bettertrims)
+[19:06:43] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/metallurgium as it is missing following references: #c:ingots/metallurgium (from bettertrims), #c:storage_blocks/metallurgium (from bettertrims)
+[19:06:43] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/adamantite as it is missing following references: #c:ingots/adamantite (from bettertrims), #c:storage_blocks/adamantite (from bettertrims)
+[19:06:43] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/bronze as it is missing following references: #c:ingots/bronze (from bettertrims), #c:storage_blocks/bronze (from bettertrims)
+[19:06:43] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/aquarium as it is missing following references: #c:ingots/aquarium (from bettertrims), #c:storage_blocks/aquarium (from bettertrims)
+[19:06:43] [main/INFO]: Loaded 3004 recipes
+[19:06:44] [main/INFO]: Loaded 2443 advancements
+[19:06:44] [main/WARN]: Initial datapack load took 2.665 s
+[19:06:44] [main/INFO]: Applied 403 biome modifications to 63 of 68 new biomes in 21.40 ms
+[19:06:44] [Server thread/INFO]: Starting minecraft server version 1.21.1
+[19:06:44] [Server thread/INFO]: Loading properties
+[19:06:44] [Server thread/INFO]: Default game type: SURVIVAL
+[19:06:44] [Server thread/INFO]: Generating keypair
+[19:06:44] [Server thread/INFO]: Starting Minecraft server on *:25565
+[19:06:44] [Server thread/INFO]: Using epoll channel type
+[19:06:44] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[19:06:44] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[19:06:44] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[19:06:44] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[19:06:44] [Server thread/INFO]: Preparing level "world"
+[19:06:44] [Server thread/INFO]: Changing watch distance to 10
+[19:06:44] [Server thread/INFO]: Changing watch distance to 10
+[19:06:44] [Server thread/INFO]: Changing watch distance to 10
+[19:06:44] [Server thread/INFO]: Changing watch distance to 10
+[19:06:44] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[19:06:44] [Server thread/WARN]: Method overwrite conflict for removeIf in modernfix-common.mixins.json:bugfix.paper_chunk_patches.SortedArraySetMixin from mod modernfix, previously written by net.caffeinemc.mods.lithium.mixin.collections.chunk_tickets.SortedArraySetMixin. Skipping method.
+[19:06:45] [Server thread/INFO]: [STDOUT]: [ScalableLux] Lighting scaling is disabled (due to low parallelism in the settings)
+[19:06:45] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[19:06:45] [Worker-Main-2/INFO]: Preparing spawn area: 61%
+[19:06:45] [Server thread/INFO]: Time elapsed: 602 ms
+[19:06:45] [Server thread/INFO]: Done (1.002s)! For help, type "help"
+[19:06:45] [Server thread/WARN]: Dedicated server took 19.025 seconds to load
+[19:06:45] [Server thread/WARN]: [voicechat] Running in offline mode - Voice chat encryption is not secure!
+[19:06:45] [VoiceChatServerThread/INFO]: [voicechat] Voice chat server started at port 24454
+[19:06:45] [Server thread/INFO]: [STDOUT]: Lithium Cached BlockState Flags are disabled!
+[19:08:34] [Server thread/INFO]: Henri_Sama[/127.126.175.102:53867] logged in with entity id 30 at (143.64811148220852, 63.0, 154.57250936356982)
+[19:08:34] [Server thread/INFO]: Sending server config values to client
+[19:08:34] [Server thread/INFO]: Henri_Sama joined the game
+[19:08:35] [Server thread/INFO]: Receiving client config
+[19:08:35] [Server thread/INFO]: [voicechat] Received secret request of Henri_Sama (20)
+[19:08:35] [Server thread/INFO]: [voicechat] Sent secret to Henri_Sama

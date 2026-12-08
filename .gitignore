@@ -1,0 +1,51 @@
+
+# ==========================================
+# Minecraft - Logs e arquivos temporários
+# ==========================================
+
+logs/
+crash-reports/
+*.log
+*.log.*
+*.tmp
+*.bak
+*.pid
+
+# Bloqueio temporário dos mundos
+**/session.lock
+
+# Backups locais (não os mundos principais)
+/backups/
+
+# ==========================================
+# Cache e dependências regeneráveis
+# ==========================================
+
+/libraries/
+/cache/
+
+# ==========================================
+# Informações locais e credenciais
+# ==========================================
+
+.env
+.env.*
+!.env.example
+
+# Credenciais locais do Playit
+playit.toml
+
+# ==========================================
+# Sistema operacional
+# ==========================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# Editores
+# ==========================================
+
+.vscode/
+.idea/
