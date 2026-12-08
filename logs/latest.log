@@ -362,3 +362,27 @@
 [23:08:36] [Server thread/INFO]: Henri_Sama has made the advancement [Isn't It Iron Pick]
 [23:17:56] [Server thread/INFO]: Akira42752 has reached the goal [Heads Will Roll]
 [23:21:17] [Server thread/INFO]: Henri_Sama was slain by Enderman
+[23:30:04] [Server thread/INFO]: Henri_Sama lost connection: Disconnected
+[23:30:04] [Server thread/INFO]: Henri_Sama left the game
+[23:30:04] [Server thread/INFO]: [voicechat] Disconnecting client Henri_Sama
+[23:31:11] [Server thread/INFO]: [Not Secure] [Server] F Henri_Sama
+[23:31:19] [Server thread/INFO]: [Not Secure] <Akira42752> mata ele pfv
+[23:31:33] [Server thread/INFO]: [Not Secure] [Server] pq?? ele ja n morreu?
+[23:31:46] [Server thread/INFO]: [Not Secure] <Akira42752> quando vc ver ele
+[23:31:55] [Server thread/INFO]: [Not Secure] [Server] askkaskaksaksk tadinho
+[23:32:00] [Server thread/INFO]: [Not Secure] [Server] o que ele fez??
+[23:32:01] [Server thread/INFO]: [Not Secure] <Akira42752> tadinho nada
+[23:32:21] [Server thread/INFO]: [Not Secure] <Akira42752> da nem vontade de contar
+[23:35:36] [Server thread/INFO]: Stopping the server
+[23:35:36] [Server thread/INFO]: Stopping server
+[23:35:36] [Server thread/INFO]: Saving players
+[23:35:36] [Server thread/INFO]: Saving worlds
+[23:35:36] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[23:35:36] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[23:35:36] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/deeperdarker:otherside
+[23:35:36] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[23:35:36] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[23:35:36] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[23:35:36] [Server thread/INFO]: ThreadedAnvilChunkStorage (otherside): All chunks are saved
+[23:35:36] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[23:35:36] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
