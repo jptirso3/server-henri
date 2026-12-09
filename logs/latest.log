@@ -309,3 +309,19 @@
 [00:38:30] [Server thread/INFO]: Expected whitespace to end one argument, but found trailing data
 [00:38:30] [Server thread/INFO]: ... ~ ~ 1 0.5/give Akira42752 iron_pickaxe 1<--[HERE]
 [00:39:01] [Server thread/INFO]: Gave 1 [Iron Pickaxe] to Akira42752
+[00:44:39] [Server thread/INFO]: Akira42752 has made the advancement [Cherry Picker]
+[00:56:20] [Server thread/INFO]: Akira42752 lost connection: Disconnected
+[00:56:20] [Server thread/INFO]: Akira42752 left the game
+[00:56:20] [Server thread/INFO]: [voicechat] Disconnecting client Akira42752
+[00:56:25] [Server thread/INFO]: Akira42752[/127.26.202.93:50707] logged in with entity id 8132 at (33.37148423650759, 63.0, 124.30000001192093)
+[00:56:25] [Server thread/INFO]: Sending server config values to client
+[00:56:25] [Server thread/INFO]: Akira42752 joined the game
+[00:56:25] [Server thread/INFO]: [voicechat] Received secret request of Akira42752 (20)
+[00:56:25] [Server thread/INFO]: [voicechat] Sent secret to Akira42752
+[00:56:25] [Server thread/INFO]: Receiving client config
+[00:59:13] [Server thread/INFO]: PlayitProbe[/127.43.136.195:37657] logged in with entity id 8635 at (-4.5, 78.0, -9.5)
+[00:59:13] [Server thread/INFO]: Sending server config values to client
+[00:59:13] [Server thread/INFO]: PlayitProbe joined the game
+[00:59:33] [Server thread/INFO]: PlayitProbe lost connection: Disconnected
+[00:59:33] [Server thread/INFO]: PlayitProbe left the game
+[00:59:33] [Server thread/INFO]: [voicechat] Disconnecting client PlayitProbe
