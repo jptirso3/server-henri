@@ -3650,6 +3650,7 @@
   },
   "bakery:main/get_everything": {
     "criteria": {
+      "bakery:baguette": "2026-12-09 19:47:45 +0000",
       "bakery:chocolate_tart": "2026-12-09 19:42:00 +0000",
       "bakery:bun": "2026-12-09 19:42:14 +0000",
       "bakery:linzer_tart": "2026-12-09 19:42:36 +0000"
@@ -3676,6 +3677,7 @@
   },
   "bakery:main/get_all_baked_goods": {
     "criteria": {
+      "bakery:baguette": "2026-12-09 19:47:45 +0000",
       "bakery:chocolate_tart": "2026-12-09 19:42:00 +0000",
       "bakery:bun": "2026-12-09 19:42:14 +0000",
       "bakery:linzer_tart": "2026-12-09 19:42:36 +0000"
@@ -3757,6 +3759,12 @@
   "minecraft:recipes/decorations/scaffolding": {
     "criteria": {
       "has_bamboo": "2026-12-09 19:30:19 +0000"
+    },
+    "done": true
+  },
+  "bakery:recipes/bread_basket": {
+    "criteria": {
+      "has_tray": "2026-12-09 19:47:46 +0000"
     },
     "done": true
   },

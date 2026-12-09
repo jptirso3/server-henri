@@ -452,3 +452,9 @@
 [19:40:10] [Server thread/WARN]: Tried to load a block entity for block Block{bakery:toast_block}[animated=false,facing=east,stack=3] but failed at location class_2338{x=7077, y=67, z=872}
 [19:40:10] [Server thread/WARN]: Tried to load a block entity for block Block{bakery:kitchen_sink}[facing=north,filled=false,half=upper] but failed at location class_2338{x=7084, y=67, z=871}
 [19:42:23] [Server thread/INFO]: Henri_Sama has made the advancement [Yeast of your worries, doughn't worry, be happy!]
+[19:47:49] [Server thread/INFO]: Henri_Sama lost connection: Disconnected
+[19:47:49] [Server thread/INFO]: Henri_Sama left the game
+[19:47:49] [Server thread/INFO]: [voicechat] Disconnecting client Henri_Sama
+[19:48:06] [Server thread/INFO]: Akira42752 lost connection: Disconnected
+[19:48:06] [Server thread/INFO]: Akira42752 left the game
+[19:48:06] [Server thread/INFO]: [voicechat] Disconnecting client Akira42752
