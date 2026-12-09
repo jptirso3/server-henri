@@ -1194,10 +1194,12 @@
   },
   "minecraft:adventure/kill_all_mobs": {
     "criteria": {
+      "minecraft:pillager": "2026-12-09 15:50:31 +0000",
       "minecraft:skeleton": "2026-12-08 22:02:46 +0000",
       "minecraft:enderman": "2026-12-08 23:11:15 +0000",
       "minecraft:spider": "2026-12-08 21:38:35 +0000",
-      "minecraft:zombie": "2026-12-08 22:02:15 +0000"
+      "minecraft:zombie": "2026-12-08 22:02:15 +0000",
+      "minecraft:creeper": "2026-12-09 15:50:46 +0000"
     },
     "done": false
   },
@@ -3451,51 +3453,21 @@
     },
     "done": true
   },
-  "farmersdelight:recipes/food/grilled_salmon": {
-    "criteria": {
-      "has_salmon": "2026-12-09 14:29:19 +0000"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/cooking/fish_stew": {
-    "criteria": {
-      "has_any_ingredient": "2026-12-09 14:29:19 +0000"
-    },
-    "done": true
-  },
   "farm_and_charm:main/place_stove": {
     "criteria": {
       "stove": "2026-12-09 14:14:31 +0000"
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/polished_diorite": {
+  "bakery:main/place_stove": {
     "criteria": {
-      "has_diorite": "2026-12-09 14:31:56 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/diorite_slab": {
-    "criteria": {
-      "has_diorite": "2026-12-09 14:31:56 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/food/cooked_salmon": {
-    "criteria": {
-      "has_salmon": "2026-12-09 14:29:19 +0000"
+      "stove": "2026-12-09 14:14:31 +0000"
     },
     "done": true
   },
   "minecraft:recipes/transportation/spruce_chest_boat": {
     "criteria": {
       "has_boat": "2026-12-09 14:28:04 +0000"
-    },
-    "done": true
-  },
-  "bakery:main/place_stove": {
-    "criteria": {
-      "stove": "2026-12-09 14:14:31 +0000"
     },
     "done": true
   },
@@ -3517,12 +3489,6 @@
     },
     "done": true
   },
-  "minecraft:recipes/decorations/diorite_wall": {
-    "criteria": {
-      "has_diorite": "2026-12-09 14:31:56 +0000"
-    },
-    "done": true
-  },
   "minecraft:recipes/transportation/oak_chest_boat": {
     "criteria": {
       "has_boat": "2026-12-09 14:28:04 +0000"
@@ -3541,12 +3507,6 @@
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/polished_diorite_stairs_from_diorite_stonecutting": {
-    "criteria": {
-      "has_diorite": "2026-12-09 14:31:56 +0000"
-    },
-    "done": true
-  },
   "minecraft:recipes/transportation/dark_oak_chest_boat": {
     "criteria": {
       "has_boat": "2026-12-09 14:28:04 +0000"
@@ -3556,18 +3516,6 @@
   "deeperdarker:recipes/transportation/bloom_chest_boat": {
     "criteria": {
       "has_boat": "2026-12-09 14:28:04 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/food/cooked_salmon_from_smoking": {
-    "criteria": {
-      "has_salmon": "2026-12-09 14:29:19 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/diorite_stairs_from_diorite_stonecutting": {
-    "criteria": {
-      "has_diorite": "2026-12-09 14:31:56 +0000"
     },
     "done": true
   },
@@ -3583,15 +3531,69 @@
     },
     "done": true
   },
-  "minecraft:recipes/decorations/diorite_wall_from_diorite_stonecutting": {
+  "farmersdelight:recipes/food/grilled_salmon": {
     "criteria": {
-      "has_diorite": "2026-12-09 14:31:56 +0000"
+      "has_salmon": "2026-12-09 14:29:19 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/fish_stew": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-09 14:29:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_salmon": {
+    "criteria": {
+      "has_salmon": "2026-12-09 14:29:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_salmon_from_smoking": {
+    "criteria": {
+      "has_salmon": "2026-12-09 14:29:19 +0000"
     },
     "done": true
   },
   "minecraft:recipes/food/cooked_salmon_from_campfire_cooking": {
     "criteria": {
       "has_salmon": "2026-12-09 14:29:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_diorite": {
+    "criteria": {
+      "has_diorite": "2026-12-09 14:31:56 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/diorite_slab": {
+    "criteria": {
+      "has_diorite": "2026-12-09 14:31:56 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/diorite_wall": {
+    "criteria": {
+      "has_diorite": "2026-12-09 14:31:56 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_diorite_stairs_from_diorite_stonecutting": {
+    "criteria": {
+      "has_diorite": "2026-12-09 14:31:56 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/diorite_stairs_from_diorite_stonecutting": {
+    "criteria": {
+      "has_diorite": "2026-12-09 14:31:56 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/diorite_wall_from_diorite_stonecutting": {
+    "criteria": {
+      "has_diorite": "2026-12-09 14:31:56 +0000"
     },
     "done": true
   },
@@ -3622,6 +3624,30 @@
   "minecraft:recipes/building_blocks/diorite_stairs": {
     "criteria": {
       "has_diorite": "2026-12-09 14:31:56 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/voluntary_exile": {
+    "criteria": {
+      "voluntary_exile": "2026-12-09 15:50:31 +0000"
+    },
+    "done": true
+  },
+  "vinery:recipes/wine_press": {
+    "criteria": {
+      "has_iron_trapdoor": "2026-12-09 15:58:07 +0000"
+    },
+    "done": true
+  },
+  "vinery:main/juice_it_up": {
+    "criteria": {
+      "grapevine_pot": "2026-12-09 15:54:34 +0000"
+    },
+    "done": true
+  },
+  "vinery:main/the_first_press": {
+    "criteria": {
+      "apple_press": "2026-12-09 15:58:37 +0000"
     },
     "done": true
   },
