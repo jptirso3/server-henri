@@ -345,3 +345,21 @@ java.io.EOFException: Unexpected end of ZLIB input stream
 [14:31:09] [Server thread/INFO]: [Not Secure] <Henri_Sama> foi
 [14:32:03] [Server thread/INFO]: [Not Secure] [Server] vou desligar agr n
 [14:32:27] [Server thread/INFO]: [Not Secure] <Henri_Sama> melhor, que eu já coloco o mod
+[14:35:02] [Server thread/INFO]: Henri_Sama lost connection: Disconnected
+[14:35:02] [Server thread/INFO]: Henri_Sama left the game
+[14:35:02] [Server thread/INFO]: [voicechat] Disconnecting client Henri_Sama
+[14:35:33] [Server thread/INFO]: Stopping the server
+[14:35:33] [Server thread/INFO]: Stopping server
+[14:35:33] [Server thread/INFO]: Saving players
+[14:35:33] [Server thread/INFO]: Akira42752 lost connection: Server closed
+[14:35:33] [Server thread/INFO]: Akira42752 left the game
+[14:35:33] [Server thread/INFO]: Saving worlds
+[14:35:33] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[14:35:33] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[14:35:33] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[14:35:33] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/deeperdarker:otherside
+[14:35:33] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[14:35:33] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[14:35:33] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[14:35:33] [Server thread/INFO]: ThreadedAnvilChunkStorage (otherside): All chunks are saved
+[14:35:33] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
