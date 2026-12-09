@@ -21,18 +21,22 @@
     "criteria": {
       "minecraft:flower_forest": "2026-12-08 21:01:33 +0000",
       "minecraft:beach": "2026-12-08 00:09:22 +0000",
+      "minecraft:dark_forest": "2026-12-09 19:36:09 +0000",
       "minecraft:forest": "2026-12-08 19:16:43 +0000",
       "minecraft:mangrove_swamp": "2026-12-08 21:58:53 +0000",
       "minecraft:sparse_jungle": "2026-12-08 19:58:03 +0000",
+      "minecraft:deep_ocean": "2026-12-09 19:36:24 +0000",
       "minecraft:river": "2026-12-08 00:06:45 +0000",
       "minecraft:lukewarm_ocean": "2026-12-08 19:56:13 +0000",
       "minecraft:ocean": "2026-12-08 00:34:12 +0000",
+      "minecraft:jungle": "2026-12-09 19:29:11 +0000",
       "minecraft:sunflower_plains": "2026-12-08 00:18:34 +0000",
       "minecraft:swamp": "2026-12-08 21:40:39 +0000",
       "minecraft:windswept_hills": "2026-12-07 23:31:26 +0000",
       "minecraft:savanna": "2026-12-07 23:38:37 +0000",
       "minecraft:windswept_savanna": "2026-12-08 19:52:03 +0000",
-      "minecraft:plains": "2026-12-07 23:33:00 +0000"
+      "minecraft:plains": "2026-12-07 23:33:00 +0000",
+      "minecraft:deep_lukewarm_ocean": "2026-12-09 19:38:02 +0000"
     },
     "done": false
   },
@@ -638,6 +642,7 @@
       "mutton": "2026-12-07 23:51:18 +0000",
       "apple": "2026-12-08 21:30:04 +0000",
       "bread": "2026-12-08 00:13:49 +0000",
+      "cooked_mutton": "2026-12-09 19:32:59 +0000",
       "cooked_cod": "2026-12-08 21:56:00 +0000",
       "cooked_beef": "2026-12-08 22:58:07 +0000",
       "beef": "2026-12-08 22:08:19 +0000",
@@ -3448,6 +3453,316 @@
   "minecraft:recipes/misc/light_gray_dye_from_oxeye_daisy": {
     "criteria": {
       "has_oxeye_daisy": "2026-12-09 17:48:51 +0000"
+    },
+    "done": true
+  },
+  "vinery:recipes/dark_cherry_stairs": {
+    "criteria": {
+      "has_cherry_planks": "2026-12-09 18:46:33 +0000"
+    },
+    "done": true
+  },
+  "vinery:recipes/dark_cherry_door": {
+    "criteria": {
+      "has_cherry_planks": "2026-12-09 18:46:33 +0000"
+    },
+    "done": true
+  },
+  "vinery:recipes/dark_cherry_button": {
+    "criteria": {
+      "has_cherry_planks": "2026-12-09 18:46:33 +0000"
+    },
+    "done": true
+  },
+  "vinery:recipes/dark_cherry_trapdoor": {
+    "criteria": {
+      "has_cherry_planks": "2026-12-09 18:46:33 +0000"
+    },
+    "done": true
+  },
+  "vinery:recipes/dark_cherry_slab": {
+    "criteria": {
+      "has_cherry_planks": "2026-12-09 18:46:33 +0000"
+    },
+    "done": true
+  },
+  "vinery:recipes/dark_cherry_floorboard": {
+    "criteria": {
+      "has_cherry_wood": "2026-12-09 18:46:33 +0000"
+    },
+    "done": true
+  },
+  "vinery:recipes/dark_cherry_pressure_plate": {
+    "criteria": {
+      "has_cherry_planks": "2026-12-09 18:46:33 +0000"
+    },
+    "done": true
+  },
+  "vinery:main/juicy_success": {
+    "criteria": {
+      "have_any_juice": "2026-12-09 18:49:04 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:tropical_saplings": {
+    "criteria": {
+      "has_block.braziliandelight.lemon_sapling": "2026-12-09 19:11:22 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:root": {
+    "criteria": {
+      "has_block.braziliandelight.lemon_sapling": "2026-12-09 19:11:22 +0000"
+    },
+    "done": true
+  },
+  "farm_and_charm:recipes/lettuce_from_bag": {
+    "criteria": {
+      "has_item": "2026-12-09 19:12:23 +0000"
+    },
+    "done": true
+  },
+  "farm_and_charm:recipes/lettuce_bag": {
+    "criteria": {
+      "has_lettuce": "2026-12-09 19:13:42 +0000"
+    },
+    "done": true
+  },
+  "lootr:10loot": {
+    "criteria": {
+      "opened_10": "2026-12-09 19:14:01 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/misc/gold_nugget_from_smelting_knife": {
+    "criteria": {
+      "has_golden_knife": "2026-12-09 19:14:02 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/misc/gold_nugget_from_blasting_knife": {
+    "criteria": {
+      "has_golden_knife": "2026-12-09 19:14:02 +0000"
+    },
+    "done": true
+  },
+  "farm_and_charm:recipes/corn_from_bag": {
+    "criteria": {
+      "has_item": "2026-12-09 19:16:11 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/building_blocks/bean_pod_crate_from_materials": {
+    "criteria": {
+      "has_ingredients": "2026-12-09 19:17:06 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:beans_crop": {
+    "criteria": {
+      "has_item.braziliandelight.bean_pod": "2026-12-09 19:17:06 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/pink_dye_from_peony": {
+    "criteria": {
+      "has_peony": "2026-12-09 19:17:17 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/food/roasted_garlic_smelting": {
+    "criteria": {
+      "has_ingredients": "2026-12-09 19:25:17 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/melon_seeds": {
+    "criteria": {
+      "has_melon": "2026-12-09 19:29:34 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/melon_juice": {
+    "criteria": {
+      "has_melon_slice": "2026-12-09 19:29:34 +0000"
+    },
+    "done": true
+  },
+  "farm_and_charm:recipes/flour_bag": {
+    "criteria": {
+      "has_flour": "2026-12-09 19:41:55 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/blue_dye": {
+    "criteria": {
+      "has_lapis_lazuli": "2026-12-09 19:39:27 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/bookshelf": {
+    "criteria": {
+      "has_book": "2026-12-09 19:35:25 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/lapis_block": {
+    "criteria": {
+      "has_lapis_lazuli": "2026-12-09 19:39:27 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/melon_popsicle": {
+    "criteria": {
+      "has_melon": "2026-12-09 19:29:34 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:garlic_crop": {
+    "criteria": {
+      "has_item.braziliandelight.garlic_bulb": "2026-12-09 19:25:17 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/building_blocks/garlic_bulb_crate_from_materials": {
+    "criteria": {
+      "has_ingredients": "2026-12-09 19:25:17 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/lectern": {
+    "criteria": {
+      "has_book": "2026-12-09 19:35:25 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/food/roasted_garlic_smoking": {
+    "criteria": {
+      "has_ingredients": "2026-12-09 19:25:17 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/chiseled_bookshelf": {
+    "criteria": {
+      "has_book": "2026-12-09 19:35:25 +0000"
+    },
+    "done": true
+  },
+  "bakery:main/get_everything": {
+    "criteria": {
+      "bakery:chocolate_tart": "2026-12-09 19:42:00 +0000",
+      "bakery:bun": "2026-12-09 19:42:14 +0000",
+      "bakery:linzer_tart": "2026-12-09 19:42:36 +0000"
+    },
+    "done": false
+  },
+  "minecraft:recipes/misc/writable_book": {
+    "criteria": {
+      "has_book": "2026-12-09 19:35:25 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/coast_armor_trim_smithing_template_smithing_trim": {
+    "criteria": {
+      "has_smithing_trim_template": "2026-12-09 19:35:25 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/paper": {
+    "criteria": {
+      "has_reeds": "2026-12-09 19:33:15 +0000"
+    },
+    "done": true
+  },
+  "bakery:main/get_all_baked_goods": {
+    "criteria": {
+      "bakery:chocolate_tart": "2026-12-09 19:42:00 +0000",
+      "bakery:bun": "2026-12-09 19:42:14 +0000",
+      "bakery:linzer_tart": "2026-12-09 19:42:36 +0000"
+    },
+    "done": false
+  },
+  "minecraft:recipes/brewing/glistering_melon_slice": {
+    "criteria": {
+      "has_melon": "2026-12-09 19:29:34 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/roasted_mutton_chops": {
+    "criteria": {
+      "has_mutton": "2026-12-09 19:28:56 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/sugar_from_sugar_cane": {
+    "criteria": {
+      "has_sugar_cane": "2026-12-09 19:33:15 +0000"
+    },
+    "done": true
+  },
+  "farm_and_charm:main/cook_everything": {
+    "criteria": {
+      "farm_and_charm:yeast": "2026-12-09 19:42:23 +0000"
+    },
+    "done": false
+  },
+  "minecraft:recipes/misc/coast_armor_trim_smithing_template": {
+    "criteria": {
+      "has_coast_armor_trim_smithing_template": "2026-12-09 19:35:25 +0000"
+    },
+    "done": true
+  },
+  "bettertrims:root": {
+    "criteria": {
+      "inventory_changed": "2026-12-09 19:35:25 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/melon": {
+    "criteria": {
+      "has_melon": "2026-12-09 19:29:34 +0000"
+    },
+    "done": true
+  },
+  "bakery:main/get_yeast": {
+    "criteria": {
+      "get_yeast": "2026-12-09 19:42:23 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/shepherds_pie_block": {
+    "criteria": {
+      "has_cooked_mutton": "2026-12-09 19:28:56 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/mutton_wrap": {
+    "criteria": {
+      "has_mutton": "2026-12-09 19:28:56 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/stick_from_bamboo_item": {
+    "criteria": {
+      "has_bamboo": "2026-12-09 19:30:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/bamboo_block": {
+    "criteria": {
+      "has_bamboo": "2026-12-09 19:30:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/scaffolding": {
+    "criteria": {
+      "has_bamboo": "2026-12-09 19:30:19 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/food/roasted_garlic_campfire": {
+    "criteria": {
+      "has_ingredients": "2026-12-09 19:25:17 +0000"
     },
     "done": true
   },

@@ -407,3 +407,48 @@
 [18:34:47] [Server thread/INFO]: [voicechat] Received secret request of Henri_Sama (20)
 [18:34:47] [Server thread/INFO]: [voicechat] Sent secret to Henri_Sama
 [18:34:47] [Server thread/INFO]: Receiving client config
+[18:49:04] [Server thread/INFO]: Henri_Sama has made the advancement [Juicy Success]
+[18:51:32] [Server thread/INFO]: Henri_Sama fell from a high place
+[18:51:35] [Server thread/INFO]: Henri_Sama lost connection: Disconnected
+[18:51:35] [Server thread/INFO]: Henri_Sama left the game
+[18:51:35] [Server thread/INFO]: [voicechat] Disconnecting client Henri_Sama
+[18:52:17] [Server thread/INFO]: Henri_Sama[/127.126.175.102:46309] logged in with entity id 23003 at (83.5, 64.0, 3.5)
+[18:52:17] [Server thread/INFO]: Sending server config values to client
+[18:52:17] [Server thread/INFO]: Henri_Sama joined the game
+[18:52:17] [Server thread/INFO]: [voicechat] Received secret request of Henri_Sama (20)
+[18:52:17] [Server thread/INFO]: [voicechat] Sent secret to Henri_Sama
+[18:52:18] [Server thread/INFO]: Receiving client config
+[19:03:58] [Server thread/WARN]: Oak Boat (vehicle of Henri_Sama) moved too quickly! 10.237191413824007,0.0,-1.8329921973382426
+[19:03:58] [Server thread/WARN]: Oak Boat (vehicle of Henri_Sama) moved too quickly! 10.630929545065044,0.0,-1.9034918976886104
+[19:03:58] [Server thread/WARN]: Oak Boat (vehicle of Henri_Sama) moved too quickly! 11.024667676304773,0.0,-1.9739915980488973
+[19:03:58] [Server thread/WARN]: Oak Boat (vehicle of Henri_Sama) moved too quickly! 11.418405807543309,0.0,-2.0444912984180945
+[19:03:58] [Server thread/WARN]: Oak Boat (vehicle of Henri_Sama) moved too quickly! 11.812143938780821,0.0,-2.114990998795321
+[19:03:58] [Server thread/WARN]: Oak Boat (vehicle of Henri_Sama) moved too quickly! 12.205882070017367,0.0,-2.1854906991797804
+[19:03:58] [Server thread/WARN]: Oak Boat (vehicle of Henri_Sama) moved too quickly! 12.59962020125306,0.0,-2.2559903995707344
+[19:03:58] [Server thread/WARN]: Oak Boat (vehicle of Henri_Sama) moved too quickly! 12.993358332487958,0.0,-2.3264900999675433
+[19:03:58] [Server thread/WARN]: Oak Boat (vehicle of Henri_Sama) moved too quickly! 13.387096463722173,0.0,-2.3969898003696244
+[19:03:58] [Server thread/WARN]: Oak Boat (vehicle of Henri_Sama) moved too quickly! 13.780834594955763,0.0,-2.4674895007764377
+[19:03:58] [Server thread/WARN]: Oak Boat (vehicle of Henri_Sama) moved too quickly! 14.174572726188785,0.0,-2.5379892011875143
+[19:03:58] [Server thread/WARN]: Oak Boat (vehicle of Henri_Sama) moved too quickly! 14.568310857421295,0.0,-2.608488901602442
+[19:11:22] [Server thread/INFO]: Henri_Sama has made the advancement [Tropical Saplings]
+[19:11:22] [Server thread/INFO]: Henri_Sama has made the advancement [Brazilian Delight]
+[19:14:01] [Server thread/INFO]: Henri_Sama has made the advancement [Delightful Decade]
+[19:17:06] [Server thread/INFO]: Henri_Sama has made the advancement [Bean There, Done That!]
+[19:23:49] [Server thread/INFO]: Henri_Sama lost connection: Timed out
+[19:23:49] [Server thread/INFO]: Henri_Sama left the game
+[19:23:49] [Server thread/INFO]: [voicechat] Disconnecting client Henri_Sama
+[19:24:13] [Server thread/INFO]: Henri_Sama[/127.126.175.102:39331] logged in with entity id 39788 at (3432.106218652689, 63.0, 369.47352405516796)
+[19:24:13] [Server thread/INFO]: Sending server config values to client
+[19:24:13] [Server thread/INFO]: Henri_Sama joined the game
+[19:24:13] [Server thread/INFO]: [voicechat] Received secret request of Henri_Sama (20)
+[19:24:13] [Server thread/INFO]: [voicechat] Sent secret to Henri_Sama
+[19:24:13] [Server thread/INFO]: Receiving client config
+[19:25:17] [Server thread/INFO]: Henri_Sama has made the advancement [Bite Back!]
+[19:31:17] [Server thread/WARN]: Tried to load a block entity for block Block{bakery:kitchen_sink}[facing=north,filled=false,half=upper] but failed at location class_2338{x=4708, y=65, z=201}
+[19:31:17] [Server thread/WARN]: Tried to load a block entity for block Block{bakery:toast_block}[animated=false,facing=west,stack=3] but failed at location class_2338{x=4715, y=65, z=200}
+[19:31:17] [Server thread/WARN]: Tried to load a block entity for block Block{farm_and_charm:grandmothers_strawberry_cake_block}[animated=false,bites=0,facing=north] but failed at location class_2338{x=4713, y=65, z=200}
+[19:35:25] [Server thread/INFO]: Henri_Sama has made the advancement [Better Trims]
+[19:40:10] [Server thread/WARN]: Tried to load a block entity for block Block{farm_and_charm:grandmothers_strawberry_cake_block}[animated=false,bites=0,facing=south] but failed at location class_2338{x=7079, y=67, z=872}
+[19:40:10] [Server thread/WARN]: Tried to load a block entity for block Block{bakery:toast_block}[animated=false,facing=east,stack=3] but failed at location class_2338{x=7077, y=67, z=872}
+[19:40:10] [Server thread/WARN]: Tried to load a block entity for block Block{bakery:kitchen_sink}[facing=north,filled=false,half=upper] but failed at location class_2338{x=7084, y=67, z=871}
+[19:42:23] [Server thread/INFO]: Henri_Sama has made the advancement [Yeast of your worries, doughn't worry, be happy!]
