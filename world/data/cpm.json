@@ -2,7 +2,9 @@
   "__COMMENT1": "To apply this configuration to all newly generated worlds",
   "__COMMENT2": "please place this configuration file into your config directory",
   "__COMMENT3": "with the following name: cpm-server-default.json",
-  "skins": {},
+  "skins": {
+    "1d651340-3f9a-3ce8-b055-56be6a133443": {}
+  },
   "player_scaling": {
     "edd5133f-abf3-3b8d-ae01-24eb483bf5f1": {
       "mob_vis": 1.0,
