@@ -613,6 +613,7 @@
       "apple": "2026-12-08 20:46:01 +0000",
       "bread": "2026-12-08 23:11:40 +0000",
       "cooked_mutton": "2026-12-08 20:48:52 +0000",
+      "potato": "2026-12-09 00:21:35 +0000",
       "cooked_beef": "2026-12-08 21:43:13 +0000",
       "beef": "2026-12-08 22:19:21 +0000",
       "golden_carrot": "2026-12-08 23:22:47 +0000",
@@ -2483,6 +2484,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/bone_block": {
+    "criteria": {
+      "has_bone_meal": "2026-12-08 23:44:19 +0000"
+    },
+    "done": true
+  },
   "farm_and_charm:recipes/barley_ball": {
     "criteria": {
       "has_barley": "2026-12-08 23:53:09 +0000"
@@ -2495,9 +2502,105 @@
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/bone_block": {
+  "bakery:recipes/strawberry_chocolate": {
     "criteria": {
-      "has_bone_meal": "2026-12-08 23:44:19 +0000"
+      "has_strawberry": "2026-12-09 00:07:58 +0000"
+    },
+    "done": true
+  },
+  "farm_and_charm:recipes/strawberry_bag": {
+    "criteria": {
+      "has_strawberry": "2026-12-09 00:07:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/flower_banner_pattern": {
+    "criteria": {
+      "has_oxeye_daisy": "2026-12-09 00:08:22 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/light_gray_dye_from_azure_bluet": {
+    "criteria": {
+      "has_azure_bluet": "2026-12-09 00:08:22 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/light_gray_dye_from_oxeye_daisy": {
+    "criteria": {
+      "has_oxeye_daisy": "2026-12-09 00:08:22 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/coarse_dirt": {
+    "criteria": {
+      "has_gravel": "2026-12-09 00:16:58 +0000"
+    },
+    "done": true
+  },
+  "vinery:recipes/basket": {
+    "criteria": {
+      "has_wheat": "2026-12-09 00:21:29 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/baked_potato_from_campfire_cooking": {
+    "criteria": {
+      "has_potato": "2026-12-09 00:21:23 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/baked_potato": {
+    "criteria": {
+      "has_potato": "2026-12-09 00:21:23 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/bread": {
+    "criteria": {
+      "has_wheat": "2026-12-09 00:21:29 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/hay_block": {
+    "criteria": {
+      "has_wheat": "2026-12-09 00:21:29 +0000"
+    },
+    "done": true
+  },
+  "farm_and_charm:recipes/potato_bag": {
+    "criteria": {
+      "has_potato": "2026-12-09 00:21:23 +0000"
+    },
+    "done": true
+  },
+  "vinery:recipes/straw_hat": {
+    "criteria": {
+      "has_wheat": "2026-12-09 00:21:29 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/baked_potato_from_smoking": {
+    "criteria": {
+      "has_potato": "2026-12-09 00:21:23 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/building_blocks/potato_crate": {
+    "criteria": {
+      "has_potato": "2026-12-09 00:21:23 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/pie_crust": {
+    "criteria": {
+      "has_wheat": "2026-12-09 00:21:29 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/wheat_dough_from_egg": {
+    "criteria": {
+      "has_wheat": "2026-12-09 00:21:29 +0000"
     },
     "done": true
   },
