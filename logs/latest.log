@@ -325,3 +325,19 @@
 [00:59:33] [Server thread/INFO]: PlayitProbe lost connection: Disconnected
 [00:59:33] [Server thread/INFO]: PlayitProbe left the game
 [00:59:33] [Server thread/INFO]: [voicechat] Disconnecting client PlayitProbe
+[01:20:10] [Server thread/INFO]: Akira42752 lost connection: Disconnected
+[01:20:10] [Server thread/INFO]: Akira42752 left the game
+[01:20:10] [Server thread/INFO]: [voicechat] Disconnecting client Akira42752
+[01:20:39] [Server thread/INFO]: Stopping the server
+[01:20:39] [Server thread/INFO]: Stopping server
+[01:20:39] [Server thread/INFO]: Saving players
+[01:20:39] [Server thread/INFO]: Saving worlds
+[01:20:39] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[01:20:39] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[01:20:39] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[01:20:39] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/deeperdarker:otherside
+[01:20:39] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[01:20:39] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[01:20:39] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[01:20:39] [Server thread/INFO]: ThreadedAnvilChunkStorage (otherside): All chunks are saved
+[01:20:39] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
