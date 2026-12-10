@@ -27,6 +27,7 @@
       "minecraft:sunflower_plains": "2026-12-08 20:48:22 +0000",
       "minecraft:river": "2026-12-08 20:40:02 +0000",
       "minecraft:windswept_hills": "2026-12-08 20:36:03 +0000",
+      "minecraft:dripstone_caves": "2026-12-10 15:42:24 +0000",
       "minecraft:savanna": "2026-12-08 21:35:46 +0000",
       "minecraft:plains": "2026-12-08 20:36:16 +0000"
     },
@@ -3833,6 +3834,7 @@
   },
   "vinery:main/wine_somelier": {
     "criteria": {
+      "has_lilitu_wine": "2026-12-10 15:22:40 +0000",
       "has_cherry_wine": "2026-12-09 17:44:52 +0000"
     },
     "done": false
@@ -4341,9 +4343,57 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/chiseled_tuff_bricks_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-12-10 15:34:21 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/tuff_bricks_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-12-10 15:34:21 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_tuff_slab_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-12-10 15:34:21 +0000"
+    },
+    "done": true
+  },
   "farmersdelight:recipes/food/honey_cookie": {
     "criteria": {
       "has_honey_bottle": "2026-12-10 14:38:04 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/tuff_stairs": {
+    "criteria": {
+      "has_tuff": "2026-12-10 15:34:21 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/tuff_brick_wall_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-12-10 15:34:21 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/chiseled_tuff_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-12-10 15:34:21 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_tuff_stairs_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-12-10 15:34:21 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/tuff_brick_stairs_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-12-10 15:34:21 +0000"
     },
     "done": true
   },
@@ -4359,15 +4409,81 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/tuff_slab_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-12-10 15:34:21 +0000"
+    },
+    "done": true
+  },
   "minecraft:husbandry/safely_harvest_honey": {
     "criteria": {
       "safely_harvest_honey": "2026-12-10 14:38:04 +0000"
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/polished_tuff_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-12-10 15:34:21 +0000"
+    },
+    "done": true
+  },
+  "vinery:main/mashy_success": {
+    "criteria": {
+      "apple_mash": "2026-12-10 15:28:02 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/tuff_slab": {
+    "criteria": {
+      "has_tuff": "2026-12-10 15:34:21 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/tuff_brick_slab_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-12-10 15:34:21 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/polished_tuff_wall_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-12-10 15:34:21 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/tuff_wall": {
+    "criteria": {
+      "has_tuff": "2026-12-10 15:34:21 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/tuff_wall_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-12-10 15:34:21 +0000"
+    },
+    "done": true
+  },
+  "vinery:main/vintage_perfection": {
+    "criteria": {
+      "have_aged_wine": "2026-12-10 15:22:40 +0000"
+    },
+    "done": true
+  },
   "moredelight:recipes/food/toast_with_honey": {
     "criteria": {
       "has_honey_bottle": "2026-12-10 14:38:04 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/tuff_stairs_from_tuff_stonecutting": {
+    "criteria": {
+      "has_tuff": "2026-12-10 15:34:21 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/polished_tuff": {
+    "criteria": {
+      "has_tuff": "2026-12-10 15:34:21 +0000"
     },
     "done": true
   },
