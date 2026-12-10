@@ -375,3 +375,152 @@
 [14:13:06] [Server thread/INFO]: Receiving client config
 [14:15:41] [Worker-Main-7/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/48385, l='ServerLevel[world]', x=568.00, y=31.00, z=-522.00] as it would cause deadlock
 [14:15:41] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/48387, l='ServerLevel[world]', x=568.00, y=31.00, z=-522.00] as it would cause deadlock
+[14:30:46] [Worker-Main-11/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/49938, l='ServerLevel[world]', x=-113.00, y=31.00, z=-494.00] as it would cause deadlock
+[14:30:46] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/49940, l='ServerLevel[world]', x=-113.00, y=31.00, z=-494.00] as it would cause deadlock
+[14:32:00] [Server thread/INFO]: Akira42752[/127.26.202.93:57029] logged in with entity id 50041 at (3.699999988079071, 81.0, -87.30000001192093)
+[14:32:00] [Server thread/INFO]: Sending server config values to client
+[14:32:00] [Server thread/INFO]: Akira42752 joined the game
+[14:32:00] [Server thread/INFO]: [voicechat] Received secret request of Akira42752 (20)
+[14:32:00] [Server thread/INFO]: [voicechat] Sent secret to Akira42752
+[14:32:00] [Server thread/INFO]: Receiving client config
+[14:32:10] [Server thread/INFO]: Henri_Sama lost connection: Disconnected
+[14:32:10] [Server thread/INFO]: Henri_Sama left the game
+[14:32:10] [Server thread/INFO]: [voicechat] Disconnecting client Henri_Sama
+[14:32:34] [Server thread/INFO]: Henri_Sama[/127.126.175.102:57873] logged in with entity id 50390 at (28.565765508607086, 57.0, -403.4897676407473)
+[14:32:34] [Server thread/INFO]: Sending server config values to client
+[14:32:34] [Server thread/INFO]: Henri_Sama joined the game
+[14:32:34] [Server thread/INFO]: [voicechat] Received secret request of Henri_Sama (20)
+[14:32:34] [Server thread/INFO]: [voicechat] Sent secret to Henri_Sama
+[14:32:34] [Server thread/INFO]: Receiving client config
+[14:33:12] [Server thread/INFO]: JPTirso[/127.26.84.3:49537] logged in with entity id 50771 at (121.2713634573446, 63.0, 174.2412189954323)
+[14:33:12] [Server thread/INFO]: Sending server config values to client
+[14:33:12] [Server thread/INFO]: JPTirso joined the game
+[14:33:12] [Server thread/INFO]: [voicechat] Received secret request of JPTirso (20)
+[14:33:12] [Server thread/INFO]: [voicechat] Sent secret to JPTirso
+[14:33:12] [Server thread/INFO]: Receiving client config
+[14:33:25] [Server thread/INFO]: JPTirso has made the advancement [We Need to Go Deeper]
+[14:33:47] [Server thread/INFO]: [Not Secure] <JPTirso> 17, 63, 6
+[14:33:55] [Server thread/INFO]: [Not Secure] <Henri_Sama> muito obrigadoooooooooooooooooooooooooooooooooo
+[14:34:11] [Server thread/INFO]: [Not Secure] <JPTirso> o deus não ajusa né?skakskakskaskakskaks
+[14:34:28] [Server thread/INFO]: [Not Secure] <Henri_Sama> ele me odeia
+[14:35:27] [Server thread/INFO]: [Not Secure] <JPTirso> omgggggg
+[14:35:45] [Server thread/INFO]: [Not Secure] <Henri_Sama> oi
+[14:35:55] [Server thread/INFO]: [Not Secure] <JPTirso> o vento soprou, Monkase chegou
+[14:36:01] [Server thread/INFO]: [Not Secure] <Akira42752> deixa ai
+[14:36:10] [Server thread/INFO]: [Not Secure] <Akira42752> n era nem pra vc ter falado nada
+[14:36:15] [Server thread/INFO]: [Not Secure] <Akira42752> ele n tinha visto
+[14:36:22] [Server thread/INFO]: [Not Secure] <JPTirso> agora tu aparece??
+[14:36:35] [Server thread/INFO]: [Not Secure] <Akira42752> entrei pouco antes de vc
+[14:36:53] [Server thread/INFO]: [Not Secure] <Akira42752> o henri saiu tipo, 1 pico segundo dps que eu entrei ent n deve ter visto
+[14:36:57] [Server thread/INFO]: [Not Secure] <JPTirso> mas nem pra ajudar o henri
+[14:37:06] [Server thread/INFO]: [Not Secure] <Akira42752> eu tive que sair e fazer um bglh aq
+[14:37:06] [Worker-Main-12/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/52379, l='ServerLevel[world]', x=-215.00, y=31.00, z=-211.00] as it would cause deadlock
+[14:37:06] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/52382, l='ServerLevel[world]', x=-215.00, y=31.00, z=-211.00] as it would cause deadlock
+[14:37:06] [Worker-Main-12/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/52386, l='ServerLevel[world]', x=-215.00, y=31.00, z=-95.10] as it would cause deadlock
+[14:37:06] [Worker-Main-12/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/52389, l='ServerLevel[world]', x=-212.00, y=31.00, z=-95.10] as it would cause deadlock
+[14:37:06] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/52396, l='ServerLevel[world]', x=-215.00, y=31.00, z=-95.10] as it would cause deadlock
+[14:37:06] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/52398, l='ServerLevel[world]', x=-212.00, y=31.00, z=-95.10] as it would cause deadlock
+[14:38:00] [Worker-Main-11/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/52725, l='ServerLevel[world]', x=-198.00, y=31.00, z=-65.00] as it would cause deadlock
+[14:38:00] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/52728, l='ServerLevel[world]', x=-198.00, y=31.00, z=-65.00] as it would cause deadlock
+[14:38:04] [Server thread/INFO]: Akira42752 has made the advancement [Bee Our Guest]
+[14:38:14] [Server thread/INFO]: [Not Secure] <Akira42752> quer um vinho?
+[14:38:21] [Server thread/INFO]: [Not Secure] <JPTirso> conseguiu fzr o bglh no github?
+[14:38:27] [Server thread/INFO]: [Not Secure] <JPTirso> pra carai askakskaskakskaks
+[14:39:06] [Server thread/INFO]: [Not Secure] <Akira42752> um minuto que eu esqueci de plantar a uva certa
+[14:39:58] [Server thread/INFO]: [Not Secure] <JPTirso> ajuda o mendigo aqui
+[14:40:08] [Server thread/INFO]: [Not Secure] <Henri_Sama> q?
+[14:40:14] [Server thread/INFO]: [Not Secure] <JPTirso> só tenho suas uvas roubadas
+[14:40:23] [Server thread/INFO]: [Not Secure] <JPTirso> sou pobrinho gente
+[14:40:23] [Server thread/INFO]: [Not Secure] <Akira42752> acabou meus bifinho tmb
+[14:40:29] [Server thread/INFO]: [Not Secure] <JPTirso> powwww
+[14:40:34] [Server thread/INFO]: [Not Secure] <Akira42752> tmb to nas uvas
+[14:41:16] [Server thread/INFO]: JPTirso has made the advancement [The Noble Drop]
+[14:41:35] [Server thread/INFO]: [Not Secure] <Akira42752> da f5
+[14:41:42] [Server thread/INFO]: [Not Secure] <JPTirso> ta porra
+[14:41:49] [Server thread/INFO]: [Not Secure] <JPTirso> ksakskaskakskaskakskasksak
+[14:41:56] [Server thread/INFO]: [Not Secure] <Akira42752> vinho te deixa invisivel
+[14:42:02] [Server thread/INFO]: [Not Secure] <Akira42752> agr devolve a garrafa
+[14:42:02] [Server thread/INFO]: [Not Secure] <JPTirso> a pessoa fica beba e fica invisivel
+[14:45:49] [Server thread/INFO]: [Not Secure] <Henri_Sama> ACHEEIIIIIIIIII
+[14:45:57] [Server thread/INFO]: [Not Secure] <Akira42752> bastiao ou fortaleza?
+[14:46:33] [Server thread/INFO]: [Not Secure] <JPTirso> deus, passa uns bifinho ai
+[14:46:41] [Server thread/INFO]: [Not Secure] <JPTirso> não tive esse privilegio antes
+[14:46:42] [Server thread/INFO]: [Not Secure] <Akira42752> é tu desgraça
+[14:46:46] [Server thread/INFO]: [Not Secure] <JPTirso> nn
+[14:46:51] [Server thread/INFO]: [Not Secure] <JPTirso> tu que ta hospedando
+[14:46:53] [Server thread/INFO]: [Not Secure] <Akira42752> ah é
+[14:46:56] [Server thread/INFO]: [Not Secure] <Akira42752> n sei fazer isso
+[14:47:05] [Server thread/INFO]: [Not Secure] <Akira42752> ensina ai
+[14:47:46] [Server thread/INFO]: [Not Secure] <JPTirso> '/give JPTirso cooked_beef 64
+[14:47:55] [Server thread/INFO]: [Not Secure] <Henri_Sama> oii
+[14:48:05] [Server thread/INFO]: [Not Secure] <JPTirso> oiiiiii
+[14:48:14] [Server thread/INFO]: [Not Secure] <Akira42752> foi?
+[14:48:16] [Server thread/INFO]: [Not Secure] <Henri_Sama> consegue me ouvir?
+[14:48:30] [Server thread/INFO]: [Not Secure] <Henri_Sama> ativa para ouvir
+[14:48:32] [Server thread/INFO]: [Not Secure] <JPTirso> ainda n
+[14:48:53] [Server thread/INFO]: [Not Secure] <JPTirso> como ativa o som?
+[14:48:55] [Server thread/INFO]: [Not Secure] <Akira42752> ent acho que n vai
+[14:48:57] [Server thread/INFO]: [Not Secure] <Henri_Sama> v
+[14:49:00] [Server thread/INFO]: [Not Secure] <JPTirso> pourran
+[14:49:06] [Server thread/INFO]: [Not Secure] <JPTirso> deu que mensagem?
+[14:49:10] [Server thread/INFO]: [Not Secure] <Henri_Sama> clicka ver e liga para ouvir
+[14:49:14] [Server thread/INFO]: [Not Secure] <Akira42752> nada
+[14:49:18] [Server thread/INFO]: [Not Secure] <Henri_Sama> "v"
+[14:49:21] [Server thread/INFO]: [Not Secure] <Akira42752> eu teria que abrir outro terminal?
+[14:50:21] [Server thread/INFO]: [Not Secure] <Henri_Sama> entra no grupo
+[14:51:22] [Server thread/INFO]: [Not Secure] <JPTirso> aparentemente eu preciso conectar o voice
+[14:52:56] [Server thread/INFO]: JPTirso has made the advancement [Suit Up]
+[14:53:21] [Server thread/INFO]: [Not Secure] <Akira42752> pra mim to com simbolo de desconectado tmb
+[14:56:58] [Server thread/INFO]: [Not Secure] <JPTirso> alguem dormee
+[14:57:07] [Server thread/INFO]: [Not Secure] <Akira42752> tem q ser 2
+[14:57:14] [Server thread/INFO]: [Not Secure] <Akira42752> ou n
+[14:57:53] [Server thread/INFO]: [Not Secure] <JPTirso> henri, posso roubar uma mochila??
+[14:58:40] [Server thread/INFO]: [Not Secure] <Henri_Sama> pode pegar
+[14:58:53] [Server thread/INFO]: [Not Secure] <Henri_Sama> coloca as tralhas das mochila no bau
+[14:59:01] [Server thread/INFO]: [Not Secure] <Henri_Sama> menos a roxa
+[14:59:13] [Server thread/INFO]: [Not Secure] <Henri_Sama> uai
+[15:00:15] [Server thread/INFO]: [Not Secure] <Henri_Sama> vai ficar aqui painel solar
+[15:00:21] [Server thread/INFO]: [Not Secure] <Henri_Sama> precisa colocar o mod primeiro
+[15:00:29] [Server thread/INFO]: [Not Secure] <JPTirso> mas precisa ficar abaixo do piso normal?
+[15:00:37] [Server thread/INFO]: [Not Secure] <Henri_Sama> fica mais bonito
+[15:00:42] [Server thread/INFO]: [Not Secure] <JPTirso> pow ;-;
+[15:01:56] [Server thread/INFO]: [Not Secure] <Henri_Sama> fofo
+[15:02:06] [Server thread/INFO]: [Not Secure] <Henri_Sama> adorei o chapéu
+[15:02:09] [Server thread/INFO]: [Not Secure] <Henri_Sama> como faz?
+[15:02:11] [Server thread/INFO]: [Not Secure] <JPTirso> porque o henry parece uma gostosa?
+[15:02:26] [Server thread/INFO]: [Not Secure] <Henri_Sama> na minha frente?
+[15:02:28] [Server thread/INFO]: [Not Secure] <Akira42752> uma lã vermelha especificamente e 4 trigo
+[15:02:33] [Server thread/INFO]: [Not Secure] <JPTirso> sakjasjkajskajskajskajksjaksjka
+[15:02:34] [Server thread/INFO]: [Not Secure] <Henri_Sama> vlwww
+[15:02:37] [Server thread/INFO]: [Not Secure] <Akira42752> pq eu sou uma
+[15:02:55] [Server thread/INFO]: [Not Secure] <Henri_Sama> Henry
+[15:02:59] [Server thread/INFO]: [Not Secure] <Akira42752> ?
+[15:03:02] [Server thread/INFO]: [Not Secure] <Henri_Sama> mostra a farm de lã
+[15:03:07] [Server thread/INFO]: [Not Secure] <Henri_Sama> linha*
+[15:06:42] [Server thread/INFO]: [Not Secure] <Henri_Sama> tirso
+[15:06:47] [Server thread/INFO]: [Not Secure] <JPTirso> eu
+[15:06:52] [Server thread/INFO]: [Not Secure] <Henri_Sama> vem cá
+[15:07:35] [Server thread/INFO]: [Not Secure] <JPTirso> que aura da porra
+[15:07:47] [Server thread/INFO]: [Not Secure] <Henri_Sama> para fazer mochila
+[15:07:49] [Server thread/INFO]: [Not Secure] <Akira42752> vou fazer teu vinho henri
+[15:07:54] [Server thread/INFO]: [Not Secure] <JPTirso> ksakskaksakskakskask
+[15:07:55] [Server thread/INFO]: [Not Secure] <Henri_Sama> yooooooooooooooooooo
+[15:08:11] [Server thread/INFO]: [Not Secure] <Henri_Sama> posso dormir?
+[15:08:16] [Server thread/INFO]: [Not Secure] <JPTirso> uhumm
+[15:08:16] [Server thread/INFO]: [Not Secure] <Akira42752> sim
+[15:08:31] [Server thread/INFO]: [Not Secure] <Henri_Sama> falta alguén
+[15:08:36] [Server thread/INFO]: [Not Secure] <Henri_Sama> alguém*
+[15:10:48] [Server thread/INFO]: [Not Secure] <Akira42752> e eu descobri que tem mais 4 tipos de uvas
+[15:10:55] [Server thread/INFO]: [Not Secure] <Akira42752> 2 verdes e 2 roxas
+[15:10:55] [Server thread/INFO]: [Not Secure] <Henri_Sama> kkkkk
+[15:11:11] [Server thread/INFO]: [Not Secure] <Akira42752> e tem vinhos especificos que precisam dessas uvas
+[15:11:16] [Server thread/INFO]: [Not Secure] <Akira42752> ent terei que ir atras dps
+[15:12:52] [Server thread/INFO]: [Not Secure] <Akira42752> e tmb acabei de perceber que só precisa de maça pra fazer vinho de maça
+[15:15:12] [Server thread/INFO]: [Not Secure] <Akira42752> quem precisa de poção quando se tem vinho né
+[15:15:25] [Server thread/INFO]: [Not Secure] <Henri_Sama> uma do amor seria bo
+[15:15:29] [Server thread/INFO]: [Not Secure] <Henri_Sama> boa*
+[15:15:46] [Server thread/INFO]: [Not Secure] <Akira42752> como assim do amor?
+[15:15:51] [Server thread/INFO]: [Not Secure] <Akira42752> vinho do amor?
+[15:16:22] [Server thread/INFO]: Akira42752 has made the advancement [Purely Apple]
+[15:16:27] [Server thread/INFO]: [Not Secure] <Henri_Sama> poção do amor
+[15:18:29] [Server thread/INFO]: [Not Secure] <JPTirso> só queria um bifinho...
