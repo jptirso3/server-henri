@@ -643,3 +643,32 @@
 [16:58:46] [Server thread/INFO]: [Not Secure] <Henri_Sama> yes
 [16:59:42] [Server thread/INFO]: Henri_Sama has made the advancement [Vintage Percetion]
 [17:01:29] [Server thread/INFO]: Akira42752 went off with a bang
+[17:26:48] [Server thread/INFO]: Akira42752 has made the advancement [We Need to Go Deeper]
+[17:27:11] [Server thread/INFO]: Akira42752 tried to swim in lava
+[17:34:35] [Server thread/INFO]: Akira42752 lost connection: Disconnected
+[17:34:35] [Server thread/INFO]: Akira42752 left the game
+[17:34:35] [Server thread/INFO]: [voicechat] Disconnecting client Akira42752
+[17:34:39] [Server thread/INFO]: Akira42752[/127.26.202.93:45921] logged in with entity id 99876 at (37.294102654075395, 68.0, 126.30000001192093)
+[17:34:39] [Server thread/INFO]: Sending server config values to client
+[17:34:39] [Server thread/INFO]: Akira42752 joined the game
+[17:34:39] [Server thread/INFO]: [voicechat] Received secret request of Akira42752 (20)
+[17:34:39] [Server thread/INFO]: [voicechat] Sent secret to Akira42752
+[17:34:39] [Server thread/INFO]: Receiving client config
+[17:34:57] [Server thread/INFO]: Akira42752 lost connection: Disconnected
+[17:34:57] [Server thread/INFO]: Akira42752 left the game
+[17:34:57] [Server thread/INFO]: [voicechat] Disconnecting client Akira42752
+[17:35:02] [Server thread/INFO]: Akira42752[/127.26.202.93:57825] logged in with entity id 100000 at (36.90451259892822, 69.0, 125.9207629106067)
+[17:35:02] [Server thread/INFO]: Sending server config values to client
+[17:35:02] [Server thread/INFO]: Akira42752 joined the game
+[17:35:02] [Server thread/INFO]: [voicechat] Received secret request of Akira42752 (20)
+[17:35:02] [Server thread/INFO]: [voicechat] Sent secret to Akira42752
+[17:35:02] [Server thread/INFO]: Receiving client config
+[17:37:01] [Server thread/INFO]: Henri_Sama lost connection: Disconnected
+[17:37:01] [Server thread/INFO]: Henri_Sama left the game
+[17:37:01] [Server thread/INFO]: [voicechat] Disconnecting client Henri_Sama
+[17:39:04] [Server thread/INFO]: Henri_Sama[/127.126.175.102:59359] logged in with entity id 100766 at (18.30000001192093, -51.0, 191.36171506369615)
+[17:39:04] [Server thread/INFO]: Sending server config values to client
+[17:39:04] [Server thread/INFO]: Henri_Sama joined the game
+[17:39:04] [Server thread/INFO]: [voicechat] Received secret request of Henri_Sama (20)
+[17:39:04] [Server thread/INFO]: [voicechat] Sent secret to Henri_Sama
+[17:39:05] [Server thread/INFO]: Receiving client config
