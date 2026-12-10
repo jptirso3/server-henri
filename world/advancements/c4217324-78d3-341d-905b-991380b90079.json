@@ -20,14 +20,16 @@
   "minecraft:adventure/adventuring_time": {
     "criteria": {
       "minecraft:flower_forest": "2026-12-08 22:12:22 +0000",
-      "minecraft:old_growth_birch_forest": "2026-12-08 21:44:04 +0000",
       "minecraft:beach": "2026-12-08 20:40:16 +0000",
       "minecraft:forest": "2026-12-08 21:42:15 +0000",
-      "minecraft:ocean": "2026-12-08 21:46:06 +0000",
-      "minecraft:sunflower_plains": "2026-12-08 20:48:22 +0000",
+      "minecraft:sparse_jungle": "2026-12-10 16:03:37 +0000",
       "minecraft:river": "2026-12-08 20:40:02 +0000",
-      "minecraft:windswept_hills": "2026-12-08 20:36:03 +0000",
       "minecraft:dripstone_caves": "2026-12-10 15:42:24 +0000",
+      "minecraft:old_growth_birch_forest": "2026-12-08 21:44:04 +0000",
+      "minecraft:ocean": "2026-12-08 21:46:06 +0000",
+      "minecraft:jungle": "2026-12-10 16:04:50 +0000",
+      "minecraft:sunflower_plains": "2026-12-08 20:48:22 +0000",
+      "minecraft:windswept_hills": "2026-12-08 20:36:03 +0000",
       "minecraft:savanna": "2026-12-08 21:35:46 +0000",
       "minecraft:plains": "2026-12-08 20:36:16 +0000"
     },
@@ -3252,6 +3254,7 @@
   },
   "farmersdelight:main/plant_all_crops": {
     "criteria": {
+      "onion": "2026-12-10 16:11:58 +0000",
       "wheat": "2026-12-09 13:08:27 +0000"
     },
     "done": false
@@ -4343,9 +4346,21 @@
     },
     "done": true
   },
+  "minecraft:recipes/misc/melon_seeds": {
+    "criteria": {
+      "has_melon": "2026-12-10 16:06:47 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/chiseled_tuff_bricks_from_tuff_stonecutting": {
     "criteria": {
       "has_tuff": "2026-12-10 15:34:21 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/melon_juice": {
+    "criteria": {
+      "has_melon_slice": "2026-12-10 16:06:47 +0000"
     },
     "done": true
   },
@@ -4355,9 +4370,45 @@
     },
     "done": true
   },
+  "braziliandelight:tropical_seeds": {
+    "criteria": {
+      "has_item.braziliandelight.cassava_root": "2026-12-10 16:03:53 +0000"
+    },
+    "done": true
+  },
+  "vinery:main/budding_grapes": {
+    "criteria": {
+      "has_the_items": "2026-12-10 16:16:14 +0000"
+    },
+    "done": true
+  },
+  "moredelight:recipes/cooking/cooked_rice_with_porkchop": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-10 16:11:56 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/misc/peanut_seeds": {
+    "criteria": {
+      "has_ingredients": "2026-12-10 16:03:44 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/polished_tuff_slab_from_tuff_stonecutting": {
     "criteria": {
       "has_tuff": "2026-12-10 15:34:21 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/building_blocks/chicken_pot_pie": {
+    "criteria": {
+      "has_deltaboxlib_vegetables_onion": "2026-12-10 16:11:56 +0000"
+    },
+    "done": true
+  },
+  "moredelight:recipes/cooking/diced_potatoes_with_chicken_cuts": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-10 16:11:56 +0000"
     },
     "done": true
   },
@@ -4367,9 +4418,27 @@
     },
     "done": true
   },
+  "farmersdelight:recipes/food/melon_popsicle": {
+    "criteria": {
+      "has_melon": "2026-12-10 16:06:47 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/tuff_stairs": {
     "criteria": {
       "has_tuff": "2026-12-10 15:34:21 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/building_blocks/cassava_crate_from_materials": {
+    "criteria": {
+      "has_ingredients": "2026-12-10 16:03:53 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/misc/cassava_flour": {
+    "criteria": {
+      "has_ingredients": "2026-12-10 16:03:53 +0000"
     },
     "done": true
   },
@@ -4397,9 +4466,21 @@
     },
     "done": true
   },
+  "farmersdelight:recipes/food/barbecue_stick": {
+    "criteria": {
+      "has_onion": "2026-12-10 16:11:56 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/misc/sugar_from_honey_bottle": {
     "criteria": {
       "has_honey_bottle": "2026-12-10 14:38:04 +0000"
+    },
+    "done": true
+  },
+  "moredelight:recipes/cooking/diced_potatoes_with_egg_and_tomato": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-10 16:11:56 +0000"
     },
     "done": true
   },
@@ -4421,6 +4502,18 @@
     },
     "done": true
   },
+  "braziliandelight:recipes/building_blocks/peanut_bag_from_materials": {
+    "criteria": {
+      "has_ingredients": "2026-12-10 16:03:44 +0000"
+    },
+    "done": true
+  },
+  "vinery:main/overgrown_lattices": {
+    "criteria": {
+      "used_seed_on_lattice": "2026-12-10 16:39:57 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/polished_tuff_from_tuff_stonecutting": {
     "criteria": {
       "has_tuff": "2026-12-10 15:34:21 +0000"
@@ -4430,6 +4523,18 @@
   "vinery:main/mashy_success": {
     "criteria": {
       "apple_mash": "2026-12-10 15:28:02 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:cassava_crop": {
+    "criteria": {
+      "has_item.braziliandelight.cassava_root": "2026-12-10 16:03:53 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/brewing/glistering_melon_slice": {
+    "criteria": {
+      "has_melon": "2026-12-10 16:06:47 +0000"
     },
     "done": true
   },
@@ -4457,6 +4562,12 @@
     },
     "done": true
   },
+  "farmersdelight:recipes/cooking/dumplings": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-10 16:11:56 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/tuff_wall_from_tuff_stonecutting": {
     "criteria": {
       "has_tuff": "2026-12-10 15:34:21 +0000"
@@ -4469,9 +4580,39 @@
     },
     "done": true
   },
+  "moredelight:recipes/cooking/cooked_rice_with_chicken_cuts": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-10 16:11:56 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/melon": {
+    "criteria": {
+      "has_melon": "2026-12-10 16:06:47 +0000"
+    },
+    "done": true
+  },
+  "moredelight:recipes/cooking/diced_potatoes_with_porkchop": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-10 16:11:56 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:farmersdelight/recipes/cooking/fish_moqueca_pot_cooking_pot": {
+    "criteria": {
+      "has_deltaboxlib_vegetables_onion": "2026-12-10 16:11:56 +0000"
+    },
+    "done": true
+  },
   "moredelight:recipes/food/toast_with_honey": {
     "criteria": {
       "has_honey_bottle": "2026-12-10 14:38:04 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/acacia_wood": {
+    "criteria": {
+      "has_log": "2026-12-10 16:02:04 +0000"
     },
     "done": true
   },
@@ -4481,15 +4622,45 @@
     },
     "done": true
   },
+  "braziliandelight:recipes/food/collard_greens_salad": {
+    "criteria": {
+      "has_deltaboxlib_vegetables_onion": "2026-12-10 16:11:56 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/polished_tuff": {
     "criteria": {
       "has_tuff": "2026-12-10 15:34:21 +0000"
     },
     "done": true
   },
+  "farmersdelight:recipes/building_blocks/onion_crate": {
+    "criteria": {
+      "has_onion": "2026-12-10 16:11:56 +0000"
+    },
+    "done": true
+  },
   "vinery:main/purely_apple": {
     "criteria": {
       "apple_juice": "2026-12-10 15:16:22 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/acacia_planks": {
+    "criteria": {
+      "has_log": "2026-12-10 16:02:04 +0000"
+    },
+    "done": true
+  },
+  "moredelight:recipes/cooking/creamy_pasta_with_ham": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-10 16:11:56 +0000"
+    },
+    "done": true
+  },
+  "moredelight:recipes/cooking/creamy_pasta_with_chicken_cuts": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-10 16:11:56 +0000"
     },
     "done": true
   },

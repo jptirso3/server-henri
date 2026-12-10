@@ -600,3 +600,33 @@
 [15:46:59] [Server thread/INFO]: JPTirso lost connection: Disconnected
 [15:46:59] [Server thread/INFO]: JPTirso left the game
 [15:46:59] [Server thread/INFO]: [voicechat] Disconnecting client JPTirso
+[15:54:33] [Server thread/INFO]: JPTirso[/127.26.84.3:60543] logged in with entity id 75266 at (-204.69999998807907, 34.0, -170.69999998807907)
+[15:54:33] [Server thread/INFO]: Sending server config values to client
+[15:54:33] [Server thread/INFO]: JPTirso joined the game
+[15:54:34] [Server thread/INFO]: [voicechat] Received secret request of JPTirso (20)
+[15:54:34] [Server thread/INFO]: [voicechat] Sent secret to JPTirso
+[15:54:34] [Server thread/INFO]: Receiving client config
+[15:54:57] [Server thread/INFO]: [Not Secure] <JPTirso> tenho marcador
+[15:55:05] [Server thread/INFO]: [Not Secure] <JPTirso> me da uma picareta
+[15:55:15] [Server thread/INFO]: [Not Secure] <Akira42752> cd tu
+[15:55:22] [Server thread/INFO]: [Not Secure] <JPTirso> casa do henri
+[15:55:54] [Server thread/INFO]: [Not Secure] <JPTirso> thanksss
+[15:56:03] [Server thread/INFO]: [Not Secure] <Akira42752> pega bastante ferro
+[15:56:12] [Server thread/INFO]: [Not Secure] <Akira42752> a gente gasta mais doq parece
+[15:57:49] [Server thread/INFO]: [Not Secure] <Akira42752> ah e agr eu to com deepslate pra caramba
+[15:57:53] [Server thread/INFO]: [Not Secure] <Akira42752> nem precisa mais pegar
+[15:59:00] [Server thread/INFO]: [Not Secure] <JPTirso> meus itens sumiram
+[15:59:08] [Server thread/INFO]: [Not Secure] <Akira42752> a...
+[15:59:28] [Server thread/INFO]: [Not Secure] <JPTirso> eu tava com 2 packs de fero
+[15:59:35] [Server thread/INFO]: [Not Secure] <JPTirso> e uns 20 dima
+[16:00:46] [Server thread/INFO]: [Not Secure] <JPTirso> como eu gosto da minha vida
+[16:00:52] [Server thread/INFO]: JPTirso drowned
+[16:01:01] [Server thread/INFO]: JPTirso lost connection: Disconnected
+[16:01:01] [Server thread/INFO]: JPTirso left the game
+[16:01:01] [Server thread/INFO]: [voicechat] Disconnecting client JPTirso
+[16:03:53] [Server thread/INFO]: Akira42752 has made the advancement [Root Revival!]
+[16:03:53] [Server thread/INFO]: Akira42752 has made the advancement [Tropical Seeds]
+[16:12:49] [Server thread/INFO]: Villager class_1646['Farmer'/81283, l='ServerLevel[world]', x=179.47, y=65.00, z=117.47] died, message: 'Farmer was shot by Pillager'
+[16:16:14] [Server thread/INFO]: Akira42752 has completed the challenge [Budding Grapes]
+[16:28:43] [Server thread/WARN]: Akira42752 moved too quickly! 6.429185638445087,-1.5800000131130219,7.844287499015216
+[16:39:57] [Server thread/INFO]: Akira42752 has made the advancement [Overgrown Lattices]
