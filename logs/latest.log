@@ -672,3 +672,41 @@
 [17:39:04] [Server thread/INFO]: [voicechat] Received secret request of Henri_Sama (20)
 [17:39:04] [Server thread/INFO]: [voicechat] Sent secret to Henri_Sama
 [17:39:05] [Server thread/INFO]: Receiving client config
+[17:51:41] [Server thread/INFO]: Akira42752 lost connection: Disconnected
+[17:51:41] [Server thread/INFO]: Akira42752 left the game
+[17:51:41] [Server thread/INFO]: [voicechat] Disconnecting client Akira42752
+[17:58:32] [Server thread/INFO]: PlayitProbe[/127.43.136.195:54521] logged in with entity id 104696 at (-4.5, 78.0, -9.5)
+[17:58:32] [Server thread/INFO]: Sending server config values to client
+[17:58:32] [Server thread/INFO]: PlayitProbe joined the game
+[17:58:44] [Server thread/INFO]: [Not Secure] <Henri_Sama> oi
+[17:58:52] [Server thread/INFO]: PlayitProbe lost connection: Disconnected
+[17:58:52] [Server thread/INFO]: PlayitProbe left the game
+[17:58:52] [Server thread/INFO]: [voicechat] Disconnecting client PlayitProbe
+[17:59:10] [Server thread/INFO]: Akira42752[/127.26.202.93:43933] logged in with entity id 104866 at (31.06280539352328, 63.0, 129.0761745372655)
+[17:59:10] [Server thread/INFO]: Sending server config values to client
+[17:59:10] [Server thread/INFO]: Akira42752 joined the game
+[17:59:10] [Server thread/INFO]: [voicechat] Received secret request of Akira42752 (20)
+[17:59:10] [Server thread/INFO]: [voicechat] Sent secret to Akira42752
+[17:59:10] [Server thread/INFO]: Receiving client config
+[17:59:15] [Server thread/INFO]: Akira42752 lost connection: Disconnected
+[17:59:15] [Server thread/INFO]: Akira42752 left the game
+[17:59:15] [Server thread/INFO]: [voicechat] Disconnecting client Akira42752
+[18:04:56] [Server thread/INFO]: Akira42752[/127.26.202.93:39023] logged in with entity id 106327 at (31.06280539352328, 63.0, 129.0761745372655)
+[18:04:56] [Server thread/INFO]: Sending server config values to client
+[18:04:56] [Server thread/INFO]: Akira42752 joined the game
+[18:04:56] [Server thread/INFO]: [voicechat] Received secret request of Akira42752 (20)
+[18:04:56] [Server thread/INFO]: [voicechat] Sent secret to Akira42752
+[18:04:56] [Server thread/INFO]: Receiving client config
+[18:05:17] [Server thread/INFO]: Akira42752 lost connection: Disconnected
+[18:05:17] [Server thread/INFO]: Akira42752 left the game
+[18:05:17] [Server thread/INFO]: [voicechat] Disconnecting client Akira42752
+[18:09:03] [Server thread/INFO]: Henri_Sama lost connection: Disconnected
+[18:09:03] [Server thread/INFO]: Henri_Sama left the game
+[18:09:03] [Server thread/INFO]: [voicechat] Disconnecting client Henri_Sama
+[18:09:55] [Server thread/INFO]: Henri_Sama[/127.126.175.102:49113] logged in with entity id 107190 at (79.094287126654, 62.41999998688698, 190.95187465514852)
+[18:09:55] [Server thread/INFO]: Sending server config values to client
+[18:09:55] [Server thread/INFO]: Henri_Sama joined the game
+[18:09:55] [Server thread/INFO]: [voicechat] Received secret request of Henri_Sama (20)
+[18:09:55] [Server thread/INFO]: [voicechat] Sent secret to Henri_Sama
+[18:09:55] [Server thread/INFO]: Receiving client config
+[18:12:29] [Server thread/INFO]: Henri_Sama has made the advancement [The Parrots and the Bats]
