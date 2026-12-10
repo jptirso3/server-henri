@@ -4089,6 +4089,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/misc/pink_dye_from_pink_tulip": {
+    "criteria": {
+      "has_pink_tulip": "2026-12-10 13:49:59 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/mangrove_stairs": {
     "criteria": {
       "has_planks": "2026-12-10 12:14:14 +0000"
@@ -4173,9 +4179,21 @@
     },
     "done": true
   },
+  "minecraft:husbandry/breed_an_animal": {
+    "criteria": {
+      "bred": "2026-12-10 13:48:36 +0000"
+    },
+    "done": true
+  },
   "braziliandelight:lemon_item": {
     "criteria": {
       "has_item.braziliandelight.lemon": "2026-12-10 12:47:57 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/light_gray_dye_from_white_tulip": {
+    "criteria": {
+      "has_white_tulip": "2026-12-10 13:49:53 +0000"
     },
     "done": true
   },
@@ -4208,6 +4226,12 @@
       "has_planks": "2026-12-10 12:14:14 +0000"
     },
     "done": true
+  },
+  "minecraft:husbandry/bred_all_animals": {
+    "criteria": {
+      "minecraft:bee": "2026-12-10 13:48:36 +0000"
+    },
+    "done": false
   },
   "minecraft:recipes/redstone/mangrove_trapdoor": {
     "criteria": {
@@ -4266,6 +4290,12 @@
   "vinery:recipes/mangrove_wine_rack_big": {
     "criteria": {
       "has_mangrove_planks": "2026-12-10 12:14:14 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/orange_dye_from_orange_tulip": {
+    "criteria": {
+      "has_orange_tulip": "2026-12-10 13:49:38 +0000"
     },
     "done": true
   },

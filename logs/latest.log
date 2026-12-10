@@ -344,3 +344,34 @@
 [13:11:09] [Server thread/INFO]: [voicechat] Sent secret to Henri_Sama
 [13:11:09] [Server thread/INFO]: Receiving client config
 [13:48:36] [Server thread/INFO]: Akira42752 has made the advancement [The Parrots and the Bats]
+[13:59:02] [Server thread/INFO]: Henri_Sama has made the advancement [Who is Cutting Onions?]
+[13:59:28] [Server thread/INFO]: Henri_Sama has made the advancement [We Need to Go Deeper]
+[13:59:30] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4091ms or 81 ticks behind
+[14:01:17] [Worker-Main-8/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/45244, l='ServerLevel[world]', x=374.00, y=31.00, z=37.00] as it would cause deadlock
+[14:01:17] [Worker-Main-7/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/45247, l='ServerLevel[world]', x=380.00, y=31.00, z=-25.00] as it would cause deadlock
+[14:01:17] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/45246, l='ServerLevel[world]', x=374.00, y=31.00, z=37.00] as it would cause deadlock
+[14:01:17] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/45250, l='ServerLevel[world]', x=380.00, y=31.00, z=-25.00] as it would cause deadlock
+[14:03:37] [Worker-Main-8/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/46731, l='ServerLevel[world]', x=83.00, y=31.00, z=-439.00] as it would cause deadlock
+[14:03:37] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/46735, l='ServerLevel[world]', x=83.00, y=31.00, z=-439.00] as it would cause deadlock
+[14:03:49] [Server thread/INFO]: Akira42752 lost connection: Disconnected
+[14:03:49] [Server thread/INFO]: Akira42752 left the game
+[14:03:49] [Server thread/INFO]: [voicechat] Disconnecting client Akira42752
+[14:04:55] [Worker-Main-8/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/46893, l='ServerLevel[world]', x=84.00, y=31.00, z=-475.00] as it would cause deadlock
+[14:04:55] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/46895, l='ServerLevel[world]', x=84.00, y=31.00, z=-475.00] as it would cause deadlock
+[14:05:30] [Worker-Main-8/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/46960, l='ServerLevel[world]', x=230.00, y=31.00, z=-541.00] as it would cause deadlock
+[14:05:30] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/46963, l='ServerLevel[world]', x=230.00, y=31.00, z=-541.00] as it would cause deadlock
+[14:06:09] [Worker-Main-7/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/47017, l='ServerLevel[world]', x=237.00, y=31.00, z=-564.00] as it would cause deadlock
+[14:06:09] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/47019, l='ServerLevel[world]', x=237.00, y=31.00, z=-564.00] as it would cause deadlock
+[14:09:54] [Worker-Main-8/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/47495, l='ServerLevel[world]', x=508.00, y=31.00, z=-422.00] as it would cause deadlock
+[14:09:54] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/47498, l='ServerLevel[world]', x=508.00, y=31.00, z=-422.00] as it would cause deadlock
+[14:12:36] [Server thread/INFO]: Henri_Sama lost connection: Disconnected
+[14:12:36] [Server thread/INFO]: Henri_Sama left the game
+[14:12:36] [Server thread/INFO]: [voicechat] Disconnecting client Henri_Sama
+[14:13:05] [Server thread/INFO]: Henri_Sama[/127.126.175.102:38075] logged in with entity id 47967 at (307.9132745343298, 55.0, -420.4304864060452)
+[14:13:05] [Server thread/INFO]: Sending server config values to client
+[14:13:05] [Server thread/INFO]: Henri_Sama joined the game
+[14:13:06] [Server thread/INFO]: [voicechat] Received secret request of Henri_Sama (20)
+[14:13:06] [Server thread/INFO]: [voicechat] Sent secret to Henri_Sama
+[14:13:06] [Server thread/INFO]: Receiving client config
+[14:15:41] [Worker-Main-7/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/48385, l='ServerLevel[world]', x=568.00, y=31.00, z=-522.00] as it would cause deadlock
+[14:15:41] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/48387, l='ServerLevel[world]', x=568.00, y=31.00, z=-522.00] as it would cause deadlock
