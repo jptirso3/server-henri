@@ -3825,15 +3825,93 @@
     },
     "done": true
   },
-  "sophisticatedbackpacks:recipes/misc/smoking_upgrade": {
+  "minecraft:recipes/redstone/trapped_chest": {
     "criteria": {
-      "has_upgrade_base": "2026-12-09 19:32:39 +0000"
+      "has_tripwire_hook": "2026-12-09 17:37:51 +0000"
+    },
+    "done": true
+  },
+  "vinery:main/wine_somelier": {
+    "criteria": {
+      "has_cherry_wine": "2026-12-09 17:44:52 +0000"
+    },
+    "done": false
+  },
+  "vinery:main/the_noble_drop": {
+    "criteria": {
+      "have_any_wine": "2026-12-09 17:44:52 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/repeater": {
+    "criteria": {
+      "has_redstone_torch": "2026-12-09 17:57:20 +0000"
     },
     "done": true
   },
   "minecraft:recipes/redstone/crafter": {
     "criteria": {
       "has_dropper": "2026-12-09 17:57:50 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/redstone": {
+    "criteria": {
+      "has_redstone_block": "2026-12-09 18:17:30 +0000"
+    },
+    "done": true
+  },
+  "vinery:recipes/window": {
+    "criteria": {
+      "has_black_stained_glass_pane": "2026-12-09 19:10:01 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/spruce_wood": {
+    "criteria": {
+      "has_log": "2026-12-09 19:21:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/spruce_planks": {
+    "criteria": {
+      "has_logs": "2026-12-09 19:21:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mossy_cobblestone_from_moss_block": {
+    "criteria": {
+      "has_moss_block": "2026-12-09 19:24:04 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/moss_carpet": {
+    "criteria": {
+      "has_moss_block": "2026-12-09 19:24:04 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mossy_stone_bricks_from_moss_block": {
+    "criteria": {
+      "has_moss_block": "2026-12-09 19:24:04 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/firework_rocket_simple": {
+    "criteria": {
+      "has_gunpowder": "2026-12-09 19:28:22 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/tnt": {
+    "criteria": {
+      "has_gunpowder": "2026-12-09 19:28:22 +0000"
+    },
+    "done": true
+  },
+  "sophisticatedbackpacks:recipes/misc/smoking_upgrade": {
+    "criteria": {
+      "has_upgrade_base": "2026-12-09 19:32:39 +0000"
     },
     "done": true
   },
@@ -3846,12 +3924,6 @@
   "sophisticatedbackpacks:recipes/misc/deposit_upgrade": {
     "criteria": {
       "has_upgrade_base": "2026-12-09 19:32:39 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/trapped_chest": {
-    "criteria": {
-      "has_tripwire_hook": "2026-12-09 17:37:51 +0000"
     },
     "done": true
   },
@@ -3873,18 +3945,6 @@
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/spruce_wood": {
-    "criteria": {
-      "has_log": "2026-12-09 19:21:00 +0000"
-    },
-    "done": true
-  },
-  "vinery:recipes/window": {
-    "criteria": {
-      "has_black_stained_glass_pane": "2026-12-09 19:10:01 +0000"
-    },
-    "done": true
-  },
   "sophisticatedbackpacks:recipes/misc/compacting_upgrade": {
     "criteria": {
       "has_upgrade_base": "2026-12-09 19:32:39 +0000"
@@ -3897,33 +3957,9 @@
     },
     "done": true
   },
-  "minecraft:recipes/redstone/redstone": {
-    "criteria": {
-      "has_redstone_block": "2026-12-09 18:17:30 +0000"
-    },
-    "done": true
-  },
-  "sophisticatedbackpacks:recipes/misc/netherite_backpack": {
-    "criteria": {
-      "has_diamond_backpack": "2026-12-09 19:35:33 +0000"
-    },
-    "done": true
-  },
   "sophisticatedbackpacks:recipes/misc/stack_upgrade_tier_1": {
     "criteria": {
       "has_upgrade_base": "2026-12-09 19:32:39 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/mossy_cobblestone_from_moss_block": {
-    "criteria": {
-      "has_moss_block": "2026-12-09 19:24:04 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/repeater": {
-    "criteria": {
-      "has_redstone_torch": "2026-12-09 17:57:20 +0000"
     },
     "done": true
   },
@@ -3969,23 +4005,11 @@
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/spruce_planks": {
-    "criteria": {
-      "has_logs": "2026-12-09 19:21:00 +0000"
-    },
-    "done": true
-  },
   "sophisticatedbackpacks:recipes/misc/refill_upgrade": {
     "criteria": {
       "has_upgrade_base": "2026-12-09 19:32:39 +0000"
     },
     "done": true
-  },
-  "vinery:main/wine_somelier": {
-    "criteria": {
-      "has_cherry_wine": "2026-12-09 17:44:52 +0000"
-    },
-    "done": false
   },
   "sophisticatedbackpacks:recipes/misc/stonecutter_upgrade": {
     "criteria": {
@@ -4002,12 +4026,6 @@
   "sophisticatedbackpacks:recipes/misc/jukebox_upgrade": {
     "criteria": {
       "has_upgrade_base": "2026-12-09 19:32:39 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/moss_carpet": {
-    "criteria": {
-      "has_moss_block": "2026-12-09 19:24:04 +0000"
     },
     "done": true
   },
@@ -4035,18 +4053,6 @@
     },
     "done": true
   },
-  "minecraft:recipes/misc/firework_rocket_simple": {
-    "criteria": {
-      "has_gunpowder": "2026-12-09 19:28:22 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/tnt": {
-    "criteria": {
-      "has_gunpowder": "2026-12-09 19:28:22 +0000"
-    },
-    "done": true
-  },
   "sophisticatedbackpacks:recipes/misc/tank_upgrade": {
     "criteria": {
       "has_upgrade_base": "2026-12-09 19:32:39 +0000"
@@ -4059,15 +4065,33 @@
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/mossy_stone_bricks_from_moss_block": {
+  "sophisticatedbackpacks:recipes/misc/netherite_backpack": {
     "criteria": {
-      "has_moss_block": "2026-12-09 19:24:04 +0000"
+      "has_diamond_backpack": "2026-12-09 19:35:33 +0000"
     },
     "done": true
   },
-  "vinery:main/the_noble_drop": {
+  "minecraft:recipes/building_blocks/mangrove_planks": {
     "criteria": {
-      "have_any_wine": "2026-12-09 17:44:52 +0000"
+      "has_logs": "2026-12-10 12:11:43 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/mossy_waystone_from_vines": {
+    "criteria": {
+      "has_waystone": "2026-12-10 12:10:02 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/mossy_waystone_from_moss_blocks": {
+    "criteria": {
+      "has_waystone": "2026-12-10 12:10:02 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/mangrove_wood": {
+    "criteria": {
+      "has_log": "2026-12-10 12:11:43 +0000"
     },
     "done": true
   },
