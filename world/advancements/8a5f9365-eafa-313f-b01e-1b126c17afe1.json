@@ -19,24 +19,31 @@
   },
   "minecraft:adventure/adventuring_time": {
     "criteria": {
-      "minecraft:flower_forest": "2026-12-08 21:01:33 +0000",
-      "minecraft:beach": "2026-12-08 00:09:22 +0000",
-      "minecraft:dark_forest": "2026-12-09 19:36:09 +0000",
       "minecraft:forest": "2026-12-08 19:16:43 +0000",
-      "minecraft:mangrove_swamp": "2026-12-08 21:58:53 +0000",
-      "minecraft:sparse_jungle": "2026-12-08 19:58:03 +0000",
       "minecraft:deep_ocean": "2026-12-09 19:36:24 +0000",
-      "minecraft:river": "2026-12-08 00:06:45 +0000",
-      "minecraft:lukewarm_ocean": "2026-12-08 19:56:13 +0000",
+      "minecraft:windswept_forest": "2026-12-11 14:33:23 +0000",
       "minecraft:ocean": "2026-12-08 00:34:12 +0000",
       "minecraft:jungle": "2026-12-09 19:29:11 +0000",
       "minecraft:sunflower_plains": "2026-12-08 00:18:34 +0000",
-      "minecraft:swamp": "2026-12-08 21:40:39 +0000",
+      "minecraft:cherry_grove": "2026-12-11 14:37:07 +0000",
+      "minecraft:birch_forest": "2026-12-11 14:33:26 +0000",
       "minecraft:windswept_hills": "2026-12-07 23:31:26 +0000",
-      "minecraft:savanna": "2026-12-07 23:38:37 +0000",
       "minecraft:windswept_savanna": "2026-12-08 19:52:03 +0000",
-      "minecraft:plains": "2026-12-07 23:33:00 +0000",
-      "minecraft:deep_lukewarm_ocean": "2026-12-09 19:38:02 +0000"
+      "minecraft:deep_lukewarm_ocean": "2026-12-09 19:38:02 +0000",
+      "minecraft:flower_forest": "2026-12-08 21:01:33 +0000",
+      "minecraft:beach": "2026-12-08 00:09:22 +0000",
+      "minecraft:dark_forest": "2026-12-09 19:36:09 +0000",
+      "minecraft:mangrove_swamp": "2026-12-08 21:58:53 +0000",
+      "minecraft:sparse_jungle": "2026-12-08 19:58:03 +0000",
+      "minecraft:river": "2026-12-08 00:06:45 +0000",
+      "minecraft:lukewarm_ocean": "2026-12-08 19:56:13 +0000",
+      "minecraft:dripstone_caves": "2026-12-11 14:50:41 +0000",
+      "minecraft:old_growth_birch_forest": "2026-12-11 14:33:45 +0000",
+      "minecraft:swamp": "2026-12-08 21:40:39 +0000",
+      "minecraft:grove": "2026-12-11 14:52:36 +0000",
+      "minecraft:meadow": "2026-12-11 14:53:54 +0000",
+      "minecraft:savanna": "2026-12-07 23:38:37 +0000",
+      "minecraft:plains": "2026-12-07 23:33:00 +0000"
     },
     "done": false
   },
@@ -5364,6 +5371,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/redstone/redstone": {
+    "criteria": {
+      "has_redstone_block": "2026-12-11 11:47:53 +0000"
+    },
+    "done": true
+  },
   "bakery:recipes/jar": {
     "criteria": {
       "has_glass_pane": "2026-12-11 11:49:57 +0000"
@@ -5376,33 +5389,9 @@
     },
     "done": true
   },
-  "refinedstorage:upgrading_your_grid": {
-    "criteria": {
-      "crafting_grid_in_inventory": "2026-12-11 13:04:29 +0000"
-    },
-    "done": true
-  },
-  "minecraft:adventure/shoot_arrow": {
-    "criteria": {
-      "shot_arrow": "2026-12-11 12:49:20 +0000"
-    },
-    "done": true
-  },
   "minecraft:recipes/decorations/light_gray_stained_glass_pane_from_glass_pane": {
     "criteria": {
       "has_glass_pane": "2026-12-11 11:49:57 +0000"
-    },
-    "done": true
-  },
-  "refinedstorage:drives": {
-    "criteria": {
-      "disk_drive_in_inventory": "2026-12-11 13:13:23 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/map": {
-    "criteria": {
-      "has_compass": "2026-12-11 12:19:46 +0000"
     },
     "done": true
   },
@@ -5418,39 +5407,15 @@
     },
     "done": true
   },
-  "minecraft:recipes/redstone/redstone": {
-    "criteria": {
-      "has_redstone_block": "2026-12-11 11:47:53 +0000"
-    },
-    "done": true
-  },
-  "explorerscompass:explorers_compass_cobweb": {
-    "criteria": {
-      "has_recipe": "2026-12-11 12:19:46 +0000"
-    },
-    "done": true
-  },
   "minecraft:recipes/decorations/green_stained_glass_pane_from_glass_pane": {
     "criteria": {
       "has_glass_pane": "2026-12-11 11:49:57 +0000"
     },
     "done": true
   },
-  "refinedstorage:storing_items": {
-    "criteria": {
-      "storage_disk_in_inventory": "2026-12-11 13:14:05 +0000"
-    },
-    "done": true
-  },
   "minecraft:recipes/decorations/pink_stained_glass_pane_from_glass_pane": {
     "criteria": {
       "has_glass_pane": "2026-12-11 11:49:57 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/tools/lead": {
-    "criteria": {
-      "has_slime_ball": "2026-12-11 12:36:06 +0000"
     },
     "done": true
   },
@@ -5466,27 +5431,9 @@
     },
     "done": true
   },
-  "explorerscompass:explorers_compass": {
-    "criteria": {
-      "has_compass": "2026-12-11 12:19:46 +0000"
-    },
-    "done": true
-  },
   "minecraft:recipes/decorations/gray_stained_glass_pane_from_glass_pane": {
     "criteria": {
       "has_glass_pane": "2026-12-11 11:49:57 +0000"
-    },
-    "done": true
-  },
-  "explorerscompass:explorers_compass_cracked_stone_bricks": {
-    "criteria": {
-      "has_recipe": "2026-12-11 12:19:46 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/redstone/sticky_piston": {
-    "criteria": {
-      "has_slime_ball": "2026-12-11 12:36:06 +0000"
     },
     "done": true
   },
@@ -5502,27 +5449,69 @@
     },
     "done": true
   },
-  "minecraft:recipes/redstone/slime_block": {
-    "criteria": {
-      "has_slime_ball": "2026-12-11 12:36:06 +0000"
-    },
-    "done": true
-  },
   "minecraft:recipes/decorations/cyan_stained_glass_pane_from_glass_pane": {
     "criteria": {
       "has_glass_pane": "2026-12-11 11:49:57 +0000"
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/glowstone": {
+  "minecraft:recipes/misc/map": {
     "criteria": {
-      "has_glowstone_dust": "2026-12-11 12:59:14 +0000"
+      "has_compass": "2026-12-11 12:19:46 +0000"
+    },
+    "done": true
+  },
+  "explorerscompass:explorers_compass_cobweb": {
+    "criteria": {
+      "has_recipe": "2026-12-11 12:19:46 +0000"
+    },
+    "done": true
+  },
+  "explorerscompass:explorers_compass": {
+    "criteria": {
+      "has_compass": "2026-12-11 12:19:46 +0000"
+    },
+    "done": true
+  },
+  "explorerscompass:explorers_compass_cracked_stone_bricks": {
+    "criteria": {
+      "has_recipe": "2026-12-11 12:19:46 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/lead": {
+    "criteria": {
+      "has_slime_ball": "2026-12-11 12:36:06 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/sticky_piston": {
+    "criteria": {
+      "has_slime_ball": "2026-12-11 12:36:06 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/slime_block": {
+    "criteria": {
+      "has_slime_ball": "2026-12-11 12:36:06 +0000"
     },
     "done": true
   },
   "refinedstorage:root": {
     "criteria": {
       "controller_in_inventory": "2026-12-11 12:39:26 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/shoot_arrow": {
+    "criteria": {
+      "shot_arrow": "2026-12-11 12:49:20 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/glowstone": {
+    "criteria": {
+      "has_glowstone_dust": "2026-12-11 12:59:14 +0000"
     },
     "done": true
   },
@@ -5535,6 +5524,174 @@
   "refinedstorage:viewing_your_storage": {
     "criteria": {
       "grid_in_inventory": "2026-12-11 13:01:49 +0000"
+    },
+    "done": true
+  },
+  "refinedstorage:upgrading_your_grid": {
+    "criteria": {
+      "crafting_grid_in_inventory": "2026-12-11 13:04:29 +0000"
+    },
+    "done": true
+  },
+  "refinedstorage:drives": {
+    "criteria": {
+      "disk_drive_in_inventory": "2026-12-11 13:13:23 +0000"
+    },
+    "done": true
+  },
+  "refinedstorage:storing_items": {
+    "criteria": {
+      "storage_disk_in_inventory": "2026-12-11 13:14:05 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cherry_planks": {
+    "criteria": {
+      "has_log": "2026-12-11 14:37:15 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cherry_wood": {
+    "criteria": {
+      "has_log": "2026-12-11 14:37:15 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/pink_dye_from_pink_petals": {
+    "criteria": {
+      "has_pink_petals": "2026-12-11 14:49:19 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_rabbit": {
+    "criteria": {
+      "has_rabbit": "2026-12-11 14:50:21 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_rabbit_from_smoking": {
+    "criteria": {
+      "has_rabbit": "2026-12-11 14:50:21 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_rabbit_from_campfire_cooking": {
+    "criteria": {
+      "has_rabbit": "2026-12-11 14:50:21 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/leather": {
+    "criteria": {
+      "has_rabbit_hide": "2026-12-11 14:50:21 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/dried_kelp_from_smelting": {
+    "criteria": {
+      "has_kelp": "2026-12-11 15:01:06 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/dried_kelp_from_campfire_cooking": {
+    "criteria": {
+      "has_kelp": "2026-12-11 15:01:06 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/dried_kelp_from_smoking": {
+    "criteria": {
+      "has_kelp": "2026-12-11 15:01:06 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/voluntary_exile": {
+    "criteria": {
+      "voluntary_exile": "2026-12-11 15:05:17 +0000"
+    },
+    "done": true
+  },
+  "vinery:recipes/dark_oak_wine_rack_big": {
+    "criteria": {
+      "has_dark_oak_planks": "2026-12-11 15:07:08 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/dark_oak_fence_gate": {
+    "criteria": {
+      "has_planks": "2026-12-11 15:07:08 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/dark_oak_trapdoor": {
+    "criteria": {
+      "has_planks": "2026-12-11 15:07:08 +0000"
+    },
+    "done": true
+  },
+  "vinery:recipes/dark_oak_wine_rack_small": {
+    "criteria": {
+      "has_dark_oak_planks": "2026-12-11 15:07:08 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/dark_oak_button": {
+    "criteria": {
+      "has_planks": "2026-12-11 15:07:08 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dark_oak_stairs": {
+    "criteria": {
+      "has_planks": "2026-12-11 15:07:08 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/dark_oak_pressure_plate": {
+    "criteria": {
+      "has_planks": "2026-12-11 15:07:08 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/dark_oak_fence": {
+    "criteria": {
+      "has_planks": "2026-12-11 15:07:08 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/dark_oak_slab": {
+    "criteria": {
+      "has_planks": "2026-12-11 15:07:08 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/dark_oak_door": {
+    "criteria": {
+      "has_planks": "2026-12-11 15:07:08 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/dark_oak_sign": {
+    "criteria": {
+      "has_planks": "2026-12-11 15:07:08 +0000"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/allay_deliver_item_to_player": {
+    "criteria": {
+      "allay_deliver_item_to_player": "2026-12-11 15:07:27 +0000"
+    },
+    "done": true
+  },
+  "lootr:25loot": {
+    "criteria": {
+      "opened_25": "2026-12-11 15:12:17 +0000"
+    },
+    "done": true
+  },
+  "farm_and_charm:main/eat_tomato": {
+    "criteria": {
+      "tomato": "2026-12-11 15:25:45 +0000"
     },
     "done": true
   },
