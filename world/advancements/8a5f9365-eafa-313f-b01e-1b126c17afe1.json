@@ -644,15 +644,16 @@
     "criteria": {
       "cooked_porkchop": "2026-12-07 23:39:14 +0000",
       "mutton": "2026-12-07 23:51:18 +0000",
-      "apple": "2026-12-08 21:30:04 +0000",
       "bread": "2026-12-08 00:13:49 +0000",
       "cooked_mutton": "2026-12-09 19:32:59 +0000",
-      "cooked_cod": "2026-12-08 21:56:00 +0000",
       "cooked_beef": "2026-12-08 22:58:07 +0000",
       "beef": "2026-12-08 22:08:19 +0000",
       "porkchop": "2026-12-08 23:07:37 +0000",
-      "cooked_salmon": "2026-12-08 21:59:36 +0000",
       "golden_carrot": "2026-12-08 23:13:48 +0000",
+      "beetroot": "2026-12-11 00:40:56 +0000",
+      "apple": "2026-12-08 21:30:04 +0000",
+      "cooked_cod": "2026-12-08 21:56:00 +0000",
+      "cooked_salmon": "2026-12-08 21:59:36 +0000",
       "carrot": "2026-12-08 00:09:24 +0000"
     },
     "done": false
@@ -5344,6 +5345,12 @@
   "sophisticatedbackpacks:recipes/misc/advanced_feeding_upgrade": {
     "criteria": {
       "has_feeding_upgrade": "2026-12-11 00:06:14 +0000"
+    },
+    "done": true
+  },
+  "vinery:recipes/grass_slab": {
+    "criteria": {
+      "has_grass_block": "2026-12-11 00:43:46 +0000"
     },
     "done": true
   },
