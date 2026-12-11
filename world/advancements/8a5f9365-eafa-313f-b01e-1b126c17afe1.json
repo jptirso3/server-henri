@@ -50,6 +50,8 @@
       "minecraft:spider": "2026-12-07 23:47:28 +0000",
       "minecraft:zombie": "2026-12-07 23:32:19 +0000",
       "minecraft:creeper": "2026-12-07 23:42:58 +0000",
+      "minecraft:ghast": "2026-12-11 12:49:20 +0000",
+      "minecraft:slime": "2026-12-11 12:34:58 +0000",
       "minecraft:hoglin": "2026-12-10 14:11:33 +0000"
     },
     "done": false
@@ -5374,9 +5376,27 @@
     },
     "done": true
   },
+  "refinedstorage:upgrading_your_grid": {
+    "criteria": {
+      "crafting_grid_in_inventory": "2026-12-11 13:04:29 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/shoot_arrow": {
+    "criteria": {
+      "shot_arrow": "2026-12-11 12:49:20 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/light_gray_stained_glass_pane_from_glass_pane": {
     "criteria": {
       "has_glass_pane": "2026-12-11 11:49:57 +0000"
+    },
+    "done": true
+  },
+  "refinedstorage:drives": {
+    "criteria": {
+      "disk_drive_in_inventory": "2026-12-11 13:13:23 +0000"
     },
     "done": true
   },
@@ -5416,9 +5436,21 @@
     },
     "done": true
   },
+  "refinedstorage:storing_items": {
+    "criteria": {
+      "storage_disk_in_inventory": "2026-12-11 13:14:05 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/pink_stained_glass_pane_from_glass_pane": {
     "criteria": {
       "has_glass_pane": "2026-12-11 11:49:57 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/lead": {
+    "criteria": {
+      "has_slime_ball": "2026-12-11 12:36:06 +0000"
     },
     "done": true
   },
@@ -5452,6 +5484,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/redstone/sticky_piston": {
+    "criteria": {
+      "has_slime_ball": "2026-12-11 12:36:06 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/brown_stained_glass_pane_from_glass_pane": {
     "criteria": {
       "has_glass_pane": "2026-12-11 11:49:57 +0000"
@@ -5464,9 +5502,39 @@
     },
     "done": true
   },
+  "minecraft:recipes/redstone/slime_block": {
+    "criteria": {
+      "has_slime_ball": "2026-12-11 12:36:06 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/cyan_stained_glass_pane_from_glass_pane": {
     "criteria": {
       "has_glass_pane": "2026-12-11 11:49:57 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/glowstone": {
+    "criteria": {
+      "has_glowstone_dust": "2026-12-11 12:59:14 +0000"
+    },
+    "done": true
+  },
+  "refinedstorage:root": {
+    "criteria": {
+      "controller_in_inventory": "2026-12-11 12:39:26 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/spectral_arrow": {
+    "criteria": {
+      "has_glowstone_dust": "2026-12-11 12:59:14 +0000"
+    },
+    "done": true
+  },
+  "refinedstorage:viewing_your_storage": {
+    "criteria": {
+      "grid_in_inventory": "2026-12-11 13:01:49 +0000"
     },
     "done": true
   },

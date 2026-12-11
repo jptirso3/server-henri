@@ -349,3 +349,21 @@
 [12:32:04] [Server thread/WARN]: Horse (vehicle of Henri_Sama) moved wrongly! 0.3774062924221653
 [12:32:04] [Server thread/WARN]: Horse (vehicle of Henri_Sama) moved wrongly! 1.0
 [12:32:04] [Server thread/WARN]: Horse (vehicle of Henri_Sama) moved wrongly! 1.0
+[12:39:26] [Server thread/INFO]: Henri_Sama has made the advancement [Refined Storage]
+[12:49:20] [Server thread/INFO]: Henri_Sama has made the advancement [Take Aim]
+[12:49:35] [Worker-Main-16/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/28941, l='ServerLevel[world]', x=-231.00, y=31.00, z=-119.00] as it would cause deadlock
+[12:49:35] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/28943, l='ServerLevel[world]', x=-231.00, y=31.00, z=-119.00] as it would cause deadlock
+[12:52:52] [Worker-Main-17/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/29431, l='ServerLevel[world]', x=102.00, y=31.00, z=356.00] as it would cause deadlock
+[12:52:52] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/29434, l='ServerLevel[world]', x=102.00, y=31.00, z=356.00] as it would cause deadlock
+[12:53:17] [Worker-Main-16/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/29472, l='ServerLevel[world]', x=168.00, y=31.00, z=371.00] as it would cause deadlock
+[12:53:17] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/29474, l='ServerLevel[world]', x=168.00, y=31.00, z=371.00] as it would cause deadlock
+[12:54:57] [Worker-Main-15/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/29768, l='ServerLevel[world]', x=197.00, y=31.00, z=492.00] as it would cause deadlock
+[12:54:57] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/29772, l='ServerLevel[world]', x=197.00, y=31.00, z=492.00] as it would cause deadlock
+[12:55:50] [Worker-Main-17/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/29835, l='ServerLevel[world]', x=348.00, y=31.00, z=436.00] as it would cause deadlock
+[12:55:50] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/29837, l='ServerLevel[world]', x=348.00, y=31.00, z=436.00] as it would cause deadlock
+[12:58:25] [Worker-Main-16/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/30104, l='ServerLevel[world]', x=448.90, y=31.00, z=259.00] as it would cause deadlock
+[12:58:25] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/30107, l='ServerLevel[world]', x=448.90, y=31.00, z=259.00] as it would cause deadlock
+[13:01:49] [Server thread/INFO]: Henri_Sama has made the advancement [Viewing your storage]
+[13:04:29] [Server thread/INFO]: Henri_Sama has made the advancement [Upgrading your Grid]
+[13:13:23] [Server thread/INFO]: Henri_Sama has made the advancement [Drives]
+[13:14:05] [Server thread/INFO]: Henri_Sama has made the advancement [Storing items]
