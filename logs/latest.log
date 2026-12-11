@@ -311,3 +311,12 @@
 [11:05:14] [Server thread/INFO]: [voicechat] Disconnecting client PlayitProbe
 [11:13:00] [Server thread/INFO]: Mod proxy <unnamed> resolved as net.blay09.mods.balm.fabric.compat.trinkets.TrinketsIntegration@3d0fa5da
 [11:13:40] [Server thread/INFO]: Henri_Sama has made the advancement [Hot Stuff]
+[11:33:57] [Server thread/INFO]: Henri_Sama lost connection: Timed out
+[11:33:57] [Server thread/INFO]: Henri_Sama left the game
+[11:33:57] [Server thread/INFO]: [voicechat] Disconnecting client Henri_Sama
+[11:34:25] [Server thread/INFO]: Henri_Sama[/127.126.175.102:36815] logged in with entity id 6852 at (80.97341613944508, 62.0, 7.699999988079071)
+[11:34:25] [Server thread/INFO]: Sending server config values to client
+[11:34:25] [Server thread/INFO]: Henri_Sama joined the game
+[11:34:25] [Server thread/INFO]: [voicechat] Received secret request of Henri_Sama (20)
+[11:34:25] [Server thread/INFO]: [voicechat] Sent secret to Henri_Sama
+[11:34:25] [Server thread/INFO]: Receiving client config
