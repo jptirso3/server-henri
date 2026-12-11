@@ -652,6 +652,7 @@
       "golden_carrot": "2026-12-08 23:13:48 +0000",
       "beetroot": "2026-12-11 00:40:56 +0000",
       "apple": "2026-12-08 21:30:04 +0000",
+      "potato": "2026-12-11 11:06:30 +0000",
       "cooked_cod": "2026-12-08 21:56:00 +0000",
       "cooked_salmon": "2026-12-08 21:59:36 +0000",
       "carrot": "2026-12-08 00:09:24 +0000"
@@ -5351,6 +5352,12 @@
   "vinery:recipes/grass_slab": {
     "criteria": {
       "has_grass_block": "2026-12-11 00:43:46 +0000"
+    },
+    "done": true
+  },
+  "minecraft:story/lava_bucket": {
+    "criteria": {
+      "lava_bucket": "2026-12-11 11:13:40 +0000"
     },
     "done": true
   },
