@@ -320,3 +320,32 @@
 [11:34:25] [Server thread/INFO]: [voicechat] Received secret request of Henri_Sama (20)
 [11:34:25] [Server thread/INFO]: [voicechat] Sent secret to Henri_Sama
 [11:34:25] [Server thread/INFO]: Receiving client config
+[12:09:25] [Worker-Main-13/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/12953, l='ServerLevel[world]', x=41.00, y=31.00, z=293.00] as it would cause deadlock
+[12:09:25] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/12957, l='ServerLevel[world]', x=41.00, y=31.00, z=293.00] as it would cause deadlock
+[12:09:26] [Worker-Main-12/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/12961, l='ServerLevel[world]', x=129.00, y=31.00, z=296.00] as it would cause deadlock
+[12:09:26] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/12963, l='ServerLevel[world]', x=129.00, y=31.00, z=296.00] as it would cause deadlock
+[12:10:04] [Worker-Main-12/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/13004, l='ServerLevel[world]', x=121.00, y=31.00, z=307.00] as it would cause deadlock
+[12:10:04] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/13007, l='ServerLevel[world]', x=121.00, y=31.00, z=307.00] as it would cause deadlock
+[12:21:37] [Server thread/WARN]: Horse (vehicle of Henri_Sama) moved wrongly! 0.2732887762081191
+[12:21:37] [Server thread/WARN]: Horse (vehicle of Henri_Sama) moved wrongly! 0.9346330246265779
+[12:21:38] [Server thread/WARN]: Horse (vehicle of Henri_Sama) moved wrongly! 0.5979772281319811
+[12:21:38] [Server thread/WARN]: Horse (vehicle of Henri_Sama) moved wrongly! 0.28066024376721543
+[12:21:38] [Server thread/WARN]: Horse (vehicle of Henri_Sama) moved wrongly! 0.9496608298010187
+[12:21:38] [Server thread/WARN]: Horse (vehicle of Henri_Sama) moved wrongly! 0.6192506634494066
+[12:24:59] [Server thread/WARN]: Horse (vehicle of Henri_Sama) moved wrongly! 0.2560428971719375
+[12:24:59] [Server thread/WARN]: Horse (vehicle of Henri_Sama) moved wrongly! 0.9338538618649181
+[12:24:59] [Server thread/WARN]: Horse (vehicle of Henri_Sama) moved wrongly! 0.5694556596226903
+[12:25:01] [Server thread/WARN]: Horse (vehicle of Henri_Sama) moved wrongly! 0.33268164933300426
+[12:25:01] [Server thread/WARN]: Horse (vehicle of Henri_Sama) moved wrongly! 0.8686569354351228
+[12:25:01] [Server thread/WARN]: Horse (vehicle of Henri_Sama) moved wrongly! 0.46711299771988735
+[12:25:01] [Server thread/WARN]: Horse (vehicle of Henri_Sama) moved wrongly! 1.0
+[12:25:02] [Server thread/WARN]: Horse (vehicle of Henri_Sama) moved wrongly! 0.27705356291404115
+[12:25:02] [Server thread/WARN]: Horse (vehicle of Henri_Sama) moved wrongly! 0.7086909583255014
+[12:25:02] [Server thread/WARN]: Horse (vehicle of Henri_Sama) moved wrongly! 1.2285237885921845
+[12:27:20] [Server thread/WARN]: Horse (vehicle of Henri_Sama) moved wrongly! 0.31001836258531945
+[12:27:20] [Server thread/WARN]: Horse (vehicle of Henri_Sama) moved wrongly! 0.40786286995205323
+[12:27:20] [Server thread/WARN]: Horse (vehicle of Henri_Sama) moved wrongly! 0.7794774723016937
+[12:27:20] [Server thread/WARN]: Horse (vehicle of Henri_Sama) moved wrongly! 0.9783210368231421
+[12:32:04] [Server thread/WARN]: Horse (vehicle of Henri_Sama) moved wrongly! 0.3774062924221653
+[12:32:04] [Server thread/WARN]: Horse (vehicle of Henri_Sama) moved wrongly! 1.0
+[12:32:04] [Server thread/WARN]: Horse (vehicle of Henri_Sama) moved wrongly! 1.0
