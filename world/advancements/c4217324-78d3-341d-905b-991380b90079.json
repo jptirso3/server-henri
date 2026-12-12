@@ -426,7 +426,8 @@
   },
   "lootr:social": {
     "criteria": {
-      "opened_chest": "2026-12-08 20:43:04 +0000"
+      "opened_chest": "2026-12-08 20:43:04 +0000",
+      "opened_cart": "2026-12-12 15:37:04 +0000"
     },
     "done": false
   },
@@ -1205,10 +1206,12 @@
       "minecraft:pillager": "2026-12-09 15:50:31 +0000",
       "minecraft:skeleton": "2026-12-08 22:02:46 +0000",
       "minecraft:enderman": "2026-12-08 23:11:15 +0000",
+      "minecraft:witch": "2026-12-12 15:47:53 +0000",
       "minecraft:spider": "2026-12-08 21:38:35 +0000",
       "minecraft:zombie": "2026-12-08 22:02:15 +0000",
       "minecraft:creeper": "2026-12-09 15:50:46 +0000",
-      "minecraft:zombie_villager": "2026-12-11 14:48:55 +0000"
+      "minecraft:zombie_villager": "2026-12-11 14:48:55 +0000",
+      "minecraft:bogged": "2026-12-12 15:27:03 +0000"
     },
     "done": false
   },
@@ -4701,21 +4704,45 @@
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/stone_bricks": {
-    "criteria": {
-      "has_stone": "2026-12-11 15:05:17 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/blast_furnace": {
-    "criteria": {
-      "has_smooth_stone": "2026-12-11 15:06:52 +0000"
-    },
-    "done": true
-  },
   "farm_and_charm:recipes/timber_well": {
     "criteria": {
       "has_bucket": "2026-12-11 14:46:20 +0000"
+    },
+    "done": true
+  },
+  "bakery:recipes/butter": {
+    "criteria": {
+      "has_water_bucket": "2026-12-11 14:57:29 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/misc/salt_bucket_smelting": {
+    "criteria": {
+      "has_ingredients": "2026-12-11 14:57:29 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/misc/salt_bucket_campfire": {
+    "criteria": {
+      "has_ingredients": "2026-12-11 14:57:29 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/misc/salt_bucket_smoking": {
+    "criteria": {
+      "has_ingredients": "2026-12-11 14:57:29 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/brewing/cauldron": {
+    "criteria": {
+      "has_water_bucket": "2026-12-11 14:57:29 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/stone_bricks": {
+    "criteria": {
+      "has_stone": "2026-12-11 15:05:17 +0000"
     },
     "done": true
   },
@@ -4728,12 +4755,6 @@
   "minecraft:recipes/building_blocks/stone_slab": {
     "criteria": {
       "has_stone": "2026-12-11 15:05:17 +0000"
-    },
-    "done": true
-  },
-  "bakery:recipes/butter": {
-    "criteria": {
-      "has_water_bucket": "2026-12-11 14:57:29 +0000"
     },
     "done": true
   },
@@ -4767,18 +4788,6 @@
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/smooth_stone_slab": {
-    "criteria": {
-      "has_smooth_stone": "2026-12-11 15:06:52 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/smooth_stone_slab_from_smooth_stone_stonecutting": {
-    "criteria": {
-      "has_smooth_stone": "2026-12-11 15:06:52 +0000"
-    },
-    "done": true
-  },
   "minecraft:recipes/decorations/stone_brick_walls_from_stone_stonecutting": {
     "criteria": {
       "has_stone": "2026-12-11 15:05:17 +0000"
@@ -4788,12 +4797,6 @@
   "minecraft:recipes/building_blocks/stone_brick_slab_from_stone_stonecutting": {
     "criteria": {
       "has_stone": "2026-12-11 15:05:17 +0000"
-    },
-    "done": true
-  },
-  "braziliandelight:recipes/misc/salt_bucket_smelting": {
-    "criteria": {
-      "has_ingredients": "2026-12-11 14:57:29 +0000"
     },
     "done": true
   },
@@ -4809,33 +4812,15 @@
     },
     "done": true
   },
-  "braziliandelight:recipes/misc/salt_bucket_campfire": {
-    "criteria": {
-      "has_ingredients": "2026-12-11 14:57:29 +0000"
-    },
-    "done": true
-  },
-  "braziliandelight:recipes/misc/salt_bucket_smoking": {
-    "criteria": {
-      "has_ingredients": "2026-12-11 14:57:29 +0000"
-    },
-    "done": true
-  },
   "minecraft:recipes/building_blocks/chiseled_stone_bricks_stone_from_stonecutting": {
     "criteria": {
       "has_stone": "2026-12-11 15:05:17 +0000"
     },
     "done": true
   },
-  "minecraft:recipes/misc/yellow_dye_from_sunflower": {
+  "minecraft:recipes/building_blocks/stone_stairs": {
     "criteria": {
-      "has_sunflower": "2026-12-11 15:36:01 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/brewing/cauldron": {
-    "criteria": {
-      "has_water_bucket": "2026-12-11 14:57:29 +0000"
+      "has_stone": "2026-12-11 15:05:17 +0000"
     },
     "done": true
   },
@@ -4845,15 +4830,63 @@
     },
     "done": true
   },
+  "minecraft:recipes/decorations/blast_furnace": {
+    "criteria": {
+      "has_smooth_stone": "2026-12-11 15:06:52 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/smooth_stone_slab": {
+    "criteria": {
+      "has_smooth_stone": "2026-12-11 15:06:52 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/smooth_stone_slab_from_smooth_stone_stonecutting": {
+    "criteria": {
+      "has_smooth_stone": "2026-12-11 15:06:52 +0000"
+    },
+    "done": true
+  },
   "vinery:recipes/grass_slab": {
     "criteria": {
       "has_grass_block": "2026-12-11 15:09:53 +0000"
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/stone_stairs": {
+  "minecraft:recipes/misc/yellow_dye_from_sunflower": {
     "criteria": {
-      "has_stone": "2026-12-11 15:05:17 +0000"
+      "has_sunflower": "2026-12-11 15:36:01 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:main/place_cooking_pot": {
+    "criteria": {
+      "cooking_pot": "2026-12-12 15:50:51 +0000"
+    },
+    "done": true
+  },
+  "lootr:1cart": {
+    "criteria": {
+      "opened_cart": "2026-12-12 15:37:04 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/creeper_banner_pattern": {
+    "criteria": {
+      "has_creeper_head": "2026-12-12 16:01:04 +0000"
+    },
+    "done": true
+  },
+  "lootr:10loot": {
+    "criteria": {
+      "opened_10": "2026-12-12 15:45:16 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/nether_brick": {
+    "criteria": {
+      "has_netherrack": "2026-12-12 15:16:02 +0000"
     },
     "done": true
   },
