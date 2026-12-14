@@ -675,6 +675,11 @@ cleanup() {
     fi
     MINECRAFT_PID=""
 
+    if [[ "$SERVER_STARTED" == "1" ]]; then
+        echo "Enviando notificação offline ao Discord..."
+        bash "$SCRIPT_DIR/discord_offline.sh"             || echo "Falha ao enviar notificação offline."
+    fi
+
     if [[ -n "$COMMIT_PID" ]]; then
         echo "Encerrando agendamento de commits..."
         kill -TERM "$COMMIT_PID" 2>/dev/null
@@ -870,6 +875,9 @@ if [[ "$READY" != "1" ]]; then
 fi
 
 SERVER_STARTED=1
+
+echo "Enviando notificação online ao Discord..."
+bash "$SCRIPT_DIR/discord_notify.sh" "${PLAYIT_HOST}:${PLAYIT_PORT}"     || echo "Falha ao enviar notificação online."
 
 echo
 echo "========================================"
