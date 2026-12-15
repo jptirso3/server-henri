@@ -5140,10 +5140,13 @@
     "criteria": {
       "bakery:sweetberry_glazed_cookie": "2026-12-15 12:20:59 +0000",
       "bakery:baguette": "2026-12-14 13:57:32 +0000",
+      "bakery:strawberry_cupcake": "2026-12-15 12:26:59 +0000",
       "bakery:sweetberry_jam": "2026-12-15 11:40:17 +0000",
       "bakery:strawberry_jam": "2026-12-15 12:13:18 +0000",
       "bakery:sweetberry_cake": "2026-12-15 11:40:55 +0000",
-      "bakery:strawberry_glazed_cookie": "2026-12-15 12:17:46 +0000"
+      "bakery:apple_cupcake": "2026-12-15 12:25:13 +0000",
+      "bakery:strawberry_glazed_cookie": "2026-12-15 12:17:46 +0000",
+      "bakery:apple_jam": "2026-12-15 12:25:05 +0000"
     },
     "done": false
   },
@@ -5351,11 +5354,29 @@
     },
     "done": true
   },
+  "farmersdelight:recipes/food/nether_salad": {
+    "criteria": {
+      "has_bowl": "2026-12-15 12:32:19 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/prismarine_waystone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
+  },
   "bakery:main/get_all_cakes": {
     "criteria": {
       "bakery:sweetberry_cake": "2026-12-15 11:40:55 +0000"
     },
     "done": false
+  },
+  "waystones:recipes/decorations/black_sharestone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
   },
   "farmersdelight:recipes/food/milk_bottle": {
     "criteria": {
@@ -5375,9 +5396,21 @@
     },
     "done": true
   },
+  "waystones:recipes/decorations/magenta_sharestone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
+  },
   "moredelight:recipes/cooking/potato_salad": {
     "criteria": {
       "has_any_ingredient": "2026-12-15 11:35:52 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/purple_portstone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
     },
     "done": true
   },
@@ -5387,9 +5420,27 @@
     },
     "done": true
   },
+  "waystones:recipes/decorations/light_blue_sharestone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
+  },
   "bakery:main/place_cooking_pot": {
     "criteria": {
       "small_cooking_pot": "2026-12-15 11:36:48 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/light_gray_sharestone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/brown_portstone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
     },
     "done": true
   },
@@ -5399,9 +5450,39 @@
     },
     "done": true
   },
+  "farm_and_charm:main/place_roaster": {
+    "criteria": {
+      "roaster": "2026-12-15 12:39:31 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/lime_sharestone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
+  },
   "braziliandelight:farmersdelight/recipes/cooking/angu_cooking_pot": {
     "criteria": {
       "has_deltaboxlib_salt": "2026-12-15 11:59:36 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/red_nether_bricks_waystone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/orange_sharestone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/black_portstone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
     },
     "done": true
   },
@@ -5411,9 +5492,39 @@
     },
     "done": true
   },
+  "farm_and_charm:main/place_cooking_pot": {
+    "criteria": {
+      "cooking_pot": "2026-12-15 12:35:00 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/yellow_portstone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/yellow_sharestone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/mud_bricks_waystone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
+  },
   "farmersdelight:recipes/cooking/pumpkin_soup": {
     "criteria": {
       "has_any_ingredient": "2026-12-15 11:35:52 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/lime_portstone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
     },
     "done": true
   },
@@ -5423,12 +5534,31 @@
     },
     "done": true
   },
+  "waystones:recipes/decorations/blue_portstone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/food/broa": {
+    "criteria": {
+      "has_deltaboxlib_butter": "2026-12-15 12:30:12 +0000"
+    },
+    "done": true
+  },
   "bakery:main/get_all_jams": {
     "criteria": {
       "bakery:sweetberry_jam": "2026-12-15 11:40:17 +0000",
-      "bakery:strawberry_jam": "2026-12-15 12:13:18 +0000"
+      "bakery:strawberry_jam": "2026-12-15 12:13:18 +0000",
+      "bakery:apple_jam": "2026-12-15 12:25:05 +0000"
     },
     "done": false
+  },
+  "waystones:recipes/decorations/white_portstone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
   },
   "braziliandelight:farmersdelight/recipes/cooking/corn_porridge_cooking_pot": {
     "criteria": {
@@ -5442,9 +5572,75 @@
     },
     "done": true
   },
+  "moredelight:recipes/food/chicken_salad": {
+    "criteria": {
+      "has_bowl": "2026-12-15 12:32:19 +0000"
+    },
+    "done": true
+  },
   "farmersdelight:recipes/cooking/glow_berry_custard": {
     "criteria": {
       "has_any_ingredient": "2026-12-15 11:35:52 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/end_stone_waystone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/purpur_waystone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/red_sharestone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/cyan_sharestone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/purple_sharestone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/deepslate_waystone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/cyan_portstone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/gray_sharestone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/green_sharestone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/brown_sharestone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
     },
     "done": true
   },
@@ -5454,9 +5650,57 @@
     },
     "done": true
   },
+  "waystones:recipes/decorations/red_portstone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/gray_portstone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:farmersdelight/recipes/cooking/buttered_corn_cooking_pot": {
+    "criteria": {
+      "has_deltaboxlib_butter": "2026-12-15 12:30:12 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/blue_sharestone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
+  },
+  "farm_and_charm:main/cook_everything": {
+    "criteria": {
+      "farm_and_charm:yeast": "2026-12-15 12:36:14 +0000"
+    },
+    "done": false
+  },
+  "waystones:recipes/decorations/mossy_waystone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/mixed_salad": {
+    "criteria": {
+      "has_bowl": "2026-12-15 12:32:19 +0000"
+    },
+    "done": true
+  },
   "braziliandelight:recipes/food/powdered_peanut_candy": {
     "criteria": {
       "has_deltaboxlib_salt": "2026-12-15 11:59:36 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:farmersdelight/recipes/cooking/couscous_cooking_pot": {
+    "criteria": {
+      "has_deltaboxlib_butter": "2026-12-15 12:30:12 +0000"
     },
     "done": true
   },
@@ -5466,11 +5710,47 @@
     },
     "done": true
   },
+  "waystones:recipes/decorations/light_blue_portstone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/magenta_portstone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/green_portstone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/orange_portstone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
+  },
+  "bakery:main/get_yeast": {
+    "criteria": {
+      "get_yeast": "2026-12-15 12:36:14 +0000"
+    },
+    "done": true
+  },
   "braziliandelight:farmersdelight/recipes/cooking/corn_meal_cooking_pot": {
     "criteria": {
       "has_deltaboxlib_salt": "2026-12-15 11:59:36 +0000"
     },
     "done": true
+  },
+  "farm_and_charm:main/make_everything": {
+    "criteria": {
+      "farm_and_charm:oat_pancake": "2026-12-15 12:42:00 +0000"
+    },
+    "done": false
   },
   "braziliandelight:recipes/food/cheese_bread_smoking": {
     "criteria": {
@@ -5484,17 +5764,67 @@
     },
     "done": true
   },
+  "waystones:recipes/decorations/blackstone_waystone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/pink_portstone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/food/collard_greens_farofa": {
+    "criteria": {
+      "has_deltaboxlib_butter": "2026-12-15 12:30:12 +0000"
+    },
+    "done": true
+  },
   "braziliandelight:coxinha_craft": {
     "criteria": {
       "has_item.braziliandelight.coxinha": "2026-12-15 12:05:06 +0000"
     },
     "done": true
   },
+  "waystones:recipes/decorations/pink_sharestone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
+  },
   "bakery:main/get_all_caked_goods": {
     "criteria": {
       "bakery:sweetberry_glazed_cookie": "2026-12-15 12:20:59 +0000",
+      "bakery:strawberry_cupcake": "2026-12-15 12:26:59 +0000",
       "bakery:sweetberry_cake": "2026-12-15 11:40:55 +0000",
-      "bakery:strawberry_glazed_cookie": "2026-12-15 12:17:46 +0000"
+      "bakery:strawberry_glazed_cookie": "2026-12-15 12:17:46 +0000",
+      "bakery:apple_cupcake": "2026-12-15 12:25:13 +0000"
+    },
+    "done": false
+  },
+  "waystones:recipes/decorations/sandy_waystone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/waystone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/light_gray_portstone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
+  },
+  "farm_and_charm:main/roast_everything": {
+    "criteria": {
+      "farm_and_charm:oat_pancake": "2026-12-15 12:42:00 +0000"
     },
     "done": false
   },
