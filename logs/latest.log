@@ -1,8 +1,8 @@
-[10:52:28] [main/INFO]: Loading Minecraft 1.21.1 with Fabric Loader 0.20.1
-[10:52:29] [ForkJoinPool-1-worker-3/WARN]: Mod cpm uses the version 0.6.27a which isn't compatible with Loader's extended semantic version format (Could not parse version number component '27a'!), SemVer is recommended for reliably evaluating dependencies and prioritizing newer version
-[10:52:32] [ForkJoinPool-1-worker-1/WARN]: The mod "cosmeticarmorreworkedforked" contains invalid entries in its mod json:
+[15:02:12] [main/INFO]: Loading Minecraft 1.21.1 with Fabric Loader 0.20.1
+[15:02:12] [ForkJoinPool-1-worker-3/WARN]: Mod cpm uses the version 0.6.27a which isn't compatible with Loader's extended semantic version format (Could not parse version number component '27a'!), SemVer is recommended for reliably evaluating dependencies and prioritizing newer version
+[15:02:13] [ForkJoinPool-1-worker-4/WARN]: The mod "cosmeticarmorreworkedforked" contains invalid entries in its mod json:
 - Unsupported root entry "credits" at line 7 column 12
-[10:52:34] [main/INFO]: Loading 143 mods:
+[15:02:13] [main/INFO]: Loading 143 mods:
 	- accessories 1.1.0-beta.54+1.21.1
 	- appleskin 3.0.6+mc1.21
 	- architectury 13.0.12
@@ -151,302 +151,147 @@
 	   |-- com_twelvemonkeys_imageio_imageio-core 3.12.0
 	   |-- com_twelvemonkeys_imageio_imageio-metadata 3.12.0
 	   \-- com_twelvemonkeys_imageio_imageio-webp 3.12.0
-[10:52:35] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/workspaces/server-henri/libraries/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
-[10:52:36] [main/WARN]: Reference map 'balm.refmap.json' for balm.mixins.json could not be read. If this is a development environment you can ignore this message
-[10:52:36] [main/WARN]: Reference map 'balm.refmap.json' for balm.fabric.mixins.json could not be read. If this is a development environment you can ignore this message
-[10:52:36] [main/WARN]: Reference map 'coroutil.refmap.json' for coroutil_fabric.mixins.json could not be read. If this is a development environment you can ignore this message
-[10:52:36] [main/WARN]: Reference map 'forgeconfigapiport.common.refmap.json' for forgeconfigapiport.common.mixins.json could not be read. If this is a development environment you can ignore this message
-[10:52:36] [main/INFO]: Option 'mixin.entity.collisions.fluid' requires 'mixin.util.block_tracking=true' but found 'false'. Setting 'mixin.entity.collisions.fluid=false'.
-[10:52:36] [main/INFO]: Option 'mixin.experimental.entity.block_caching.block_support' requires 'mixin.util.block_tracking=true' but found 'false'. Setting 'mixin.experimental.entity.block_caching.block_support=false'.
-[10:52:36] [main/INFO]: Option 'mixin.experimental.entity.block_caching.fluid_pushing' requires 'mixin.util.block_tracking=true' but found 'false'. Setting 'mixin.experimental.entity.block_caching.fluid_pushing=false'.
-[10:52:36] [main/INFO]: Option 'mixin.experimental.entity.block_caching.block_touching' requires 'mixin.util.block_tracking=true' but found 'false'. Setting 'mixin.experimental.entity.block_caching.block_touching=false'.
-[10:52:36] [main/INFO]: Option 'mixin.experimental.entity.block_caching.suffocation' requires 'mixin.util.block_tracking=true' but found 'false'. Setting 'mixin.experimental.entity.block_caching.suffocation=false'.
-[10:52:36] [main/INFO]: Option 'mixin.experimental.entity.block_caching' requires 'mixin.util.block_tracking=true' but found 'false'. Setting 'mixin.experimental.entity.block_caching=false'.
-[10:52:36] [main/INFO]: Loaded configuration file for Lithium: 150 options available, 0 override(s) found
-[10:52:36] [main/INFO]: Loaded configuration file for ModernFix 5.25.1+mc1.21.1: 65 options available, 0 override(s) found
-[10:52:36] [main/INFO]: Applying Nashorn fix
-[10:52:36] [main/INFO]: Successfully started async appender with [ServerGuiConsole, SysOut, File]
-[10:52:36] [main/WARN]: Reference map 'waystones.refmap.json' for waystones.mixins.json could not be read. If this is a development environment you can ignore this message
-[10:52:36] [main/WARN]: Reference map 'waystones.refmap.json' for waystones.fabric.mixins.json could not be read. If this is a development environment you can ignore this message
-[10:52:36] [main/WARN]: Reference map 'yet_another_config_lib_v3.refmap.json' for yacl.mixins.json could not be read. If this is a development environment you can ignore this message
-[10:52:36] [main/WARN]: Reference map 'yet_another_config_lib_v3.refmap.json' for yacl-fabric.mixins.json could not be read. If this is a development environment you can ignore this message
-[10:52:37] [main/WARN]: Error loading class: net/minecraft/class_906 (java.lang.ClassNotFoundException: net/minecraft/class_906)
-[10:52:37] [main/WARN]: @Mixin target net.minecraft.class_906 was not found porting_lib_item_abilities.mixins.json:FishingHookRendererMixin from mod porting_lib_item_abilities
-[10:52:37] [main/WARN]: Error loading class: dev/emi/trinkets/api/LivingEntityTrinketComponent (java.lang.ClassNotFoundException: dev/emi/trinkets/api/LivingEntityTrinketComponent)
-[10:52:37] [main/WARN]: Error loading class: com/tom/storagemod/block/entity/StorageTerminalBlockEntity (java.lang.ClassNotFoundException: com/tom/storagemod/block/entity/StorageTerminalBlockEntity)
-[10:52:38] [main/WARN]: Error loading class: com/simibubi/create/content/schematics/SchematicPrinter (java.lang.ClassNotFoundException: com/simibubi/create/content/schematics/SchematicPrinter)
-[10:52:38] [main/WARN]: Error loading class: net/minecraft/class_287 (java.lang.ClassNotFoundException: net/minecraft/class_287)
-[10:52:38] [main/WARN]: @Mixin target net.minecraft.class_287 was not found owo.mixins.json:BufferBuilderAccessor from mod owo
-[10:52:38] [main/WARN]: Error loading class: net/minecraft/class_437 (java.lang.ClassNotFoundException: net/minecraft/class_437)
-[10:52:38] [main/WARN]: @Mixin target net.minecraft.class_437 was not found owo.mixins.json:ScreenAccessor from mod owo
-[10:52:38] [main/WARN]: Error loading class: xyz/nucleoid/server/translations/impl/language/SystemDelegatedLanguage (java.lang.ClassNotFoundException: xyz/nucleoid/server/translations/impl/language/SystemDelegatedLanguage)
-[10:52:38] [main/WARN]: Error loading class: net/minecraft/class_638 (java.lang.ClassNotFoundException: net/minecraft/class_638)
-[10:52:38] [main/WARN]: @Mixin target net.minecraft.class_638 was not found porting_lib_level_events.mixins.json:client.ClientLevelMixin from mod porting_lib_level_events
-[10:52:38] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
-[10:52:39] [main/INFO]: Loading Generated Config Loaders...
-[10:52:40] [main/INFO]: Injecting BlockStateBase cache population hook into getOpacityIfCached from ca.spottedleaf.starlight.mixin.common.blockstate.BlockStateBaseMixin
-[10:52:40] [main/INFO]: Injecting BlockStateBase cache population hook into isConditionallyFullOpaque from ca.spottedleaf.starlight.mixin.common.blockstate.BlockStateBaseMixin
-[10:52:41] [main/WARN]: Static binding violation: PRIVATE @Overwrite method method_21740 in modernfix-common.mixins.json:perf.remove_biome_temperature_cache.BiomeMixin from mod modernfix cannot reduce visibiliy of PUBLIC target method, visibility will be upgraded.
-[10:52:41] [main/WARN]: Method overwrite conflict for method_21740 in modernfix-common.mixins.json:perf.remove_biome_temperature_cache.BiomeMixin from mod modernfix, previously written by net.caffeinemc.mods.lithium.mixin.world.temperature_cache.BiomeMixin. Skipping method.
-[10:52:43] [main/ERROR]: No data fixer registered for ancient_skeleton
-[10:52:44] [main/INFO]: Vanilla bootstrap took 5122 milliseconds
-[10:52:44] [main/INFO]: Registering Listeners!
-[10:52:44] [main/INFO]: Registering C2S receiver with id bakery:set_sign_text
-[10:52:44] [main/INFO]: Mod proxy balm:permissions resolved as net.blay09.mods.balm.common.permission.CommonBalmPermissions@5c66168c
-[10:52:45] [main/ERROR]: No data fixer registered for braziliandelight:repugnant_arrow
-[10:52:45] [main/ERROR]: No data fixer registered for braziliandelight:coconut
-[10:52:45] [main/INFO]: Loading Collective version 8.88.
-[10:52:45] [main/INFO]: fabric loader environment detected
-[10:52:46] [main/INFO]: Customizable Player Models Initialized
-[10:52:46] [main/INFO]: Customizable Player Models API initialized: Loaded plugins: (0)
+[15:02:13] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/workspaces/server-henri/libraries/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[15:02:13] [main/WARN]: Reference map 'balm.refmap.json' for balm.mixins.json could not be read. If this is a development environment you can ignore this message
+[15:02:13] [main/WARN]: Reference map 'balm.refmap.json' for balm.fabric.mixins.json could not be read. If this is a development environment you can ignore this message
+[15:02:13] [main/WARN]: Reference map 'coroutil.refmap.json' for coroutil_fabric.mixins.json could not be read. If this is a development environment you can ignore this message
+[15:02:14] [main/WARN]: Reference map 'forgeconfigapiport.common.refmap.json' for forgeconfigapiport.common.mixins.json could not be read. If this is a development environment you can ignore this message
+[15:02:14] [main/INFO]: Option 'mixin.entity.collisions.fluid' requires 'mixin.util.block_tracking=true' but found 'false'. Setting 'mixin.entity.collisions.fluid=false'.
+[15:02:14] [main/INFO]: Option 'mixin.experimental.entity.block_caching.block_support' requires 'mixin.util.block_tracking=true' but found 'false'. Setting 'mixin.experimental.entity.block_caching.block_support=false'.
+[15:02:14] [main/INFO]: Option 'mixin.experimental.entity.block_caching.fluid_pushing' requires 'mixin.util.block_tracking=true' but found 'false'. Setting 'mixin.experimental.entity.block_caching.fluid_pushing=false'.
+[15:02:14] [main/INFO]: Option 'mixin.experimental.entity.block_caching.block_touching' requires 'mixin.util.block_tracking=true' but found 'false'. Setting 'mixin.experimental.entity.block_caching.block_touching=false'.
+[15:02:14] [main/INFO]: Option 'mixin.experimental.entity.block_caching.suffocation' requires 'mixin.util.block_tracking=true' but found 'false'. Setting 'mixin.experimental.entity.block_caching.suffocation=false'.
+[15:02:14] [main/INFO]: Option 'mixin.experimental.entity.block_caching' requires 'mixin.util.block_tracking=true' but found 'false'. Setting 'mixin.experimental.entity.block_caching=false'.
+[15:02:14] [main/INFO]: Loaded configuration file for Lithium: 150 options available, 0 override(s) found
+[15:02:14] [main/INFO]: Loaded configuration file for ModernFix 5.25.1+mc1.21.1: 65 options available, 0 override(s) found
+[15:02:14] [main/INFO]: Applying Nashorn fix
+[15:02:14] [main/INFO]: Successfully started async appender with [ServerGuiConsole, SysOut, File]
+[15:02:14] [main/WARN]: Reference map 'waystones.refmap.json' for waystones.mixins.json could not be read. If this is a development environment you can ignore this message
+[15:02:14] [main/WARN]: Reference map 'waystones.refmap.json' for waystones.fabric.mixins.json could not be read. If this is a development environment you can ignore this message
+[15:02:14] [main/WARN]: Reference map 'yet_another_config_lib_v3.refmap.json' for yacl.mixins.json could not be read. If this is a development environment you can ignore this message
+[15:02:14] [main/WARN]: Reference map 'yet_another_config_lib_v3.refmap.json' for yacl-fabric.mixins.json could not be read. If this is a development environment you can ignore this message
+[15:02:14] [main/WARN]: Error loading class: net/minecraft/class_906 (java.lang.ClassNotFoundException: net/minecraft/class_906)
+[15:02:14] [main/WARN]: @Mixin target net.minecraft.class_906 was not found porting_lib_item_abilities.mixins.json:FishingHookRendererMixin from mod porting_lib_item_abilities
+[15:02:14] [main/WARN]: Error loading class: dev/emi/trinkets/api/LivingEntityTrinketComponent (java.lang.ClassNotFoundException: dev/emi/trinkets/api/LivingEntityTrinketComponent)
+[15:02:14] [main/WARN]: Error loading class: com/tom/storagemod/block/entity/StorageTerminalBlockEntity (java.lang.ClassNotFoundException: com/tom/storagemod/block/entity/StorageTerminalBlockEntity)
+[15:02:15] [main/WARN]: Error loading class: com/simibubi/create/content/schematics/SchematicPrinter (java.lang.ClassNotFoundException: com/simibubi/create/content/schematics/SchematicPrinter)
+[15:02:15] [main/WARN]: Error loading class: net/minecraft/class_287 (java.lang.ClassNotFoundException: net/minecraft/class_287)
+[15:02:15] [main/WARN]: @Mixin target net.minecraft.class_287 was not found owo.mixins.json:BufferBuilderAccessor from mod owo
+[15:02:15] [main/WARN]: Error loading class: net/minecraft/class_437 (java.lang.ClassNotFoundException: net/minecraft/class_437)
+[15:02:15] [main/WARN]: @Mixin target net.minecraft.class_437 was not found owo.mixins.json:ScreenAccessor from mod owo
+[15:02:15] [main/WARN]: Error loading class: xyz/nucleoid/server/translations/impl/language/SystemDelegatedLanguage (java.lang.ClassNotFoundException: xyz/nucleoid/server/translations/impl/language/SystemDelegatedLanguage)
+[15:02:15] [main/WARN]: Error loading class: net/minecraft/class_638 (java.lang.ClassNotFoundException: net/minecraft/class_638)
+[15:02:15] [main/WARN]: @Mixin target net.minecraft.class_638 was not found porting_lib_level_events.mixins.json:client.ClientLevelMixin from mod porting_lib_level_events
+[15:02:15] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.5).
+[15:02:16] [main/INFO]: Loading Generated Config Loaders...
+[15:02:17] [main/INFO]: Injecting BlockStateBase cache population hook into getOpacityIfCached from ca.spottedleaf.starlight.mixin.common.blockstate.BlockStateBaseMixin
+[15:02:17] [main/INFO]: Injecting BlockStateBase cache population hook into isConditionallyFullOpaque from ca.spottedleaf.starlight.mixin.common.blockstate.BlockStateBaseMixin
+[15:02:18] [main/WARN]: Static binding violation: PRIVATE @Overwrite method method_21740 in modernfix-common.mixins.json:perf.remove_biome_temperature_cache.BiomeMixin from mod modernfix cannot reduce visibiliy of PUBLIC target method, visibility will be upgraded.
+[15:02:18] [main/WARN]: Method overwrite conflict for method_21740 in modernfix-common.mixins.json:perf.remove_biome_temperature_cache.BiomeMixin from mod modernfix, previously written by net.caffeinemc.mods.lithium.mixin.world.temperature_cache.BiomeMixin. Skipping method.
+[15:02:20] [main/ERROR]: No data fixer registered for ancient_skeleton
+[15:02:21] [main/INFO]: Vanilla bootstrap took 5354 milliseconds
+[15:02:22] [main/INFO]: Registering Listeners!
+[15:02:22] [main/INFO]: Registering C2S receiver with id bakery:set_sign_text
+[15:02:22] [main/INFO]: Mod proxy balm:permissions resolved as net.blay09.mods.balm.common.permission.CommonBalmPermissions@5c66168c
+[15:02:22] [main/ERROR]: No data fixer registered for braziliandelight:repugnant_arrow
+[15:02:22] [main/ERROR]: No data fixer registered for braziliandelight:coconut
+[15:02:22] [main/INFO]: Loading Collective version 8.88.
+[15:02:23] [main/INFO]: fabric loader environment detected
+[15:02:23] [main/INFO]: Customizable Player Models Initialized
+[15:02:23] [main/INFO]: Customizable Player Models API initialized: Loaded plugins: (0)
 
-[10:52:46] [main/ERROR]: No data fixer registered for deeperdarker:angler_fish
-[10:52:46] [main/ERROR]: No data fixer registered for deeperdarker:sculk_centipede
-[10:52:46] [main/ERROR]: No data fixer registered for deeperdarker:sculk_leech
-[10:52:46] [main/ERROR]: No data fixer registered for deeperdarker:sculk_snapper
-[10:52:46] [main/ERROR]: No data fixer registered for deeperdarker:shattered
-[10:52:46] [main/ERROR]: No data fixer registered for deeperdarker:shriek_worm
-[10:52:46] [main/ERROR]: No data fixer registered for deeperdarker:sludge
-[10:52:46] [main/ERROR]: No data fixer registered for deeperdarker:stalker
-[10:52:46] [main/ERROR]: No data fixer registered for crystallized_amber
-[10:52:46] [main/ERROR]: No data fixer registered for sculk_jaw
-[10:52:46] [main/ERROR]: No data fixer registered for farm_and_charm:rotten_tomato
-[10:52:46] [main/ERROR]: No data fixer registered for farm_and_charm:supply_cart
-[10:52:46] [main/ERROR]: No data fixer registered for farm_and_charm:plow
-[10:52:46] [main/ERROR]: No data fixer registered for farm_and_charm:seeder
-[10:52:46] [main/INFO]: Loaded config farmersdelight-common.json
-[10:52:46] [Collective Update Checker/WARN]: [Update] Collective has an update available: 8.88 -> 8.98
-[10:52:46] [main/INFO]: Registering C2S receiver with id foundation:block_info_request
-[10:52:46] [main/INFO]: Registering C2S receiver with id foundation:entity_info_request
-[10:52:46] [main/INFO]: Registering C2S receiver with id foundation:set_text
-[10:52:46] [main/INFO]: Registering C2S receiver with id foundation:place_recipe
-[10:52:47] [main/INFO]: Registering C2S receiver with id ftblibrary:edit_nbt_response
-[10:52:47] [main/INFO]: Registering C2S receiver with id ftblibrary:sync_config_to_server_packet
-[10:52:47] [main/INFO]: Registering C2S receiver with id ftbultimine:key_pressed_packet
-[10:52:47] [main/INFO]: Registering C2S receiver with id ftbultimine:mode_changed_packet
-[10:52:47] [main/INFO]: chyz: now i just need to painstakingly move jerry (the little tiny lil fella tiny guy man button) to correct spot when recipe book is opened
-[10:52:48] [main/ERROR]: No data fixer registered for hatdisplay
-[10:52:48] [main/INFO]: Loaded 293 hat entries from simplehats.json
-[10:52:48] [main/INFO]: Generated 294 hat items from hat entries.
-[10:52:48] [main/ERROR]: No data fixer registered for 
-[10:52:48] [main/ERROR]: No data fixer registered for vinery:mule
-[10:52:48] [main/ERROR]: No data fixer registered for vinery:wandering_winemaker
-[10:52:48] [main/INFO]: [voicechat] Compatibility version 20
-[10:52:48] [main/INFO]: [voicechat] Loading plugins
-[10:52:48] [main/INFO]: [voicechat] Loaded 0 plugin(s)
-[10:52:48] [main/INFO]: [voicechat] Initializing plugins
-[10:52:48] [main/INFO]: [voicechat] Initialized 0 plugin(s)
-[10:52:49] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
-[10:52:51] [Worker-Main-1/ERROR]: Couldn't load tag bettertrims:trim_materials/unobtainium as it is missing following references: #c:unobtainium (from bettertrims), #c:storage_blocks/unobtainium (from bettertrims)
-[10:52:51] [Worker-Main-1/ERROR]: Couldn't load tag bettertrims:trim_materials/manganese as it is missing following references: #c:ingots/manganese (from bettertrims), #c:storage_blocks/manganese (from bettertrims)
-[10:52:51] [Worker-Main-1/ERROR]: Couldn't load tag bettertrims:trim_materials/mythril as it is missing following references: #c:ingots/mythril (from bettertrims), #c:storage_blocks/mythril (from bettertrims)
-[10:52:51] [Worker-Main-1/ERROR]: Couldn't load tag bettertrims:trim_materials/kyber as it is missing following references: #c:ingots/kyber (from bettertrims), #c:storage_blocks/kyber (from bettertrims)
-[10:52:51] [Worker-Main-1/ERROR]: Couldn't load tag bettertrims:trim_materials/hallowed as it is missing following references: #c:ingots/hallowed (from bettertrims), #c:storage_blocks/hallowed (from bettertrims)
-[10:52:51] [Worker-Main-1/ERROR]: Couldn't load tag bettertrims:trim_materials/steel as it is missing following references: #c:ingots/steel (from bettertrims), #c:storage_blocks/steel (from bettertrims)
-[10:52:51] [Worker-Main-1/ERROR]: Couldn't load tag bettertrims:trim_materials/stormyx as it is missing following references: #c:ingots/stormyx (from bettertrims), #c:storage_blocks/stormyx (from bettertrims)
-[10:52:51] [Worker-Main-1/ERROR]: Couldn't load tag bettertrims:trim_materials/orichalcum as it is missing following references: #c:ingots/orichalcum (from bettertrims), #c:storage_blocks/orichalcum (from bettertrims)
-[10:52:51] [Worker-Main-1/ERROR]: Couldn't load tag bettertrims:trim_materials/silver as it is missing following references: #c:ingots/silver (from bettertrims), #c:storage_blocks/silver (from bettertrims)
-[10:52:51] [Worker-Main-1/ERROR]: Couldn't load tag bettertrims:trim_materials/runite as it is missing following references: #c:ingots/runite (from bettertrims), #c:storage_blocks/runite (from bettertrims)
-[10:52:51] [Worker-Main-1/ERROR]: Couldn't load tag bettertrims:trim_materials/celestium as it is missing following references: #c:ingots/celestium (from bettertrims), #c:storage_blocks/celestium (from bettertrims)
-[10:52:51] [Worker-Main-1/ERROR]: Couldn't load tag bettertrims:trim_materials/osmium as it is missing following references: #c:ingots/osmium (from bettertrims), #c:storage_blocks/osmium (from bettertrims)
-[10:52:51] [Worker-Main-1/ERROR]: Couldn't load tag bettertrims:trim_materials/banglum as it is missing following references: #c:ingots/banglum (from bettertrims), #c:storage_blocks/banglum (from bettertrims)
-[10:52:51] [Worker-Main-1/ERROR]: Couldn't load tag bettertrims:trim_materials/palladium as it is missing following references: #c:ingots/palladium (from bettertrims), #c:storage_blocks/palladium (from bettertrims)
-[10:52:51] [Worker-Main-1/ERROR]: Couldn't load tag bettertrims:trim_materials/prometheum as it is missing following references: #c:ingots/prometheum (from bettertrims), #c:storage_blocks/prometheum (from bettertrims)
-[10:52:51] [Worker-Main-1/ERROR]: Couldn't load tag bettertrims:trim_materials/tin as it is missing following references: #c:ingots/tin (from bettertrims), #c:storage_blocks/tin (from bettertrims)
-[10:52:51] [Worker-Main-1/ERROR]: Couldn't load tag bettertrims:trim_materials/starrite as it is missing following references: #c:starrite (from bettertrims), #c:storage_blocks/starrite (from bettertrims)
-[10:52:51] [Worker-Main-1/ERROR]: Couldn't load tag bettertrims:trim_materials/star_platinum as it is missing following references: #c:star_platinum (from bettertrims), #c:storage_blocks/star_platinum (from bettertrims)
-[10:52:51] [Worker-Main-1/ERROR]: Couldn't load tag bettertrims:trim_materials/carmot as it is missing following references: #c:ingots/carmot (from bettertrims), #c:storage_blocks/carmot (from bettertrims)
-[10:52:51] [Worker-Main-1/ERROR]: Couldn't load tag bettertrims:trim_materials/platinum as it is missing following references: #c:ingots/platinum (from bettertrims), #c:storage_blocks/platinum (from bettertrims)
-[10:52:51] [Worker-Main-1/ERROR]: Couldn't load tag bettertrims:trim_materials/midas_gold as it is missing following references: #c:ingots/midas_gold (from bettertrims), #c:storage_blocks/midas_gold (from bettertrims)
-[10:52:51] [Worker-Main-1/ERROR]: Couldn't load tag bettertrims:trim_materials/quadrillum as it is missing following references: #c:ingots/quadrillum (from bettertrims), #c:storage_blocks/quadrillum (from bettertrims)
-[10:52:51] [Worker-Main-1/ERROR]: Couldn't load tag bettertrims:trim_materials/durasteel as it is missing following references: #c:ingots/durasteel (from bettertrims), #c:storage_blocks/durasteel (from bettertrims)
-[10:52:51] [Worker-Main-1/ERROR]: Couldn't load tag bettertrims:trim_materials/metallurgium as it is missing following references: #c:ingots/metallurgium (from bettertrims), #c:storage_blocks/metallurgium (from bettertrims)
-[10:52:51] [Worker-Main-1/ERROR]: Couldn't load tag bettertrims:trim_materials/adamantite as it is missing following references: #c:ingots/adamantite (from bettertrims), #c:storage_blocks/adamantite (from bettertrims)
-[10:52:51] [Worker-Main-1/ERROR]: Couldn't load tag bettertrims:trim_materials/bronze as it is missing following references: #c:ingots/bronze (from bettertrims), #c:storage_blocks/bronze (from bettertrims)
-[10:52:51] [Worker-Main-1/ERROR]: Couldn't load tag bettertrims:trim_materials/aquarium as it is missing following references: #c:ingots/aquarium (from bettertrims), #c:storage_blocks/aquarium (from bettertrims)
-[10:52:51] [main/ERROR]: Failed to parse resource conditions for file of type recipe with id powah:energizing/uranium_to_uraninite, skipping: Unknown resource condition key: fabric:item_tags_populated
-[10:52:51] [main/INFO]: Loaded 3175 recipes
-[10:52:51] [main/INFO]: Loaded 2443 advancements
-[10:52:51] [main/WARN]: Initial datapack load took 2.495 s
-[10:52:51] [main/INFO]: Applied 675 biome modifications to 68 of 68 new biomes in 26.55 ms
-[10:52:51] [Server thread/INFO]: Starting minecraft server version 1.21.1
-[10:52:51] [Server thread/INFO]: Loading properties
-[10:52:51] [Server thread/INFO]: Default game type: SURVIVAL
-[10:52:51] [Server thread/INFO]: Generating keypair
-[10:52:52] [Server thread/INFO]: Starting Minecraft server on *:25565
-[10:52:52] [Server thread/INFO]: Using epoll channel type
-[10:52:52] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
-[10:52:52] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
-[10:52:52] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
-[10:52:52] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
-[10:52:52] [Server thread/INFO]: Preparing level "world"
-[10:52:52] [Server thread/INFO]: Changing watch distance to 10
-[10:52:52] [Server thread/INFO]: Changing watch distance to 10
-[10:52:52] [Server thread/INFO]: Changing watch distance to 10
-[10:52:52] [Server thread/INFO]: Changing watch distance to 10
-[10:52:52] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
-[10:52:52] [Server thread/WARN]: Method overwrite conflict for removeIf in modernfix-common.mixins.json:bugfix.paper_chunk_patches.SortedArraySetMixin from mod modernfix, previously written by net.caffeinemc.mods.lithium.mixin.collections.chunk_tickets.SortedArraySetMixin. Skipping method.
-[10:52:52] [Server thread/INFO]: [STDOUT]: [ScalableLux] Lighting scaling is disabled (due to low parallelism in the settings)
-[10:52:53] [Worker-Main-2/INFO]: Preparing spawn area: 0%
-[10:52:53] [Worker-Main-2/INFO]: Preparing spawn area: 0%
-[10:52:53] [Server thread/INFO]: Time elapsed: 744 ms
-[10:52:53] [Server thread/INFO]: Done (1.174s)! For help, type "help"
-[10:52:53] [Server thread/WARN]: Dedicated server took 33.779 seconds to load
-[10:52:53] [Server thread/WARN]: [voicechat] Running in offline mode - Voice chat encryption is not secure!
-[10:52:53] [VoiceChatServerThread/INFO]: [voicechat] Voice chat server started at port 24454
-[10:52:53] [Server thread/INFO]: [STDOUT]: Lithium Cached BlockState Flags are disabled!
-[10:53:16] [Server thread/INFO]: Henri_Sama[/127.69.142.164:60303] logged in with entity id 4 at (15369.532971706425, 12.0, 58.49906588734201)
-[10:53:17] [Server thread/INFO]: Sending server config values to client
-[10:53:17] [Server thread/INFO]: Henri_Sama joined the game
-[10:53:17] [Server thread/INFO]: Receiving client config
-[10:53:17] [Server thread/INFO]: [voicechat] Received secret request of Henri_Sama (20)
-[10:53:17] [Server thread/INFO]: [voicechat] Sent secret to Henri_Sama
-[10:55:38] [Server thread/INFO]: PlayitProbe[/127.43.136.195:40569] logged in with entity id 672 at (-4.5, 78.0, -9.5)
-[10:55:38] [Server thread/INFO]: Sending server config values to client
-[10:55:38] [Server thread/INFO]: PlayitProbe joined the game
-[10:55:46] [Server thread/INFO]: [Not Secure] <Henri_Sama> a
-[10:55:58] [Server thread/INFO]: PlayitProbe lost connection: Disconnected
-[10:55:58] [Server thread/INFO]: PlayitProbe left the game
-[10:55:58] [Server thread/INFO]: [voicechat] Disconnecting client PlayitProbe
-[11:02:19] [Server thread/INFO]: Mod proxy <unnamed> resolved as net.blay09.mods.balm.fabric.compat.trinkets.TrinketsIntegration@12e4b976
-[11:10:22] [Server thread/INFO]: Akira42752[/127.26.202.93:58801] logged in with entity id 3800 at (34.7099998689905, 68.0, 129.9606894261597)
-[11:10:22] [Server thread/INFO]: Sending server config values to client
-[11:10:22] [Server thread/INFO]: Akira42752 joined the game
-[11:10:23] [Server thread/INFO]: [voicechat] Received secret request of Akira42752 (20)
-[11:10:23] [Server thread/INFO]: [voicechat] Sent secret to Akira42752
-[11:10:23] [Server thread/INFO]: Receiving client config
-[11:10:42] [Server thread/INFO]: [Not Secure] <Henri_Sama> oi
-[11:10:46] [Server thread/INFO]: [Not Secure] <Akira42752> vc dps tem q me ensinar a ligar o sv
-[11:11:01] [Server thread/INFO]: [Not Secure] <Akira42752> com o bot
-[11:11:09] [Server thread/INFO]: [Not Secure] <Akira42752> pq o tirso n deu instruçoes direito
-[11:11:22] [Server thread/INFO]: [Not Secure] <Henri_Sama> claro
-[11:11:25] [Server thread/INFO]: [Not Secure] <Henri_Sama> é dboas
-[11:11:59] [Server thread/INFO]: [Not Secure] <Akira42752> ele falou q tem que criar um arquivo .env
-[11:12:01] [Server thread/INFO]: [Not Secure] <Henri_Sama> entra na call
-[11:12:04] [Server thread/INFO]: [Not Secure] <Akira42752> m sei que nome
-[11:12:07] [Server thread/INFO]: [Not Secure] <Akira42752> n sei aonde
-[11:36:48] [Server thread/INFO]: Akira42752 has made the advancement [Little Pot, Big Dreams]
-[11:38:58] [Server thread/INFO]: Henri_Sama has made the advancement [Little Pot, Big Dreams]
-[11:41:18] [Server thread/WARN]: Henri_Sama moved wrongly!
-[11:52:09] [Server thread/INFO]: Henri_Sama has reached the goal [Dinner's Served!]
-[11:56:28] [Server thread/INFO]: [Not Secure] <Henri_Sama> me ajuda
-[11:56:36] [Server thread/INFO]: [Not Secure] <Henri_Sama> pfv
-[11:57:50] [Server thread/INFO]: Henri_Sama has made the advancement [The Milky Way]
-[11:57:57] [Server thread/INFO]: Henri_Sama has made the advancement [And it condenses]
-[11:59:30] [Server thread/INFO]: Akira42752 has made the advancement [Salty Reserve]
-[12:00:02] [Server thread/INFO]: Henri_Sama has made the advancement [Artisan Cheese]
-[12:02:00] [Server thread/INFO]: Henri_Sama has made the advancement [Tropical Seeds]
-[12:02:00] [Server thread/INFO]: Henri_Sama has made the advancement [Root Revival!]
-[12:03:38] [Server thread/INFO]: Henri_Sama has made the advancement [Aquele salgado é de quê?]
-[12:04:59] [Server thread/INFO]: Akira42752 has made the advancement [Uai so!]
-[12:05:05] [Server thread/INFO]: Henri_Sama has made the advancement [Uai so!]
-[12:05:06] [Server thread/INFO]: Akira42752 has made the advancement [Aquele salgado é de quê?]
-[12:10:12] [Server thread/INFO]: Henri_Sama has made the advancement [Salty Reserve]
-[12:35:00] [Server thread/INFO]: Akira42752 has made the advancement [Potluck Preparations]
-[12:36:14] [Server thread/INFO]: Akira42752 has made the advancement [Yeast of your worries, doughn't worry, be happy!]
-[12:39:31] [Server thread/INFO]: Akira42752 has made the advancement [Roast and Boast]
-[12:40:06] [Server thread/INFO]: Henri_Sama has made the advancement [Potluck Preparations]
-[12:46:04] [Server thread/INFO]: Henri_Sama has made the advancement [Roast and Boast]
-[12:54:20] [Server thread/INFO]: Henri_Sama lost connection: Disconnected
-[12:54:20] [Server thread/INFO]: Henri_Sama left the game
-[12:54:20] [Server thread/INFO]: [voicechat] Disconnecting client Henri_Sama
-[12:55:51] [Server thread/INFO]: Akira42752 was slain by Enderman
-[13:26:19] [Server thread/INFO]: AkiraTheW1ld[/127.26.152.235:51961] logged in with entity id 35954 at (152.5085068156384, 67.0, -110.69723834896992)
-[13:26:19] [Server thread/INFO]: Sending server config values to client
-[13:26:19] [Server thread/INFO]: AkiraTheW1ld joined the game
-[13:26:19] [Server thread/INFO]: [voicechat] Received secret request of AkiraTheW1ld (20)
-[13:26:19] [Server thread/INFO]: [voicechat] Sent secret to AkiraTheW1ld
-[13:26:19] [Server thread/INFO]: Receiving client config
-[13:28:25] [Server thread/INFO]: [Not Secure] <Akira42752> entra q na call akirator, tão querendo te ensinar o bglh da skin
-[13:28:32] [Server thread/INFO]: [Not Secure] <AkiraTheW1ld> ja fiz
-[13:28:41] [Server thread/INFO]: [Not Secure] <AkiraTheW1ld> eu n vou entrar na call
-[13:28:45] [Server thread/INFO]: [Not Secure] <AkiraTheW1ld> pq eu to saindo direto
-[13:28:47] [Server thread/INFO]: [Not Secure] <Akira42752> ah ok
-[13:29:04] [Server thread/INFO]: [Not Secure] <AkiraTheW1ld> eu vou ficar afk direto ai eu n vou entrar n
-[13:39:53] [Server thread/INFO]: Henri_Sama[/127.69.142.164:42547] logged in with entity id 40554 at (83.55256213030688, 62.0, 4.300000011920929)
-[13:39:53] [Server thread/INFO]: Sending server config values to client
-[13:39:53] [Server thread/INFO]: Henri_Sama joined the game
-[13:39:53] [Server thread/INFO]: [voicechat] Received secret request of Henri_Sama (20)
-[13:39:53] [Server thread/INFO]: [voicechat] Sent secret to Henri_Sama
-[13:39:53] [Server thread/INFO]: Receiving client config
-[13:40:01] [Server thread/INFO]: [Not Secure] <Henri_Sama> ou
-[13:40:06] [Server thread/INFO]: [Not Secure] <Henri_Sama> tem comida?
-[13:40:13] [Server thread/INFO]: [Not Secure] <AkiraTheW1ld> me?
-[13:40:17] [Server thread/INFO]: [Not Secure] <Henri_Sama> yes
-[13:40:19] [Server thread/INFO]: [Not Secure] <AkiraTheW1ld> yes
-[13:40:23] [Server thread/INFO]: [Not Secure] <AkiraTheW1ld> i have very grapes
-[13:40:40] [Server thread/INFO]: [Not Secure] <Henri_Sama> ok, se precisar de mais, pode usar oque quiser do celeiro
-[13:40:47] [Server thread/INFO]: [Not Secure] <AkiraTheW1ld> oh damn
-[13:40:49] [Server thread/INFO]: [Not Secure] <AkiraTheW1ld> obg tio
-[13:40:53] [Server thread/INFO]: [Not Secure] <Henri_Sama> tio?
-[13:41:00] [Server thread/INFO]: [Not Secure] <AkiraTheW1ld> thanks unc
-[13:41:00] [Server thread/INFO]: [Not Secure] <Akira42752> tu é mais velho que ele neguin
-[13:41:11] [Server thread/INFO]: [Not Secure] <AkiraTheW1ld> inconcebcivel, eu tenho 17
-[13:41:14] [Server thread/INFO]: [Not Secure] <Henri_Sama> eu tenho 10 anos
-[13:41:19] [Server thread/INFO]: [Not Secure] <AkiraTheW1ld> ah
-[13:43:09] [Server thread/INFO]: [Not Secure] <Akira42752> e calma la que qualquer coisa é mt tmb
-[13:43:20] [Server thread/INFO]: [Not Secure] <Henri_Sama> calado
-[13:43:26] [Server thread/INFO]: [Not Secure] <Henri_Sama> eu dou permissão
-[13:43:28] [Server thread/INFO]: [Not Secure] <Akira42752> calado o carai
-[13:43:31] [Server thread/INFO]: [Not Secure] <Akira42752> a casa é minha
-[13:43:32] [Server thread/INFO]: [Not Secure] <AkiraTheW1ld> ja era
-[13:43:34] [Server thread/INFO]: [Not Secure] <AkiraTheW1ld> ja peguei tudo
-[13:43:44] [Server thread/INFO]: [Not Secure] <AkiraTheW1ld> su casa mi casa
-[13:44:15] [Server thread/INFO]: [Not Secure] <Akira42752> olha q eu faço tu pagar com juros
-[13:44:23] [Server thread/INFO]: [Not Secure] <AkiraTheW1ld> odeio juros!
-[13:44:30] [Server thread/INFO]: [Not Secure] <Henri_Sama> tudo nosso nada do Henry
-[13:44:44] [Server thread/INFO]: [Not Secure] <AkiraTheW1ld> tudo meu*
-[13:45:00] [Server thread/INFO]: [Not Secure] <Henri_Sama> dorme
-[13:45:02] [Server thread/INFO]: [Not Secure] <Henri_Sama> pfv
-[13:45:08] [Server thread/INFO]: [Not Secure] <AkiraTheW1ld> eu sou mendigo
-[13:45:10] [Server thread/INFO]: [Not Secure] <AkiraTheW1ld> no have bed
-[13:45:13] [Server thread/INFO]: [Not Secure] <Henri_Sama> onde vc tá?
-[13:45:18] [Server thread/INFO]: [Not Secure] <AkiraTheW1ld> no meu buraco
-[13:45:37] [Server thread/INFO]: [Not Secure] <AkiraTheW1ld> i have no wool
-[13:45:45] [Server thread/INFO]: [Not Secure] <Henri_Sama> coord
-[13:45:55] [Server thread/INFO]: [Not Secure] <AkiraTheW1ld> -11 -22
-[13:46:39] [Server thread/INFO]: [Not Secure] <Henri_Sama> o modelo
-[13:46:40] [Server thread/INFO]: [Not Secure] <AkiraTheW1ld> prr
-[13:46:44] [Server thread/INFO]: [Not Secure] <Henri_Sama> para carregar
-[13:46:57] [Server thread/INFO]: [Not Secure] <Henri_Sama> precisa exportar e usar
-[13:47:04] [Server thread/INFO]: [Not Secure] <Henri_Sama> vc tá no modo test
-[13:47:13] [Server thread/INFO]: [Not Secure] <AkiraTheW1ld> oh damn
-[13:47:21] [Server thread/INFO]: AkiraTheW1ld has made the advancement [Sweet Dreams]
-[13:47:33] [Server thread/INFO]: [Not Secure] <Akira42752> "eu n tinha nada e ele veio perguntando onde eu tava"
-[13:48:49] [Server thread/INFO]: [Not Secure] <AkiraTheW1ld> duas mochilas no chão
-[13:48:54] [Server thread/INFO]: [Not Secure] <AkiraTheW1ld> uma pessoa usar uma
-[13:48:58] [Server thread/INFO]: [Not Secure] <AkiraTheW1ld> eu ser pessoa
-[13:49:03] [Server thread/INFO]: [Not Secure] <AkiraTheW1ld> its mine now
-[13:49:55] [Server thread/INFO]: [Not Secure] <Akira42752> se for na minha casa é bom não ter pego a vermelha
-[13:50:01] [Server thread/INFO]: [Not Secure] <AkiraTheW1ld> peguei todas
-[13:50:16] [Server thread/INFO]: [Not Secure] <Akira42752> pode botar a vermelha de volta
-[13:50:20] [Server thread/INFO]: [Not Secure] <AkiraTheW1ld> nuh uh!
-[13:50:32] [Server thread/INFO]: [Not Secure] <Akira42752> espera eu sair da caverna...
-[13:50:38] [Server thread/INFO]: [Not Secure] <AkiraTheW1ld> eu vou aí!
-[13:54:06] [Server thread/INFO]: [Not Secure] <Henri_Sama> ta no discord o tutorial
-[13:54:48] [Server thread/INFO]: [Not Secure] <Henri_Sama> o coisa, vem aqui pq tem mochila pra tu
-[13:55:59] [Server thread/INFO]: Villager class_1646['Villager'/47349, l='ServerLevel[world]', x=696.52, y=64.56, z=1320.45] died, message: 'Villager suffocated in a wall'
-[13:56:44] [Server thread/INFO]: Henri_Sama lost connection: Disconnected
-[13:56:44] [Server thread/INFO]: Henri_Sama left the game
-[13:56:44] [Server thread/INFO]: [voicechat] Disconnecting client Henri_Sama
-[13:56:44] [Server thread/INFO]: AkiraTheW1ld lost connection: Disconnected
-[13:56:44] [Server thread/INFO]: AkiraTheW1ld left the game
-[13:56:44] [Server thread/INFO]: [voicechat] Disconnecting client AkiraTheW1ld
-[13:58:22] [Server thread/INFO]: Gui_O1504[/127.202.76.169:51275] logged in with entity id 49342 at (7.376158772091476, 75.0, 2.4024738440189397)
-[13:58:22] [Server thread/INFO]: Sending server config values to client
-[13:58:22] [Server thread/INFO]: Gui_O1504 joined the game
-[13:58:23] [Server thread/INFO]: [voicechat] Received secret request of Gui_O1504 (20)
-[13:58:23] [Server thread/INFO]: [voicechat] Sent secret to Gui_O1504
-[13:58:23] [Server thread/INFO]: Receiving client config
-[13:58:42] [Server thread/INFO]: Gui_O1504 has made the advancement [Wild Harvest]
-[14:06:25] [Server thread/INFO]: Henri_Sama[/127.69.142.164:58697] logged in with entity id 53628 at (81.23882901437327, 64.0, 3.106621893944494)
-[14:06:25] [Server thread/INFO]: Sending server config values to client
-[14:06:25] [Server thread/INFO]: Henri_Sama joined the game
-[14:06:25] [Server thread/INFO]: [voicechat] Received secret request of Henri_Sama (20)
-[14:06:25] [Server thread/INFO]: [voicechat] Sent secret to Henri_Sama
-[14:06:25] [Server thread/INFO]: Receiving client config
-[14:08:54] [Server thread/INFO]: Gui_O1504 has made the advancement [Aquele salgado é de quê?]
-[14:10:32] [Server thread/INFO]: Akira42752 was slain by Zombie
-[14:10:38] [Server thread/INFO]: Henri_Sama lost connection: Disconnected
-[14:10:38] [Server thread/INFO]: Henri_Sama left the game
-[14:10:38] [Server thread/INFO]: [voicechat] Disconnecting client Henri_Sama
+[15:02:23] [main/ERROR]: No data fixer registered for deeperdarker:angler_fish
+[15:02:23] [main/ERROR]: No data fixer registered for deeperdarker:sculk_centipede
+[15:02:23] [main/ERROR]: No data fixer registered for deeperdarker:sculk_leech
+[15:02:23] [main/ERROR]: No data fixer registered for deeperdarker:sculk_snapper
+[15:02:23] [main/ERROR]: No data fixer registered for deeperdarker:shattered
+[15:02:23] [main/ERROR]: No data fixer registered for deeperdarker:shriek_worm
+[15:02:23] [main/ERROR]: No data fixer registered for deeperdarker:sludge
+[15:02:23] [main/ERROR]: No data fixer registered for deeperdarker:stalker
+[15:02:23] [main/ERROR]: No data fixer registered for crystallized_amber
+[15:02:23] [main/ERROR]: No data fixer registered for sculk_jaw
+[15:02:23] [main/ERROR]: No data fixer registered for farm_and_charm:rotten_tomato
+[15:02:23] [main/ERROR]: No data fixer registered for farm_and_charm:supply_cart
+[15:02:23] [main/ERROR]: No data fixer registered for farm_and_charm:plow
+[15:02:23] [main/ERROR]: No data fixer registered for farm_and_charm:seeder
+[15:02:23] [Collective Update Checker/WARN]: [Update] Collective has an update available: 8.88 -> 8.98
+[15:02:23] [main/INFO]: Loaded config farmersdelight-common.json
+[15:02:24] [main/INFO]: Registering C2S receiver with id foundation:block_info_request
+[15:02:24] [main/INFO]: Registering C2S receiver with id foundation:entity_info_request
+[15:02:24] [main/INFO]: Registering C2S receiver with id foundation:set_text
+[15:02:24] [main/INFO]: Registering C2S receiver with id foundation:place_recipe
+[15:02:24] [main/INFO]: Registering C2S receiver with id ftblibrary:edit_nbt_response
+[15:02:24] [main/INFO]: Registering C2S receiver with id ftblibrary:sync_config_to_server_packet
+[15:02:24] [main/INFO]: Registering C2S receiver with id ftbultimine:key_pressed_packet
+[15:02:24] [main/INFO]: Registering C2S receiver with id ftbultimine:mode_changed_packet
+[15:02:24] [main/INFO]: as a based person once said: it doesn't have to be balanced unless you're making a pvp focused mod
+[15:02:25] [main/ERROR]: No data fixer registered for hatdisplay
+[15:02:25] [main/INFO]: Loaded 293 hat entries from simplehats.json
+[15:02:25] [main/INFO]: Generated 294 hat items from hat entries.
+[15:02:25] [main/ERROR]: No data fixer registered for 
+[15:02:26] [main/ERROR]: No data fixer registered for vinery:mule
+[15:02:26] [main/ERROR]: No data fixer registered for vinery:wandering_winemaker
+[15:02:26] [main/INFO]: [voicechat] Compatibility version 20
+[15:02:26] [main/INFO]: [voicechat] Loading plugins
+[15:02:26] [main/INFO]: [voicechat] Loaded 0 plugin(s)
+[15:02:26] [main/INFO]: [voicechat] Initializing plugins
+[15:02:26] [main/INFO]: [voicechat] Initialized 0 plugin(s)
+[15:02:26] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[15:02:28] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/unobtainium as it is missing following references: #c:unobtainium (from bettertrims), #c:storage_blocks/unobtainium (from bettertrims)
+[15:02:28] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/manganese as it is missing following references: #c:ingots/manganese (from bettertrims), #c:storage_blocks/manganese (from bettertrims)
+[15:02:28] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/mythril as it is missing following references: #c:ingots/mythril (from bettertrims), #c:storage_blocks/mythril (from bettertrims)
+[15:02:28] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/kyber as it is missing following references: #c:ingots/kyber (from bettertrims), #c:storage_blocks/kyber (from bettertrims)
+[15:02:28] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/hallowed as it is missing following references: #c:ingots/hallowed (from bettertrims), #c:storage_blocks/hallowed (from bettertrims)
+[15:02:28] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/steel as it is missing following references: #c:ingots/steel (from bettertrims), #c:storage_blocks/steel (from bettertrims)
+[15:02:28] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/stormyx as it is missing following references: #c:ingots/stormyx (from bettertrims), #c:storage_blocks/stormyx (from bettertrims)
+[15:02:28] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/orichalcum as it is missing following references: #c:ingots/orichalcum (from bettertrims), #c:storage_blocks/orichalcum (from bettertrims)
+[15:02:28] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/silver as it is missing following references: #c:ingots/silver (from bettertrims), #c:storage_blocks/silver (from bettertrims)
+[15:02:28] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/runite as it is missing following references: #c:ingots/runite (from bettertrims), #c:storage_blocks/runite (from bettertrims)
+[15:02:28] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/celestium as it is missing following references: #c:ingots/celestium (from bettertrims), #c:storage_blocks/celestium (from bettertrims)
+[15:02:28] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/osmium as it is missing following references: #c:ingots/osmium (from bettertrims), #c:storage_blocks/osmium (from bettertrims)
+[15:02:28] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/banglum as it is missing following references: #c:ingots/banglum (from bettertrims), #c:storage_blocks/banglum (from bettertrims)
+[15:02:28] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/palladium as it is missing following references: #c:ingots/palladium (from bettertrims), #c:storage_blocks/palladium (from bettertrims)
+[15:02:28] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/prometheum as it is missing following references: #c:ingots/prometheum (from bettertrims), #c:storage_blocks/prometheum (from bettertrims)
+[15:02:28] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/tin as it is missing following references: #c:ingots/tin (from bettertrims), #c:storage_blocks/tin (from bettertrims)
+[15:02:28] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/starrite as it is missing following references: #c:starrite (from bettertrims), #c:storage_blocks/starrite (from bettertrims)
+[15:02:28] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/star_platinum as it is missing following references: #c:star_platinum (from bettertrims), #c:storage_blocks/star_platinum (from bettertrims)
+[15:02:28] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/carmot as it is missing following references: #c:ingots/carmot (from bettertrims), #c:storage_blocks/carmot (from bettertrims)
+[15:02:28] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/platinum as it is missing following references: #c:ingots/platinum (from bettertrims), #c:storage_blocks/platinum (from bettertrims)
+[15:02:28] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/midas_gold as it is missing following references: #c:ingots/midas_gold (from bettertrims), #c:storage_blocks/midas_gold (from bettertrims)
+[15:02:28] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/quadrillum as it is missing following references: #c:ingots/quadrillum (from bettertrims), #c:storage_blocks/quadrillum (from bettertrims)
+[15:02:28] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/durasteel as it is missing following references: #c:ingots/durasteel (from bettertrims), #c:storage_blocks/durasteel (from bettertrims)
+[15:02:28] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/metallurgium as it is missing following references: #c:ingots/metallurgium (from bettertrims), #c:storage_blocks/metallurgium (from bettertrims)
+[15:02:28] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/adamantite as it is missing following references: #c:ingots/adamantite (from bettertrims), #c:storage_blocks/adamantite (from bettertrims)
+[15:02:28] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/bronze as it is missing following references: #c:ingots/bronze (from bettertrims), #c:storage_blocks/bronze (from bettertrims)
+[15:02:28] [Worker-Main-2/ERROR]: Couldn't load tag bettertrims:trim_materials/aquarium as it is missing following references: #c:ingots/aquarium (from bettertrims), #c:storage_blocks/aquarium (from bettertrims)
+[15:02:28] [main/ERROR]: Failed to parse resource conditions for file of type recipe with id powah:energizing/uranium_to_uraninite, skipping: Unknown resource condition key: fabric:item_tags_populated
+[15:02:28] [main/INFO]: Loaded 3175 recipes
+[15:02:28] [main/INFO]: Loaded 2443 advancements
+[15:02:29] [main/WARN]: Initial datapack load took 2.401 s
+[15:02:29] [main/INFO]: Applied 675 biome modifications to 68 of 68 new biomes in 26.10 ms
+[15:02:29] [Server thread/INFO]: Starting minecraft server version 1.21.1
+[15:02:29] [Server thread/INFO]: Loading properties
+[15:02:29] [Server thread/INFO]: Default game type: SURVIVAL
+[15:02:29] [Server thread/INFO]: Generating keypair
+[15:02:29] [Server thread/INFO]: Starting Minecraft server on *:25565
+[15:02:29] [Server thread/INFO]: Using epoll channel type
+[15:02:29] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[15:02:29] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[15:02:29] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[15:02:29] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[15:02:29] [Server thread/INFO]: Preparing level "world"
+[15:02:29] [Server thread/INFO]: Changing watch distance to 10
+[15:02:29] [Server thread/INFO]: Changing watch distance to 10
+[15:02:29] [Server thread/INFO]: Changing watch distance to 10
+[15:02:29] [Server thread/INFO]: Changing watch distance to 10
+[15:02:29] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[15:02:29] [Server thread/WARN]: Method overwrite conflict for removeIf in modernfix-common.mixins.json:bugfix.paper_chunk_patches.SortedArraySetMixin from mod modernfix, previously written by net.caffeinemc.mods.lithium.mixin.collections.chunk_tickets.SortedArraySetMixin. Skipping method.
+[15:02:29] [Server thread/INFO]: [STDOUT]: [ScalableLux] Lighting scaling is disabled (due to low parallelism in the settings)
+[15:02:30] [Worker-Main-1/INFO]: Preparing spawn area: 0%
+[15:02:30] [Worker-Main-1/INFO]: Preparing spawn area: 18%
+[15:02:30] [Server thread/INFO]: Time elapsed: 668 ms
+[15:02:30] [Server thread/INFO]: Done (1.130s)! For help, type "help"
+[15:02:30] [Server thread/WARN]: Dedicated server took 19.34 seconds to load
+[15:02:30] [Server thread/WARN]: [voicechat] Running in offline mode - Voice chat encryption is not secure!
+[15:02:30] [VoiceChatServerThread/INFO]: [voicechat] Voice chat server started at port 24454
+[15:02:30] [Server thread/INFO]: [STDOUT]: Lithium Cached BlockState Flags are disabled!

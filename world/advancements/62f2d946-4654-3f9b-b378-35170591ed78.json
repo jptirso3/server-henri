@@ -790,6 +790,12 @@
     },
     "done": true
   },
+  "bakery:main/get_everything": {
+    "criteria": {
+      "bakery:sweetberry_glazed_cookie": "2026-12-15 14:25:20 +0000"
+    },
+    "done": false
+  },
   "minecraft:recipes/food/bread": {
     "criteria": {
       "has_wheat": "2026-12-15 14:07:32 +0000"
@@ -831,6 +837,12 @@
       "has_wheat": "2026-12-15 14:07:32 +0000"
     },
     "done": true
+  },
+  "bakery:main/get_all_caked_goods": {
+    "criteria": {
+      "bakery:sweetberry_glazed_cookie": "2026-12-15 14:25:20 +0000"
+    },
+    "done": false
   },
   "farmersdelight:recipes/food/wheat_dough_from_egg": {
     "criteria": {
