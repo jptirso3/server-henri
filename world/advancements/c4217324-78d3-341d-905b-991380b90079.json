@@ -5255,27 +5255,9 @@
     },
     "done": true
   },
-  "refinedstorage:drives": {
-    "criteria": {
-      "disk_drive_in_inventory": "2026-12-14 16:53:08 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/soul_torch": {
-    "criteria": {
-      "has_soul_sand": "2026-12-14 16:39:11 +0000"
-    },
-    "done": true
-  },
   "minecraft:recipes/building_blocks/diorite": {
     "criteria": {
       "has_quartz": "2026-12-14 16:28:43 +0000"
-    },
-    "done": true
-  },
-  "refinedstorage:storing_items": {
-    "criteria": {
-      "storage_disk_in_inventory": "2026-12-14 17:18:47 +0000"
     },
     "done": true
   },
@@ -5309,6 +5291,18 @@
     },
     "done": true
   },
+  "refinedstorage:root": {
+    "criteria": {
+      "controller_in_inventory": "2026-12-14 16:33:48 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/soul_torch": {
+    "criteria": {
+      "has_soul_sand": "2026-12-14 16:39:11 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/soul_campfire": {
     "criteria": {
       "has_soul_sand": "2026-12-14 16:39:11 +0000"
@@ -5321,21 +5315,27 @@
     },
     "done": true
   },
-  "refinedstorage:root": {
-    "criteria": {
-      "controller_in_inventory": "2026-12-14 16:33:48 +0000"
-    },
-    "done": true
-  },
   "minecraft:recipes/combat/spectral_arrow": {
     "criteria": {
       "has_glowstone_dust": "2026-12-14 16:42:22 +0000"
     },
     "done": true
   },
+  "refinedstorage:drives": {
+    "criteria": {
+      "disk_drive_in_inventory": "2026-12-14 16:53:08 +0000"
+    },
+    "done": true
+  },
   "refinedstorage:viewing_your_storage": {
     "criteria": {
       "grid_in_inventory": "2026-12-14 16:53:09 +0000"
+    },
+    "done": true
+  },
+  "refinedstorage:storing_items": {
+    "criteria": {
+      "storage_disk_in_inventory": "2026-12-14 17:18:47 +0000"
     },
     "done": true
   },
