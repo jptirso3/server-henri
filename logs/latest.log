@@ -321,3 +321,36 @@
 [22:55:53] [Server thread/INFO]: [voicechat] Received secret request of Henri_Sama (20)
 [22:55:53] [Server thread/INFO]: [voicechat] Sent secret to Henri_Sama
 [22:55:53] [Server thread/INFO]: Receiving client config
+[22:59:26] [Server thread/INFO]: Cap1vara has made the advancement [Cover Me with Diamonds]
+[22:59:41] [Server thread/INFO]: Cap1vara has made the advancement [Tropical Seeds]
+[22:59:41] [Server thread/INFO]: Cap1vara has made the advancement [Root Revival!]
+[23:09:52] [Worker-Main-8/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/7082, l='ServerLevel[world]', x=-486.00, y=31.00, z=-50.00] as it would cause deadlock
+[23:09:52] [Worker-Main-9/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/7085, l='ServerLevel[world]', x=-481.00, y=31.00, z=150.00] as it would cause deadlock
+[23:09:52] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/7087, l='ServerLevel[world]', x=-486.00, y=31.00, z=-50.00] as it would cause deadlock
+[23:09:52] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/7090, l='ServerLevel[world]', x=-481.00, y=31.00, z=150.00] as it would cause deadlock
+[23:10:41] [Server thread/INFO]: Cap1vara tried to swim in lava
+[23:10:43] [Server thread/INFO]: Henri_Sama has made the advancement [Suit Up]
+[23:12:22] [Worker-Main-8/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/8203, l='ServerLevel[world]', x=-645.00, y=31.00, z=-216.00] as it would cause deadlock
+[23:12:22] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/8206, l='ServerLevel[world]', x=-645.00, y=31.00, z=-216.00] as it would cause deadlock
+[23:12:24] [Server thread/INFO]: Cap1vara was burned to a crisp while fighting Ghast
+[23:12:48] [Worker-Main-10/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/8612, l='ServerLevel[world]', x=-622.00, y=31.00, z=-254.00] as it would cause deadlock
+[23:12:48] [Worker-Main-10/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/8614, l='ServerLevel[world]', x=-616.00, y=31.00, z=-246.00] as it would cause deadlock
+[23:12:48] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/8617, l='ServerLevel[world]', x=-622.00, y=31.00, z=-254.00] as it would cause deadlock
+[23:12:48] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/8619, l='ServerLevel[world]', x=-616.00, y=31.00, z=-246.00] as it would cause deadlock
+[23:14:15] [Server thread/INFO]: Cap1vara tried to swim in lava
+[23:15:38] [Server thread/INFO]: Henri_Sama has made the advancement [Those Were the Days]
+[23:15:57] [Worker-Main-10/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/10042, l='ServerLevel[world]', x=-632.00, y=31.00, z=346.00] as it would cause deadlock
+[23:15:57] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/10044, l='ServerLevel[world]', x=-632.00, y=31.00, z=346.00] as it would cause deadlock
+[23:16:17] [Worker-Main-10/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/10128, l='ServerLevel[world]', x=-529.00, y=31.00, z=436.00] as it would cause deadlock
+[23:16:17] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/10130, l='ServerLevel[world]', x=-529.00, y=31.00, z=436.00] as it would cause deadlock
+[23:16:52] [Worker-Main-8/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/10315, l='ServerLevel[world]', x=-642.00, y=31.00, z=539.00] as it would cause deadlock
+[23:16:52] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/10321, l='ServerLevel[world]', x=-642.00, y=31.00, z=539.00] as it would cause deadlock
+[23:19:11] [Server thread/INFO]: Cap1vara tried to swim in lava
+[23:21:26] [Server thread/INFO]: Cap1vara has made the advancement [Samba Sip]
+[23:23:16] [Server thread/INFO]: Cap1vara lost connection: Disconnected
+[23:23:16] [Server thread/INFO]: Cap1vara left the game
+[23:23:16] [Server thread/INFO]: [voicechat] Disconnecting client Cap1vara
+[23:24:41] [Worker-Main-16/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/11927, l='ServerLevel[world]', x=-665.00, y=31.00, z=551.00] as it would cause deadlock
+[23:24:41] [Worker-Main-16/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/11929, l='ServerLevel[world]', x=-664.00, y=31.00, z=550.00] as it would cause deadlock
+[23:24:41] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/11931, l='ServerLevel[world]', x=-665.00, y=31.00, z=551.00] as it would cause deadlock
+[23:24:41] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/11933, l='ServerLevel[world]', x=-664.00, y=31.00, z=550.00] as it would cause deadlock

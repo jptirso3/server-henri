@@ -1476,6 +1476,7 @@
       "bakery:chocolate_tart": "2026-12-12 18:24:29 +0000",
       "bakery:chocolate_glazed_cookie": "2026-12-12 18:24:54 +0000",
       "bakery:sweetberry_cupcake": "2026-12-12 18:24:54 +0000",
+      "bakery:sweetberry_cake": "2026-12-15 23:21:31 +0000",
       "bakery:bun": "2026-12-12 18:24:38 +0000",
       "bakery:apple_cupcake": "2026-12-12 18:24:54 +0000",
       "bakery:linzer_tart": "2026-12-12 18:24:48 +0000"
@@ -1531,6 +1532,7 @@
     "criteria": {
       "bakery:chocolate_glazed_cookie": "2026-12-12 18:24:54 +0000",
       "bakery:sweetberry_cupcake": "2026-12-12 18:24:54 +0000",
+      "bakery:sweetberry_cake": "2026-12-15 23:21:31 +0000",
       "bakery:apple_cupcake": "2026-12-12 18:24:54 +0000"
     },
     "done": false
@@ -3126,7 +3128,9 @@
   },
   "minecraft:nether/explore_nether": {
     "criteria": {
-      "minecraft:soul_sand_valley": "2026-12-13 00:16:42 +0000"
+      "minecraft:soul_sand_valley": "2026-12-13 00:16:42 +0000",
+      "minecraft:nether_wastes": "2026-12-15 23:09:54 +0000",
+      "minecraft:basalt_deltas": "2026-12-15 23:02:55 +0000"
     },
     "done": false
   },
@@ -3670,9 +3674,57 @@
     },
     "done": true
   },
+  "bakery:main/get_all_cakes": {
+    "criteria": {
+      "bakery:sweetberry_cake": "2026-12-15 23:21:31 +0000"
+    },
+    "done": false
+  },
+  "braziliandelight:tropical_seeds": {
+    "criteria": {
+      "has_item.braziliandelight.cassava_root": "2026-12-15 22:59:41 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/building_blocks/cassava_crate_from_materials": {
+    "criteria": {
+      "has_ingredients": "2026-12-15 22:59:41 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/misc/cassava_flour": {
+    "criteria": {
+      "has_ingredients": "2026-12-15 22:59:41 +0000"
+    },
+    "done": true
+  },
   "vinery:main/juicy_success": {
     "criteria": {
       "have_any_juice": "2026-12-15 22:40:18 +0000"
+    },
+    "done": true
+  },
+  "minecraft:story/shiny_gear": {
+    "criteria": {
+      "diamond_chestplate": "2026-12-15 22:59:26 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/soul_torch": {
+    "criteria": {
+      "has_soul_sand": "2026-12-15 23:01:41 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:cassava_crop": {
+    "criteria": {
+      "has_item.braziliandelight.cassava_root": "2026-12-15 22:59:41 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:coconut_drink_craft": {
+    "criteria": {
+      "has_block.braziliandelight.coconut_drink": "2026-12-15 23:21:26 +0000"
     },
     "done": true
   },
@@ -3684,9 +3736,27 @@
     },
     "done": false
   },
+  "minecraft:recipes/decorations/soul_campfire": {
+    "criteria": {
+      "has_soul_sand": "2026-12-15 23:01:41 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/decorations/birch_cabinet": {
+    "criteria": {
+      "has_birch_trapdoor": "2026-12-15 23:21:50 +0000"
+    },
+    "done": true
+  },
   "braziliandelight:coxinha_craft": {
     "criteria": {
       "has_item.braziliandelight.coxinha": "2026-12-15 22:37:21 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/nether_brick": {
+    "criteria": {
+      "has_netherrack": "2026-12-15 23:04:32 +0000"
     },
     "done": true
   },
