@@ -5138,9 +5138,12 @@
   },
   "bakery:main/get_everything": {
     "criteria": {
+      "bakery:sweetberry_glazed_cookie": "2026-12-15 12:20:59 +0000",
       "bakery:baguette": "2026-12-14 13:57:32 +0000",
       "bakery:sweetberry_jam": "2026-12-15 11:40:17 +0000",
-      "bakery:sweetberry_cake": "2026-12-15 11:40:55 +0000"
+      "bakery:strawberry_jam": "2026-12-15 12:13:18 +0000",
+      "bakery:sweetberry_cake": "2026-12-15 11:40:55 +0000",
+      "bakery:strawberry_glazed_cookie": "2026-12-15 12:17:46 +0000"
     },
     "done": false
   },
@@ -5342,6 +5345,12 @@
     },
     "done": true
   },
+  "braziliandelight:farmersdelight/recipes/cooking/tucupi_cooking_pot": {
+    "criteria": {
+      "has_ingredients": "2026-12-15 11:53:32 +0000"
+    },
+    "done": true
+  },
   "bakery:main/get_all_cakes": {
     "criteria": {
       "bakery:sweetberry_cake": "2026-12-15 11:40:55 +0000"
@@ -5360,9 +5369,21 @@
     },
     "done": true
   },
+  "braziliandelight:recipes/food/cheese_bread_smelting": {
+    "criteria": {
+      "has_ingredients": "2026-12-15 12:03:12 +0000"
+    },
+    "done": true
+  },
   "moredelight:recipes/cooking/potato_salad": {
     "criteria": {
       "has_any_ingredient": "2026-12-15 11:35:52 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:salt_bucket_craft": {
+    "criteria": {
+      "has_item.braziliandelight.salt_bucket": "2026-12-15 11:59:30 +0000"
     },
     "done": true
   },
@@ -5372,15 +5393,40 @@
     },
     "done": true
   },
+  "braziliandelight:recipes/misc/raw_cassava_fritters": {
+    "criteria": {
+      "has_deltaboxlib_cheese": "2026-12-15 12:00:39 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:farmersdelight/recipes/cooking/angu_cooking_pot": {
+    "criteria": {
+      "has_deltaboxlib_salt": "2026-12-15 11:59:36 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/food/cheese_bread_campfire": {
+    "criteria": {
+      "has_ingredients": "2026-12-15 12:03:12 +0000"
+    },
+    "done": true
+  },
   "farmersdelight:recipes/cooking/pumpkin_soup": {
     "criteria": {
       "has_any_ingredient": "2026-12-15 11:35:52 +0000"
     },
     "done": true
   },
+  "braziliandelight:recipes/misc/butter": {
+    "criteria": {
+      "has_deltaboxlib_salt": "2026-12-15 11:59:36 +0000"
+    },
+    "done": true
+  },
   "bakery:main/get_all_jams": {
     "criteria": {
-      "bakery:sweetberry_jam": "2026-12-15 11:40:17 +0000"
+      "bakery:sweetberry_jam": "2026-12-15 11:40:17 +0000",
+      "bakery:strawberry_jam": "2026-12-15 12:13:18 +0000"
     },
     "done": false
   },
@@ -5390,9 +5436,45 @@
     },
     "done": true
   },
+  "braziliandelight:recipes/food/minas_cheese_from_slices": {
+    "criteria": {
+      "has_ingredients": "2026-12-15 12:00:39 +0000"
+    },
+    "done": true
+  },
   "farmersdelight:recipes/cooking/glow_berry_custard": {
     "criteria": {
       "has_any_ingredient": "2026-12-15 11:35:52 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:cheese_bread_craft": {
+    "criteria": {
+      "has_item.braziliandelight.cheese_bread": "2026-12-15 12:04:59 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/food/powdered_peanut_candy": {
+    "criteria": {
+      "has_deltaboxlib_salt": "2026-12-15 11:59:36 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/misc/salt": {
+    "criteria": {
+      "has_ingredients": "2026-12-15 11:59:30 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:farmersdelight/recipes/cooking/corn_meal_cooking_pot": {
+    "criteria": {
+      "has_deltaboxlib_salt": "2026-12-15 11:59:36 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/food/cheese_bread_smoking": {
+    "criteria": {
+      "has_ingredients": "2026-12-15 12:03:12 +0000"
     },
     "done": true
   },
@@ -5402,9 +5484,17 @@
     },
     "done": true
   },
+  "braziliandelight:coxinha_craft": {
+    "criteria": {
+      "has_item.braziliandelight.coxinha": "2026-12-15 12:05:06 +0000"
+    },
+    "done": true
+  },
   "bakery:main/get_all_caked_goods": {
     "criteria": {
-      "bakery:sweetberry_cake": "2026-12-15 11:40:55 +0000"
+      "bakery:sweetberry_glazed_cookie": "2026-12-15 12:20:59 +0000",
+      "bakery:sweetberry_cake": "2026-12-15 11:40:55 +0000",
+      "bakery:strawberry_glazed_cookie": "2026-12-15 12:17:46 +0000"
     },
     "done": false
   },

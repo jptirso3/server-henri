@@ -5787,6 +5787,12 @@
     },
     "done": true
   },
+  "braziliandelight:farmersdelight/recipes/cooking/tucupi_cooking_pot": {
+    "criteria": {
+      "has_deltaboxlib_salt": "2026-12-15 11:59:39 +0000"
+    },
+    "done": true
+  },
   "farmersdelight:main/place_cooking_pot": {
     "criteria": {
       "cooking_pot": "2026-12-15 11:52:09 +0000"
@@ -5805,15 +5811,75 @@
     },
     "done": true
   },
+  "farmersdelight:recipes/food/bread_from_smelting": {
+    "criteria": {
+      "has_dough": "2026-12-15 12:01:11 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/food/minas_cheese_slice": {
+    "criteria": {
+      "has_ingredients": "2026-12-15 12:00:11 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:tropical_seeds": {
+    "criteria": {
+      "has_item.braziliandelight.cassava_root": "2026-12-15 12:02:00 +0000"
+    },
+    "done": true
+  },
   "moredelight:recipes/cooking/potato_salad": {
     "criteria": {
       "has_any_ingredient": "2026-12-15 11:49:11 +0000"
     },
     "done": true
   },
+  "braziliandelight:salt_bucket_craft": {
+    "criteria": {
+      "has_item.braziliandelight.salt_bucket": "2026-12-15 12:10:12 +0000"
+    },
+    "done": true
+  },
   "bakery:main/place_cooking_pot": {
     "criteria": {
       "small_cooking_pot": "2026-12-15 11:38:58 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/misc/raw_cassava_fritters": {
+    "criteria": {
+      "has_deltaboxlib_cheese": "2026-12-15 12:00:30 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/building_blocks/cassava_crate_from_materials": {
+    "criteria": {
+      "has_ingredients": "2026-12-15 12:02:00 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/misc/cassava_flour": {
+    "criteria": {
+      "has_ingredients": "2026-12-15 12:02:00 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:farmersdelight/recipes/cooking/angu_cooking_pot": {
+    "criteria": {
+      "has_deltaboxlib_salt": "2026-12-15 11:59:39 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:heavy_cream_pot": {
+    "criteria": {
+      "has_item.braziliandelight.heavy_cream_bucket": "2026-12-15 11:57:57 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/misc/butter": {
+    "criteria": {
+      "has_ingredients": "2026-12-15 11:57:57 +0000"
     },
     "done": true
   },
@@ -5829,11 +5895,29 @@
     },
     "done": true
   },
+  "braziliandelight:recipes/food/minas_cheese_from_slices": {
+    "criteria": {
+      "has_ingredients": "2026-12-15 12:00:30 +0000"
+    },
+    "done": true
+  },
   "farmersdelight:main/plant_all_crops": {
     "criteria": {
       "sugar_cane": "2026-12-15 11:37:44 +0000"
     },
     "done": false
+  },
+  "braziliandelight:recipes/misc/coxinha_smelting": {
+    "criteria": {
+      "has_ingredients": "2026-12-15 12:02:20 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/bread_from_smoking": {
+    "criteria": {
+      "has_dough": "2026-12-15 12:01:11 +0000"
+    },
+    "done": true
   },
   "bakery:recipes/dough": {
     "criteria": {
@@ -5847,15 +5931,63 @@
     },
     "done": true
   },
+  "braziliandelight:recipes/misc/coxinha_smoking": {
+    "criteria": {
+      "has_ingredients": "2026-12-15 12:02:20 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:cassava_crop": {
+    "criteria": {
+      "has_item.braziliandelight.cassava_root": "2026-12-15 12:02:00 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:cheese_bread_craft": {
+    "criteria": {
+      "has_item.braziliandelight.cheese_bread": "2026-12-15 12:05:05 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/food/powdered_peanut_candy": {
+    "criteria": {
+      "has_deltaboxlib_salt": "2026-12-15 11:59:39 +0000"
+    },
+    "done": true
+  },
   "bakery:recipes/cake_dough": {
     "criteria": {
       "has_sugar": "2026-12-15 11:38:49 +0000"
     },
     "done": true
   },
+  "braziliandelight:recipes/misc/salt": {
+    "criteria": {
+      "has_ingredients": "2026-12-15 12:10:12 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:farmersdelight/recipes/cooking/corn_meal_cooking_pot": {
+    "criteria": {
+      "has_deltaboxlib_salt": "2026-12-15 11:59:39 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:cheese_making": {
+    "criteria": {
+      "used_salt_on_heavy_cream_pot": "2026-12-15 12:00:02 +0000"
+    },
+    "done": true
+  },
   "moredelight:recipes/cooking/mashed_potatoes": {
     "criteria": {
       "has_any_ingredient": "2026-12-15 11:49:11 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:milk_pot": {
+    "criteria": {
+      "used_milk_bucket_on_milk_pot": "2026-12-15 11:57:50 +0000"
     },
     "done": true
   },
@@ -5874,6 +6006,18 @@
   "moredelight:recipes/food/toast_with_sweet_berries": {
     "criteria": {
       "has_sweet_berries": "2026-12-15 11:38:49 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:coxinha_craft": {
+    "criteria": {
+      "has_item.braziliandelight.coxinha": "2026-12-15 12:03:38 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/misc/coxinha_campfire": {
+    "criteria": {
+      "has_ingredients": "2026-12-15 12:02:20 +0000"
     },
     "done": true
   },
