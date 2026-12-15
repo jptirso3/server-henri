@@ -6357,5 +6357,29 @@
     },
     "done": true
   },
+  "vinery:main/budding_grapes": {
+    "criteria": {
+      "has_the_items": "2026-12-15 19:01:11 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/decorations/safety_net": {
+    "criteria": {
+      "has_rope": "2026-12-15 19:00:37 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/decorations/rope_fence_gate": {
+    "criteria": {
+      "has_rope": "2026-12-15 19:00:37 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/decorations/rope_fence": {
+    "criteria": {
+      "has_rope": "2026-12-15 19:00:37 +0000"
+    },
+    "done": true
+  },
   "DataVersion": 3955
 }
