@@ -354,3 +354,29 @@
 [23:24:41] [Worker-Main-16/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/11929, l='ServerLevel[world]', x=-664.00, y=31.00, z=550.00] as it would cause deadlock
 [23:24:41] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/11931, l='ServerLevel[world]', x=-665.00, y=31.00, z=551.00] as it would cause deadlock
 [23:24:41] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/11933, l='ServerLevel[world]', x=-664.00, y=31.00, z=550.00] as it would cause deadlock
+[23:37:35] [Worker-Main-21/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/13001, l='ServerLevel[world]', x=-113.00, y=31.00, z=574.00] as it would cause deadlock
+[23:37:35] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/13005, l='ServerLevel[world]', x=-113.00, y=31.00, z=574.00] as it would cause deadlock
+[23:38:23] [Worker-Main-23/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/13113, l='ServerLevel[world]', x=-94.00, y=31.00, z=722.00] as it would cause deadlock
+[23:38:23] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/13116, l='ServerLevel[world]', x=-94.00, y=31.00, z=722.00] as it would cause deadlock
+[23:38:39] [Worker-Main-23/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/13228, l='ServerLevel[world]', x=-60.00, y=31.00, z=512.90] as it would cause deadlock
+[23:38:39] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/13231, l='ServerLevel[world]', x=-60.00, y=31.00, z=512.90] as it would cause deadlock
+[23:38:54] [Worker-Main-22/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/13261, l='ServerLevel[world]', x=-126.00, y=65.00, z=767.00] as it would cause deadlock
+[23:38:54] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/13263, l='ServerLevel[world]', x=-126.00, y=65.00, z=767.00] as it would cause deadlock
+[23:40:09] [Worker-Main-22/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/13443, l='ServerLevel[world]', x=3.00, y=64.00, z=710.00] as it would cause deadlock
+[23:40:09] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/13445, l='ServerLevel[world]', x=3.00, y=64.00, z=710.00] as it would cause deadlock
+[23:43:03] [Worker-Main-22/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/14103, l='ServerLevel[world]', x=212.00, y=41.00, z=677.00] as it would cause deadlock
+[23:43:03] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/14105, l='ServerLevel[world]', x=212.00, y=41.00, z=677.00] as it would cause deadlock
+[23:44:14] [Worker-Main-22/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/14194, l='ServerLevel[world]', x=265.00, y=31.00, z=740.00] as it would cause deadlock
+[23:44:14] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/14198, l='ServerLevel[world]', x=265.00, y=31.00, z=740.00] as it would cause deadlock
+[23:48:26] [Worker-Main-22/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/14498, l='ServerLevel[world]', x=389.00, y=74.00, z=729.00] as it would cause deadlock
+[23:48:26] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/14500, l='ServerLevel[world]', x=389.00, y=74.00, z=729.00] as it would cause deadlock
+[23:49:42] [Worker-Main-23/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/14632, l='ServerLevel[world]', x=465.00, y=31.00, z=700.00] as it would cause deadlock
+[23:49:42] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/14635, l='ServerLevel[world]', x=465.00, y=31.00, z=700.00] as it would cause deadlock
+[23:50:57] [Worker-Main-22/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/14764, l='ServerLevel[world]', x=558.00, y=31.00, z=579.00] as it would cause deadlock
+[23:50:57] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/14767, l='ServerLevel[world]', x=558.00, y=31.00, z=579.00] as it would cause deadlock
+[23:55:37] [Worker-Main-23/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/15613, l='ServerLevel[world]', x=681.00, y=31.00, z=313.00] as it would cause deadlock
+[23:55:37] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/15616, l='ServerLevel[world]', x=681.00, y=31.00, z=313.00] as it would cause deadlock
+[23:55:41] [Worker-Main-23/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/15638, l='ServerLevel[world]', x=829.00, y=31.00, z=293.00] as it would cause deadlock
+[23:55:41] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/15641, l='ServerLevel[world]', x=829.00, y=31.00, z=293.00] as it would cause deadlock
+[23:55:53] [Worker-Main-21/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/15692, l='ServerLevel[world]', x=942.00, y=31.00, z=584.00] as it would cause deadlock
+[23:55:53] [Server thread/WARN]: Skipped emitting ENTITY_MOUNT game event for entity class_4985['Strider'/15694, l='ServerLevel[world]', x=942.00, y=31.00, z=584.00] as it would cause deadlock
