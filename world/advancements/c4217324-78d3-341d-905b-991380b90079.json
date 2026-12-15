@@ -3272,6 +3272,7 @@
     "criteria": {
       "sugar_cane": "2026-12-12 18:27:49 +0000",
       "onion": "2026-12-10 16:11:58 +0000",
+      "sweet_berries": "2026-12-15 11:45:53 +0000",
       "wheat": "2026-12-09 13:08:27 +0000",
       "brown_mushroom": "2026-12-13 02:32:35 +0000"
     },
@@ -5137,7 +5138,9 @@
   },
   "bakery:main/get_everything": {
     "criteria": {
-      "bakery:baguette": "2026-12-14 13:57:32 +0000"
+      "bakery:baguette": "2026-12-14 13:57:32 +0000",
+      "bakery:sweetberry_jam": "2026-12-15 11:40:17 +0000",
+      "bakery:sweetberry_cake": "2026-12-15 11:40:55 +0000"
     },
     "done": false
   },
@@ -5338,6 +5341,72 @@
       "storage_disk_in_inventory": "2026-12-14 17:18:47 +0000"
     },
     "done": true
+  },
+  "bakery:main/get_all_cakes": {
+    "criteria": {
+      "bakery:sweetberry_cake": "2026-12-15 11:40:55 +0000"
+    },
+    "done": false
+  },
+  "farmersdelight:recipes/food/milk_bottle": {
+    "criteria": {
+      "has_milk_bucket": "2026-12-15 11:35:52 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:farmersdelight/recipes/cooking/sweet_rice_cooking_pot": {
+    "criteria": {
+      "has_deltaboxlib_milk": "2026-12-15 11:35:52 +0000"
+    },
+    "done": true
+  },
+  "moredelight:recipes/cooking/potato_salad": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-15 11:35:52 +0000"
+    },
+    "done": true
+  },
+  "bakery:main/place_cooking_pot": {
+    "criteria": {
+      "small_cooking_pot": "2026-12-15 11:36:48 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/pumpkin_soup": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-15 11:35:52 +0000"
+    },
+    "done": true
+  },
+  "bakery:main/get_all_jams": {
+    "criteria": {
+      "bakery:sweetberry_jam": "2026-12-15 11:40:17 +0000"
+    },
+    "done": false
+  },
+  "braziliandelight:farmersdelight/recipes/cooking/corn_porridge_cooking_pot": {
+    "criteria": {
+      "has_deltaboxlib_milk": "2026-12-15 11:35:52 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/glow_berry_custard": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-15 11:35:52 +0000"
+    },
+    "done": true
+  },
+  "moredelight:recipes/cooking/mashed_potatoes": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-15 11:35:52 +0000"
+    },
+    "done": true
+  },
+  "bakery:main/get_all_caked_goods": {
+    "criteria": {
+      "bakery:sweetberry_cake": "2026-12-15 11:40:55 +0000"
+    },
+    "done": false
   },
   "DataVersion": 3955
 }

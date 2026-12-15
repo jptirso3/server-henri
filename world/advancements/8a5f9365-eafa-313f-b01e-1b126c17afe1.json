@@ -3761,6 +3761,7 @@
       "bakery:chocolate_tart": "2026-12-09 19:42:00 +0000",
       "bakery:chocolate_glazed_cookie": "2026-12-10 11:55:35 +0000",
       "bakery:sweetberry_cupcake": "2026-12-10 11:55:31 +0000",
+      "bakery:sweetberry_cake": "2026-12-15 11:45:41 +0000",
       "bakery:bun": "2026-12-09 19:42:14 +0000",
       "bakery:apple_cupcake": "2026-12-10 11:55:33 +0000",
       "bakery:linzer_tart": "2026-12-09 19:42:36 +0000"
@@ -3810,6 +3811,7 @@
     "criteria": {
       "bakery:chocolate_glazed_cookie": "2026-12-10 11:55:35 +0000",
       "bakery:sweetberry_cupcake": "2026-12-10 11:55:31 +0000",
+      "bakery:sweetberry_cake": "2026-12-15 11:45:41 +0000",
       "bakery:apple_cupcake": "2026-12-10 11:55:33 +0000"
     },
     "done": false
@@ -5782,6 +5784,96 @@
   "minecraft:recipes/decorations/sandstone_wall": {
     "criteria": {
       "has_sandstone": "2026-12-14 18:21:49 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:main/place_cooking_pot": {
+    "criteria": {
+      "cooking_pot": "2026-12-15 11:52:09 +0000"
+    },
+    "done": true
+  },
+  "bakery:main/get_all_cakes": {
+    "criteria": {
+      "bakery:sweetberry_cake": "2026-12-15 11:45:41 +0000"
+    },
+    "done": false
+  },
+  "farmersdelight:recipes/food/milk_bottle": {
+    "criteria": {
+      "has_milk_bucket": "2026-12-15 11:49:11 +0000"
+    },
+    "done": true
+  },
+  "moredelight:recipes/cooking/potato_salad": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-15 11:49:11 +0000"
+    },
+    "done": true
+  },
+  "bakery:main/place_cooking_pot": {
+    "criteria": {
+      "small_cooking_pot": "2026-12-15 11:38:58 +0000"
+    },
+    "done": true
+  },
+  "bakery:recipes/sweet_dough": {
+    "criteria": {
+      "has_sugar": "2026-12-15 11:38:49 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:farmersdelight/recipes/cooking/corn_porridge_cooking_pot": {
+    "criteria": {
+      "has_deltaboxlib_milk": "2026-12-15 11:49:11 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:main/plant_all_crops": {
+    "criteria": {
+      "sugar_cane": "2026-12-15 11:37:44 +0000"
+    },
+    "done": false
+  },
+  "bakery:recipes/dough": {
+    "criteria": {
+      "has_sugar": "2026-12-15 11:38:49 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/glow_berry_custard": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-15 11:49:11 +0000"
+    },
+    "done": true
+  },
+  "bakery:recipes/cake_dough": {
+    "criteria": {
+      "has_sugar": "2026-12-15 11:38:49 +0000"
+    },
+    "done": true
+  },
+  "moredelight:recipes/cooking/mashed_potatoes": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-15 11:49:11 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/sweet_berry_cookie": {
+    "criteria": {
+      "has_sweet_berries": "2026-12-15 11:38:49 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:farmersdelight/recipes/cooking/condensed_milk_cooking_pot": {
+    "criteria": {
+      "has_ingredients": "2026-12-15 11:38:49 +0000"
+    },
+    "done": true
+  },
+  "moredelight:recipes/food/toast_with_sweet_berries": {
+    "criteria": {
+      "has_sweet_berries": "2026-12-15 11:38:49 +0000"
     },
     "done": true
   },
