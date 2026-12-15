@@ -5355,36 +5355,6 @@
     },
     "done": true
   },
-  "braziliandelight:farmersdelight/recipes/cooking/tucupi_cooking_pot": {
-    "criteria": {
-      "has_ingredients": "2026-12-15 11:53:32 +0000"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/food/nether_salad": {
-    "criteria": {
-      "has_bowl": "2026-12-15 12:32:19 +0000"
-    },
-    "done": true
-  },
-  "waystones:recipes/decorations/prismarine_waystone": {
-    "criteria": {
-      "has_warp_stone": "2026-12-15 12:35:36 +0000"
-    },
-    "done": true
-  },
-  "bakery:main/get_all_cakes": {
-    "criteria": {
-      "bakery:sweetberry_cake": "2026-12-15 11:40:55 +0000"
-    },
-    "done": false
-  },
-  "waystones:recipes/decorations/black_sharestone": {
-    "criteria": {
-      "has_warp_stone": "2026-12-15 12:35:36 +0000"
-    },
-    "done": true
-  },
   "farmersdelight:recipes/food/milk_bottle": {
     "criteria": {
       "has_milk_bucket": "2026-12-15 11:35:52 +0000"
@@ -5397,27 +5367,69 @@
     },
     "done": true
   },
-  "braziliandelight:recipes/food/cheese_bread_smelting": {
-    "criteria": {
-      "has_ingredients": "2026-12-15 12:03:12 +0000"
-    },
-    "done": true
-  },
-  "waystones:recipes/decorations/magenta_sharestone": {
-    "criteria": {
-      "has_warp_stone": "2026-12-15 12:35:36 +0000"
-    },
-    "done": true
-  },
   "moredelight:recipes/cooking/potato_salad": {
     "criteria": {
       "has_any_ingredient": "2026-12-15 11:35:52 +0000"
     },
     "done": true
   },
-  "waystones:recipes/decorations/purple_portstone": {
+  "farmersdelight:recipes/cooking/pumpkin_soup": {
     "criteria": {
-      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+      "has_any_ingredient": "2026-12-15 11:35:52 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:farmersdelight/recipes/cooking/corn_porridge_cooking_pot": {
+    "criteria": {
+      "has_deltaboxlib_milk": "2026-12-15 11:35:52 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/glow_berry_custard": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-15 11:35:52 +0000"
+    },
+    "done": true
+  },
+  "moredelight:recipes/cooking/mashed_potatoes": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-15 11:35:52 +0000"
+    },
+    "done": true
+  },
+  "bakery:main/place_cooking_pot": {
+    "criteria": {
+      "small_cooking_pot": "2026-12-15 11:36:48 +0000"
+    },
+    "done": true
+  },
+  "bakery:main/get_all_jams": {
+    "criteria": {
+      "bakery:sweetberry_jam": "2026-12-15 11:40:17 +0000",
+      "bakery:strawberry_jam": "2026-12-15 12:13:18 +0000",
+      "bakery:apple_jam": "2026-12-15 12:25:05 +0000"
+    },
+    "done": false
+  },
+  "bakery:main/get_all_cakes": {
+    "criteria": {
+      "bakery:sweetberry_cake": "2026-12-15 11:40:55 +0000"
+    },
+    "done": false
+  },
+  "bakery:main/get_all_caked_goods": {
+    "criteria": {
+      "bakery:sweetberry_glazed_cookie": "2026-12-15 12:20:59 +0000",
+      "bakery:strawberry_cupcake": "2026-12-15 12:26:59 +0000",
+      "bakery:sweetberry_cake": "2026-12-15 11:40:55 +0000",
+      "bakery:strawberry_glazed_cookie": "2026-12-15 12:17:46 +0000",
+      "bakery:apple_cupcake": "2026-12-15 12:25:13 +0000"
+    },
+    "done": false
+  },
+  "braziliandelight:farmersdelight/recipes/cooking/tucupi_cooking_pot": {
+    "criteria": {
+      "has_ingredients": "2026-12-15 11:53:32 +0000"
     },
     "done": true
   },
@@ -5427,15 +5439,153 @@
     },
     "done": true
   },
-  "waystones:recipes/decorations/light_blue_sharestone": {
+  "braziliandelight:recipes/misc/salt": {
+    "criteria": {
+      "has_ingredients": "2026-12-15 11:59:30 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:farmersdelight/recipes/cooking/angu_cooking_pot": {
+    "criteria": {
+      "has_deltaboxlib_salt": "2026-12-15 11:59:36 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/misc/butter": {
+    "criteria": {
+      "has_deltaboxlib_salt": "2026-12-15 11:59:36 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/food/powdered_peanut_candy": {
+    "criteria": {
+      "has_deltaboxlib_salt": "2026-12-15 11:59:36 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:farmersdelight/recipes/cooking/corn_meal_cooking_pot": {
+    "criteria": {
+      "has_deltaboxlib_salt": "2026-12-15 11:59:36 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/misc/raw_cassava_fritters": {
+    "criteria": {
+      "has_deltaboxlib_cheese": "2026-12-15 12:00:39 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/food/minas_cheese_from_slices": {
+    "criteria": {
+      "has_ingredients": "2026-12-15 12:00:39 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/food/cheese_bread_smelting": {
+    "criteria": {
+      "has_ingredients": "2026-12-15 12:03:12 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/food/cheese_bread_campfire": {
+    "criteria": {
+      "has_ingredients": "2026-12-15 12:03:12 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/food/cheese_bread_smoking": {
+    "criteria": {
+      "has_ingredients": "2026-12-15 12:03:12 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:cheese_bread_craft": {
+    "criteria": {
+      "has_item.braziliandelight.cheese_bread": "2026-12-15 12:04:59 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:coxinha_craft": {
+    "criteria": {
+      "has_item.braziliandelight.coxinha": "2026-12-15 12:05:06 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/food/broa": {
+    "criteria": {
+      "has_deltaboxlib_butter": "2026-12-15 12:30:12 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:farmersdelight/recipes/cooking/buttered_corn_cooking_pot": {
+    "criteria": {
+      "has_deltaboxlib_butter": "2026-12-15 12:30:12 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:farmersdelight/recipes/cooking/couscous_cooking_pot": {
+    "criteria": {
+      "has_deltaboxlib_butter": "2026-12-15 12:30:12 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/food/collard_greens_farofa": {
+    "criteria": {
+      "has_deltaboxlib_butter": "2026-12-15 12:30:12 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/nether_salad": {
+    "criteria": {
+      "has_bowl": "2026-12-15 12:32:19 +0000"
+    },
+    "done": true
+  },
+  "moredelight:recipes/food/chicken_salad": {
+    "criteria": {
+      "has_bowl": "2026-12-15 12:32:19 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/mixed_salad": {
+    "criteria": {
+      "has_bowl": "2026-12-15 12:32:19 +0000"
+    },
+    "done": true
+  },
+  "farm_and_charm:main/place_cooking_pot": {
+    "criteria": {
+      "cooking_pot": "2026-12-15 12:35:00 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/prismarine_waystone": {
     "criteria": {
       "has_warp_stone": "2026-12-15 12:35:36 +0000"
     },
     "done": true
   },
-  "bakery:main/place_cooking_pot": {
+  "waystones:recipes/decorations/black_sharestone": {
     "criteria": {
-      "small_cooking_pot": "2026-12-15 11:36:48 +0000"
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/magenta_sharestone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/purple_portstone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
+    },
+    "done": true
+  },
+  "waystones:recipes/decorations/light_blue_sharestone": {
+    "criteria": {
+      "has_warp_stone": "2026-12-15 12:35:36 +0000"
     },
     "done": true
   },
@@ -5451,27 +5601,9 @@
     },
     "done": true
   },
-  "braziliandelight:recipes/misc/raw_cassava_fritters": {
-    "criteria": {
-      "has_deltaboxlib_cheese": "2026-12-15 12:00:39 +0000"
-    },
-    "done": true
-  },
-  "farm_and_charm:main/place_roaster": {
-    "criteria": {
-      "roaster": "2026-12-15 12:39:31 +0000"
-    },
-    "done": true
-  },
   "waystones:recipes/decorations/lime_sharestone": {
     "criteria": {
       "has_warp_stone": "2026-12-15 12:35:36 +0000"
-    },
-    "done": true
-  },
-  "braziliandelight:farmersdelight/recipes/cooking/angu_cooking_pot": {
-    "criteria": {
-      "has_deltaboxlib_salt": "2026-12-15 11:59:36 +0000"
     },
     "done": true
   },
@@ -5493,18 +5625,6 @@
     },
     "done": true
   },
-  "braziliandelight:recipes/food/cheese_bread_campfire": {
-    "criteria": {
-      "has_ingredients": "2026-12-15 12:03:12 +0000"
-    },
-    "done": true
-  },
-  "farm_and_charm:main/place_cooking_pot": {
-    "criteria": {
-      "cooking_pot": "2026-12-15 12:35:00 +0000"
-    },
-    "done": true
-  },
   "waystones:recipes/decorations/yellow_portstone": {
     "criteria": {
       "has_warp_stone": "2026-12-15 12:35:36 +0000"
@@ -5523,21 +5643,9 @@
     },
     "done": true
   },
-  "farmersdelight:recipes/cooking/pumpkin_soup": {
-    "criteria": {
-      "has_any_ingredient": "2026-12-15 11:35:52 +0000"
-    },
-    "done": true
-  },
   "waystones:recipes/decorations/lime_portstone": {
     "criteria": {
       "has_warp_stone": "2026-12-15 12:35:36 +0000"
-    },
-    "done": true
-  },
-  "braziliandelight:recipes/misc/butter": {
-    "criteria": {
-      "has_deltaboxlib_salt": "2026-12-15 11:59:36 +0000"
     },
     "done": true
   },
@@ -5547,47 +5655,9 @@
     },
     "done": true
   },
-  "braziliandelight:recipes/food/broa": {
-    "criteria": {
-      "has_deltaboxlib_butter": "2026-12-15 12:30:12 +0000"
-    },
-    "done": true
-  },
-  "bakery:main/get_all_jams": {
-    "criteria": {
-      "bakery:sweetberry_jam": "2026-12-15 11:40:17 +0000",
-      "bakery:strawberry_jam": "2026-12-15 12:13:18 +0000",
-      "bakery:apple_jam": "2026-12-15 12:25:05 +0000"
-    },
-    "done": false
-  },
   "waystones:recipes/decorations/white_portstone": {
     "criteria": {
       "has_warp_stone": "2026-12-15 12:35:36 +0000"
-    },
-    "done": true
-  },
-  "braziliandelight:farmersdelight/recipes/cooking/corn_porridge_cooking_pot": {
-    "criteria": {
-      "has_deltaboxlib_milk": "2026-12-15 11:35:52 +0000"
-    },
-    "done": true
-  },
-  "braziliandelight:recipes/food/minas_cheese_from_slices": {
-    "criteria": {
-      "has_ingredients": "2026-12-15 12:00:39 +0000"
-    },
-    "done": true
-  },
-  "moredelight:recipes/food/chicken_salad": {
-    "criteria": {
-      "has_bowl": "2026-12-15 12:32:19 +0000"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/cooking/glow_berry_custard": {
-    "criteria": {
-      "has_any_ingredient": "2026-12-15 11:35:52 +0000"
     },
     "done": true
   },
@@ -5651,18 +5721,6 @@
     },
     "done": true
   },
-  "moredelight:recipes/food/toast_with_glow_berries": {
-    "criteria": {
-      "has_glow_berries": "2026-12-15 14:18:55 +0000"
-    },
-    "done": true
-  },
-  "braziliandelight:cheese_bread_craft": {
-    "criteria": {
-      "has_item.braziliandelight.cheese_bread": "2026-12-15 12:04:59 +0000"
-    },
-    "done": true
-  },
   "waystones:recipes/decorations/red_portstone": {
     "criteria": {
       "has_warp_stone": "2026-12-15 12:35:36 +0000"
@@ -5675,51 +5733,15 @@
     },
     "done": true
   },
-  "braziliandelight:farmersdelight/recipes/cooking/buttered_corn_cooking_pot": {
-    "criteria": {
-      "has_deltaboxlib_butter": "2026-12-15 12:30:12 +0000"
-    },
-    "done": true
-  },
   "waystones:recipes/decorations/blue_sharestone": {
     "criteria": {
       "has_warp_stone": "2026-12-15 12:35:36 +0000"
     },
     "done": true
   },
-  "farm_and_charm:main/cook_everything": {
-    "criteria": {
-      "farm_and_charm:yeast": "2026-12-15 12:36:14 +0000"
-    },
-    "done": false
-  },
   "waystones:recipes/decorations/mossy_waystone": {
     "criteria": {
       "has_warp_stone": "2026-12-15 12:35:36 +0000"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/food/mixed_salad": {
-    "criteria": {
-      "has_bowl": "2026-12-15 12:32:19 +0000"
-    },
-    "done": true
-  },
-  "braziliandelight:recipes/food/powdered_peanut_candy": {
-    "criteria": {
-      "has_deltaboxlib_salt": "2026-12-15 11:59:36 +0000"
-    },
-    "done": true
-  },
-  "braziliandelight:farmersdelight/recipes/cooking/couscous_cooking_pot": {
-    "criteria": {
-      "has_deltaboxlib_butter": "2026-12-15 12:30:12 +0000"
-    },
-    "done": true
-  },
-  "braziliandelight:recipes/misc/salt": {
-    "criteria": {
-      "has_ingredients": "2026-12-15 11:59:30 +0000"
     },
     "done": true
   },
@@ -5747,36 +5769,6 @@
     },
     "done": true
   },
-  "bakery:main/get_yeast": {
-    "criteria": {
-      "get_yeast": "2026-12-15 12:36:14 +0000"
-    },
-    "done": true
-  },
-  "braziliandelight:farmersdelight/recipes/cooking/corn_meal_cooking_pot": {
-    "criteria": {
-      "has_deltaboxlib_salt": "2026-12-15 11:59:36 +0000"
-    },
-    "done": true
-  },
-  "farm_and_charm:main/make_everything": {
-    "criteria": {
-      "farm_and_charm:oat_pancake": "2026-12-15 12:42:00 +0000"
-    },
-    "done": false
-  },
-  "braziliandelight:recipes/food/cheese_bread_smoking": {
-    "criteria": {
-      "has_ingredients": "2026-12-15 12:03:12 +0000"
-    },
-    "done": true
-  },
-  "moredelight:recipes/cooking/mashed_potatoes": {
-    "criteria": {
-      "has_any_ingredient": "2026-12-15 11:35:52 +0000"
-    },
-    "done": true
-  },
   "waystones:recipes/decorations/blackstone_waystone": {
     "criteria": {
       "has_warp_stone": "2026-12-15 12:35:36 +0000"
@@ -5789,33 +5781,11 @@
     },
     "done": true
   },
-  "braziliandelight:recipes/food/collard_greens_farofa": {
-    "criteria": {
-      "has_deltaboxlib_butter": "2026-12-15 12:30:12 +0000"
-    },
-    "done": true
-  },
-  "braziliandelight:coxinha_craft": {
-    "criteria": {
-      "has_item.braziliandelight.coxinha": "2026-12-15 12:05:06 +0000"
-    },
-    "done": true
-  },
   "waystones:recipes/decorations/pink_sharestone": {
     "criteria": {
       "has_warp_stone": "2026-12-15 12:35:36 +0000"
     },
     "done": true
-  },
-  "bakery:main/get_all_caked_goods": {
-    "criteria": {
-      "bakery:sweetberry_glazed_cookie": "2026-12-15 12:20:59 +0000",
-      "bakery:strawberry_cupcake": "2026-12-15 12:26:59 +0000",
-      "bakery:sweetberry_cake": "2026-12-15 11:40:55 +0000",
-      "bakery:strawberry_glazed_cookie": "2026-12-15 12:17:46 +0000",
-      "bakery:apple_cupcake": "2026-12-15 12:25:13 +0000"
-    },
-    "done": false
   },
   "waystones:recipes/decorations/sandy_waystone": {
     "criteria": {
@@ -5835,11 +5805,41 @@
     },
     "done": true
   },
+  "farm_and_charm:main/cook_everything": {
+    "criteria": {
+      "farm_and_charm:yeast": "2026-12-15 12:36:14 +0000"
+    },
+    "done": false
+  },
+  "bakery:main/get_yeast": {
+    "criteria": {
+      "get_yeast": "2026-12-15 12:36:14 +0000"
+    },
+    "done": true
+  },
+  "farm_and_charm:main/place_roaster": {
+    "criteria": {
+      "roaster": "2026-12-15 12:39:31 +0000"
+    },
+    "done": true
+  },
+  "farm_and_charm:main/make_everything": {
+    "criteria": {
+      "farm_and_charm:oat_pancake": "2026-12-15 12:42:00 +0000"
+    },
+    "done": false
+  },
   "farm_and_charm:main/roast_everything": {
     "criteria": {
       "farm_and_charm:oat_pancake": "2026-12-15 12:42:00 +0000"
     },
     "done": false
+  },
+  "moredelight:recipes/food/toast_with_glow_berries": {
+    "criteria": {
+      "has_glow_berries": "2026-12-15 14:18:55 +0000"
+    },
+    "done": true
   },
   "DataVersion": 3955
 }
