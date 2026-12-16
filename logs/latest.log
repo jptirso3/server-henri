@@ -340,3 +340,11 @@
 [19:55:41] [Server thread/INFO]: [jogador]: henri saiu?
 [19:55:52] [Server thread/INFO]: [jogador]: oxi
 [19:55:54] [Server thread/INFO]: [jogador]: jogador
+[19:57:32] [Server thread/INFO]: Akira42752 lost connection: Timed out
+[19:57:32] [Server thread/INFO]: [voicechat] Disconnecting client Akira42752
+[20:09:06] [Server thread/INFO]: Henri_Sama[/127.230.146.228:32903] logged in with entity id 7481 at (64.33965891058003, 69.0, 11.098335719519815)
+[20:09:06] [Server thread/INFO]: Sending server config values to client
+[20:09:06] [Server thread/INFO]: [voicechat] Received secret request of Henri_Sama (20)
+[20:09:06] [Server thread/INFO]: [voicechat] Sent secret to Henri_Sama
+[20:09:07] [Server thread/INFO]: Receiving client config
+[20:13:24] [Server thread/INFO]: [jogador]: ou
