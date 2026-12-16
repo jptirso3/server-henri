@@ -5873,5 +5873,11 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/magma_block": {
+    "criteria": {
+      "has_magma_cream": "2026-12-16 21:51:01 +0000"
+    },
+    "done": true
+  },
   "DataVersion": 3955
 }
