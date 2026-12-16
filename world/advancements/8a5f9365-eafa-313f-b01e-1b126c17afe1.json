@@ -5789,7 +5789,8 @@
   },
   "farmersdelight:main/plant_all_crops": {
     "criteria": {
-      "sugar_cane": "2026-12-15 11:37:44 +0000"
+      "sugar_cane": "2026-12-15 11:37:44 +0000",
+      "wheat": "2026-12-16 19:33:22 +0000"
     },
     "done": false
   },
@@ -6447,21 +6448,27 @@
     },
     "done": true
   },
-  "minecraft:story/obtain_armor": {
-    "criteria": {
-      "iron_boots": "2026-12-15 23:10:43 +0000"
-    },
-    "done": true
-  },
   "minecraft:recipes/misc/bone_meal_from_bone_block": {
     "criteria": {
       "has_bone_block": "2026-12-15 23:08:03 +0000"
     },
     "done": true
   },
+  "minecraft:story/obtain_armor": {
+    "criteria": {
+      "iron_boots": "2026-12-15 23:10:43 +0000"
+    },
+    "done": true
+  },
   "minecraft:nether/find_bastion": {
     "criteria": {
       "bastion": "2026-12-15 23:15:38 +0000"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/plant_seed": {
+    "criteria": {
+      "wheat": "2026-12-16 19:33:22 +0000"
     },
     "done": true
   },
