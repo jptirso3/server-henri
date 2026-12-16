@@ -362,3 +362,10 @@
 [21:59:54] [Server thread/INFO]: Henri_Sama lost connection: Disconnected
 [21:59:54] [Server thread/INFO]: #Henri left the game
 [21:59:54] [Server thread/INFO]: [voicechat] Disconnecting client Henri_Sama
+[22:18:32] [Server thread/INFO]: [Not Secure] <Akira42752> a
+[22:18:41] [Server thread/INFO]: [Not Secure] <Gui_O1504> adwd
+[22:21:10] [Server thread/INFO]: Gui_O1504 has reached the goal [Dinner's Served!]
+[22:27:42] [Server thread/INFO]: BiomeSearchWorker 80ff352b: Starting search: 64 sample space, 50000 max samples, 10000 max radius, 0 previous locations
+[22:27:44] [Server thread/INFO]: BiomeSearchWorker 80ff352b: Search failed: 10001 radius, 24532 samples
+[22:32:32] [Server thread/INFO]: BiomeSearchWorker f226e1bd: Starting search: 64 sample space, 50000 max samples, 10000 max radius, 0 previous locations
+[22:32:32] [Server thread/INFO]: BiomeSearchWorker f226e1bd: Search succeeded: 633 radius, 104 samples
