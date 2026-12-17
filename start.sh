@@ -847,7 +847,7 @@ fi
 # o processo Java real.
 echo
 echo "Iniciando servidor Minecraft..."
-bash "$SCRIPT_DIR/start-minecraft.sh" &
+bash "$SCRIPT_DIR/start-minecraft.sh" < /dev/tty &
 MINECRAFT_PID=$!
 MINECRAFT_LAUNCHED=1
 
