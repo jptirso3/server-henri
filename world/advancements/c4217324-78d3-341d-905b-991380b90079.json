@@ -6272,5 +6272,11 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/terracotta": {
+    "criteria": {
+      "has_clay_block": "2026-12-17 23:41:16 +0000"
+    },
+    "done": true
+  },
   "DataVersion": 3955
 }
