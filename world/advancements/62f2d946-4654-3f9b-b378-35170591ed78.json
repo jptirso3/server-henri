@@ -1124,6 +1124,7 @@
   "minecraft:adventure/kill_all_mobs": {
     "criteria": {
       "minecraft:skeleton": "2026-12-15 21:43:41 +0000",
+      "minecraft:enderman": "2026-12-17 19:37:43 +0000",
       "minecraft:zombie": "2026-12-15 19:43:52 +0000",
       "minecraft:creeper": "2026-12-17 17:27:47 +0000"
     },

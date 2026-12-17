@@ -1226,6 +1226,7 @@
       "minecraft:skeleton": "2026-12-08 22:02:46 +0000",
       "minecraft:witch": "2026-12-12 15:47:53 +0000",
       "minecraft:bogged": "2026-12-12 15:27:03 +0000",
+      "minecraft:hoglin": "2026-12-17 19:38:33 +0000",
       "minecraft:piglin": "2026-12-17 18:27:02 +0000",
       "minecraft:enderman": "2026-12-08 23:11:15 +0000",
       "minecraft:magma_cube": "2026-12-17 17:53:22 +0000",
@@ -6187,6 +6188,12 @@
     },
     "done": true
   },
+  "minecraft:story/enchant_item": {
+    "criteria": {
+      "enchanted_item": "2026-12-17 19:39:36 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/dye_white_bed": {
     "criteria": {
       "has_needed_dye": "2026-12-17 18:53:06 +0000"
@@ -6256,6 +6263,12 @@
   "minecraft:recipes/building_blocks/warped_planks": {
     "criteria": {
       "has_logs": "2026-12-17 19:09:15 +0000"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/axolotl_in_a_bucket": {
+    "criteria": {
+      "axolotl_bucket": "2026-12-17 19:35:59 +0000"
     },
     "done": true
   },
