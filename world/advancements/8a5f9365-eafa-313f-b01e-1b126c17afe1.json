@@ -6473,5 +6473,17 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/warped_hyphae": {
+    "criteria": {
+      "has_log": "2026-12-17 19:16:50 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/warped_planks": {
+    "criteria": {
+      "has_logs": "2026-12-17 19:16:50 +0000"
+    },
+    "done": true
+  },
   "DataVersion": 3955
 }

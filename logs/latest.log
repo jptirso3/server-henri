@@ -560,3 +560,42 @@
 [18:50:51] [Server thread/INFO]: Gui_O1504 lost connection: Disconnected
 [18:50:51] [Server thread/INFO]: Gui_O1504 left the game
 [18:50:51] [Server thread/INFO]: [voicechat] Disconnecting client Gui_O1504
+[18:51:34] [Server thread/INFO]: Gui_O1504[/127.202.76.169:44255] logged in with entity id 38505 at (-107.69999998807907, 71.0, 157.0132599365863)
+[18:51:34] [Server thread/INFO]: Sending server config values to client
+[18:51:34] [Server thread/INFO]: Gui_O1504 joined the game
+[18:51:35] [Server thread/INFO]: [voicechat] Received secret request of Gui_O1504 (20)
+[18:51:35] [Server thread/INFO]: [voicechat] Sent secret to Gui_O1504
+[18:51:35] [Server thread/INFO]: Receiving client config
+[18:53:40] [Server thread/INFO]: guilhermemj[/127.230.146.228:51177] logged in with entity id 38942 at (77.56684031007666, 64.0, 15.04076814485642)
+[18:53:40] [Server thread/INFO]: Sending server config values to client
+[18:53:40] [Server thread/INFO]: Ping-ULove joined the game
+[18:53:40] [Server thread/INFO]: [voicechat] Received secret request of guilhermemj (20)
+[18:53:40] [Server thread/INFO]: [voicechat] Sent secret to guilhermemj
+[18:53:40] [Server thread/INFO]: Receiving client config
+[18:57:16] [Server thread/INFO]: [Not Secure] <Akira42752> vc n vai construir uma casa ai né...
+[18:57:25] [Server thread/INFO]: <Ping-ULove> buraco
+[18:58:23] [Server thread/INFO]: [Not Secure] <Gui_O1504> a
+[18:58:24] [Server thread/INFO]: Gui_O1504 lost connection: Disconnected
+[18:58:24] [Server thread/INFO]: Gui_O1504 left the game
+[18:58:24] [Server thread/INFO]: [voicechat] Disconnecting client Gui_O1504
+[18:59:34] [Server thread/INFO]: Ping-ULove has made the advancement [Acquire Hardware]
+[18:59:46] [Server thread/INFO]: [Not Secure] <Akira42752> quer diamante logo não?
+[18:59:54] [Server thread/INFO]: <Ping-ULove> ?
+[19:00:11] [Server thread/INFO]: <Ping-ULove> tem muda?
+[19:00:17] [Server thread/INFO]: [Not Secure] <Akira42752> qual arvore?
+[19:00:24] [Server thread/INFO]: <Ping-ULove> birch
+[19:00:29] [Server thread/INFO]: <Ping-ULove> e oak
+[19:00:46] [Server thread/INFO]: <Ping-ULove> obg
+[19:01:03] [Server thread/INFO]: Ping-ULove has completed the challenge [Budding Grapes]
+[19:02:12] [Server thread/INFO]: BiomeSearchWorker 059877b5: Starting search: 64 sample space, 50000 max samples, 10000 max radius, 0 previous locations
+[19:02:12] [Server thread/INFO]: BiomeSearchWorker 059877b5: Search succeeded: 2009 radius, 1230 samples
+[19:02:42] [Server thread/INFO]: [Not Secure] <Akira42752> se vai ter q devolver o cavalo dele dps
+[19:02:50] [Server thread/INFO]: <Ping-ULove> ele me deu
+[19:02:53] [Server thread/INFO]: [Not Secure] <Akira42752> a
+[19:03:46] [Server thread/INFO]: Akira42752 has made the advancement [Take Aim]
+[19:10:03] [Server thread/INFO]: Henri_Sama[/127.230.146.228:44505] logged in with entity id 43526 at (27.04253094592321, 56.0, 128.33525723058384)
+[19:10:03] [Server thread/INFO]: Sending server config values to client
+[19:10:03] [Server thread/INFO]: #Henri joined the game
+[19:10:04] [Server thread/INFO]: [voicechat] Received secret request of Henri_Sama (20)
+[19:10:04] [Server thread/INFO]: [voicechat] Sent secret to Henri_Sama
+[19:10:04] [Server thread/INFO]: Receiving client config
