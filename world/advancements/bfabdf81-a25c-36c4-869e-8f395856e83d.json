@@ -31,6 +31,8 @@
       "minecraft:meadow": "2026-12-12 18:13:47 +0000",
       "minecraft:birch_forest": "2026-12-12 18:12:23 +0000",
       "minecraft:windswept_hills": "2026-12-12 18:03:05 +0000",
+      "minecraft:savanna": "2026-12-18 00:31:07 +0000",
+      "minecraft:windswept_savanna": "2026-12-18 00:28:34 +0000",
       "minecraft:plains": "2026-12-12 18:03:12 +0000"
     },
     "done": false
@@ -3674,11 +3676,37 @@
     },
     "done": true
   },
-  "bakery:main/get_all_cakes": {
+  "braziliandelight:coxinha_craft": {
     "criteria": {
-      "bakery:sweetberry_cake": "2026-12-15 23:21:31 +0000"
+      "has_item.braziliandelight.coxinha": "2026-12-15 22:37:21 +0000"
+    },
+    "done": true
+  },
+  "vinery:main/wine_somelier": {
+    "criteria": {
+      "has_kelp_cider": "2026-12-15 22:39:38 +0000",
+      "has_bottle_mojang_noir": "2026-12-15 22:40:14 +0000",
+      "has_cherry_wine": "2026-12-15 22:39:33 +0000"
     },
     "done": false
+  },
+  "vinery:main/the_noble_drop": {
+    "criteria": {
+      "have_any_wine": "2026-12-15 22:39:33 +0000"
+    },
+    "done": true
+  },
+  "vinery:main/juicy_success": {
+    "criteria": {
+      "have_any_juice": "2026-12-15 22:40:18 +0000"
+    },
+    "done": true
+  },
+  "minecraft:story/shiny_gear": {
+    "criteria": {
+      "diamond_chestplate": "2026-12-15 22:59:26 +0000"
+    },
+    "done": true
   },
   "braziliandelight:tropical_seeds": {
     "criteria": {
@@ -3698,15 +3726,9 @@
     },
     "done": true
   },
-  "vinery:main/juicy_success": {
+  "braziliandelight:cassava_crop": {
     "criteria": {
-      "have_any_juice": "2026-12-15 22:40:18 +0000"
-    },
-    "done": true
-  },
-  "minecraft:story/shiny_gear": {
-    "criteria": {
-      "diamond_chestplate": "2026-12-15 22:59:26 +0000"
+      "has_item.braziliandelight.cassava_root": "2026-12-15 22:59:41 +0000"
     },
     "done": true
   },
@@ -3716,41 +3738,9 @@
     },
     "done": true
   },
-  "braziliandelight:cassava_crop": {
-    "criteria": {
-      "has_item.braziliandelight.cassava_root": "2026-12-15 22:59:41 +0000"
-    },
-    "done": true
-  },
-  "braziliandelight:coconut_drink_craft": {
-    "criteria": {
-      "has_block.braziliandelight.coconut_drink": "2026-12-15 23:21:26 +0000"
-    },
-    "done": true
-  },
-  "vinery:main/wine_somelier": {
-    "criteria": {
-      "has_kelp_cider": "2026-12-15 22:39:38 +0000",
-      "has_bottle_mojang_noir": "2026-12-15 22:40:14 +0000",
-      "has_cherry_wine": "2026-12-15 22:39:33 +0000"
-    },
-    "done": false
-  },
   "minecraft:recipes/decorations/soul_campfire": {
     "criteria": {
       "has_soul_sand": "2026-12-15 23:01:41 +0000"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/decorations/birch_cabinet": {
-    "criteria": {
-      "has_birch_trapdoor": "2026-12-15 23:21:50 +0000"
-    },
-    "done": true
-  },
-  "braziliandelight:coxinha_craft": {
-    "criteria": {
-      "has_item.braziliandelight.coxinha": "2026-12-15 22:37:21 +0000"
     },
     "done": true
   },
@@ -3760,9 +3750,87 @@
     },
     "done": true
   },
-  "vinery:main/the_noble_drop": {
+  "braziliandelight:coconut_drink_craft": {
     "criteria": {
-      "have_any_wine": "2026-12-15 22:39:33 +0000"
+      "has_block.braziliandelight.coconut_drink": "2026-12-15 23:21:26 +0000"
+    },
+    "done": true
+  },
+  "bakery:main/get_all_cakes": {
+    "criteria": {
+      "bakery:sweetberry_cake": "2026-12-15 23:21:31 +0000"
+    },
+    "done": false
+  },
+  "farmersdelight:recipes/decorations/birch_cabinet": {
+    "criteria": {
+      "has_birch_trapdoor": "2026-12-15 23:21:50 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/warped_hyphae": {
+    "criteria": {
+      "has_log": "2026-12-18 00:24:22 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/warped_planks": {
+    "criteria": {
+      "has_logs": "2026-12-18 00:24:22 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/warped_fence_gate": {
+    "criteria": {
+      "has_planks": "2026-12-18 00:50:35 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/warped_button": {
+    "criteria": {
+      "has_planks": "2026-12-18 00:50:35 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/warped_stairs": {
+    "criteria": {
+      "has_planks": "2026-12-18 00:50:35 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/warped_trapdoor": {
+    "criteria": {
+      "has_planks": "2026-12-18 00:50:35 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/warped_sign": {
+    "criteria": {
+      "has_planks": "2026-12-18 00:50:35 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/warped_door": {
+    "criteria": {
+      "has_planks": "2026-12-18 00:50:35 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/warped_pressure_plate": {
+    "criteria": {
+      "has_planks": "2026-12-18 00:50:35 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/warped_slab": {
+    "criteria": {
+      "has_planks": "2026-12-18 00:50:35 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/warped_fence": {
+    "criteria": {
+      "has_planks": "2026-12-18 00:50:35 +0000"
     },
     "done": true
   },

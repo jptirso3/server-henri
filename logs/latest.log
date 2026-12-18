@@ -19,3 +19,59 @@
 [00:07:46] [Server thread/INFO]: [Not Secure] [Server] e é /nick
 [00:07:52] [Server thread/INFO]: <Ping-ULove> o problema, é que só posso 1x
 [00:09:26] [Server thread/INFO]: Changed nickname of guilhermemj to #leafeon
+[00:18:06] [Server thread/INFO]: Ping-ULove has made the advancement [Solid as a Rock!]
+[00:21:45] [Server thread/INFO]: Cap1vara[/127.211.242.40:48095] logged in with entity id 7975 at (59.40901502773273, 69.0, 20.80526566686562)
+[00:21:45] [Server thread/INFO]: Sending server config values to client
+[00:21:45] [Server thread/INFO]: Cap1vara joined the game
+[00:21:46] [Server thread/INFO]: [voicechat] Received secret request of Cap1vara (20)
+[00:21:46] [Server thread/INFO]: [voicechat] Sent secret to Cap1vara
+[00:21:46] [Server thread/INFO]: Receiving client config
+[00:21:58] [Server thread/INFO]: <Ping-ULove> oi
+[00:22:03] [Server thread/INFO]: [Not Secure] <Cap1vara> oi
+[00:23:58] [Server thread/INFO]: <Ping-ULove> n beijo
+[00:24:10] [Server thread/INFO]: <Ping-ULove> sai pra lá garoto
+[00:24:36] [Server thread/INFO]: Cap1vara lost connection: Disconnected
+[00:24:36] [Server thread/INFO]: Cap1vara left the game
+[00:24:36] [Server thread/INFO]: [voicechat] Disconnecting client Cap1vara
+[00:24:42] [Server thread/INFO]: Cap1vara[/127.211.242.40:36349] logged in with entity id 8557 at (29.30000001192093, 78.0, 17.69999998807907)
+[00:24:42] [Server thread/INFO]: Sending server config values to client
+[00:24:42] [Server thread/INFO]: Cap1vara joined the game
+[00:24:43] [Server thread/INFO]: [voicechat] Received secret request of Cap1vara (20)
+[00:24:43] [Server thread/INFO]: [voicechat] Sent secret to Cap1vara
+[00:24:43] [Server thread/INFO]: Receiving client config
+[00:25:13] [Server thread/INFO]: Cap1vara was slain by Spider
+[00:26:28] [Server thread/INFO]: <Ping-ULove> henri te deu
+[00:26:35] [Server thread/INFO]: [Not Secure] <Cap1vara> brigado
+[00:26:40] [Server thread/INFO]: <Ping-ULove> por nada
+[00:26:59] [Server thread/INFO]: Ping-ULove has made the advancement [The Parrots and the Bats]
+[00:29:37] [Server thread/INFO]: guilhermemj lost connection: Disconnected
+[00:29:37] [Server thread/INFO]: Ping-ULove left the game
+[00:29:37] [Server thread/INFO]: [voicechat] Disconnecting client guilhermemj
+[00:30:13] [Server thread/INFO]: Cap1vara was blown up by Creeper
+[00:31:58] [Server thread/INFO]: Cap1vara was shot by Skeleton
+[00:33:17] [Server thread/INFO]: Cap1vara drowned
+[00:35:38] [Server thread/INFO]: Cap1vara fell from a high place
+[00:39:30] [Server thread/INFO]: Cap1vara was slain by Zombie
+[00:41:25] [Server thread/INFO]: Cap1vara was slain by Zombie Villager
+[00:55:38] [Server thread/INFO]: Cap1vara was shot by Skeleton
+[00:56:32] [Server thread/INFO]: Cap1vara was slain by Zombie
+[01:07:00] [Server thread/INFO]: Unknown or incomplete command, see below for error
+[01:07:00] [Server thread/INFO]: say<--[HERE]
+[01:07:26] [Server thread/INFO]: [Not Secure] [Server] Guys, mal ai, mas daqui a uns 5 minutinhos eu terei que desligar o servidor
+[01:10:06] [Server thread/INFO]: Changed title display times for Cap1vara
+[01:10:14] [Server thread/INFO]: Showing new subtitle for Cap1vara
+[01:15:06] [Server thread/INFO]: Showing new title for Cap1vara
+[01:15:13] [Server thread/INFO]: The sound is too far away to be heard
+[01:15:20] [Server thread/INFO]: Stopping the server
+[01:15:20] [Server thread/INFO]: Stopping server
+[01:15:20] [Server thread/INFO]: Saving players
+[01:15:20] [Server thread/INFO]: Saving worlds
+[01:15:20] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[01:15:20] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/deeperdarker:otherside
+[01:15:20] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[01:15:20] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[01:15:20] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[01:15:20] [Server thread/INFO]: ThreadedAnvilChunkStorage (otherside): All chunks are saved
+[01:15:20] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[01:15:20] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[01:15:20] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
