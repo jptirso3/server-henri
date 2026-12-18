@@ -851,6 +851,7 @@
       "minecraft:pillager": "2026-12-17 14:27:11 +0000",
       "minecraft:skeleton": "2026-12-17 23:50:29 +0000",
       "minecraft:enderman": "2026-12-18 11:38:06 +0000",
+      "minecraft:magma_cube": "2026-12-18 12:33:18 +0000",
       "minecraft:spider": "2026-12-17 23:49:58 +0000",
       "minecraft:zombie": "2026-12-18 10:48:21 +0000",
       "minecraft:creeper": "2026-12-17 23:50:12 +0000",
@@ -1770,6 +1771,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/magma_block": {
+    "criteria": {
+      "has_magma_cream": "2026-12-18 12:33:33 +0000"
+    },
+    "done": true
+  },
   "farmersdelight:recipes/misc/iron_nugget_from_blasting_knife": {
     "criteria": {
       "has_iron_knife": "2026-12-18 12:08:34 +0000"
@@ -1782,6 +1789,18 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/lime_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-12-18 12:31:56 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/light_gray_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-12-18 12:31:56 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/sandstone_slab": {
     "criteria": {
       "has_sandstone": "2026-12-18 12:23:09 +0000"
@@ -1791,6 +1810,12 @@
   "minecraft:recipes/decorations/orange_candle": {
     "criteria": {
       "has_orange_dye": "2026-12-18 11:47:26 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/fletching_table": {
+    "criteria": {
+      "has_flint": "2026-12-18 12:32:28 +0000"
     },
     "done": true
   },
@@ -1823,6 +1848,13 @@
       "has_smithing_trim_template": "2026-12-18 12:21:58 +0000"
     },
     "done": true
+  },
+  "minecraft:nether/explore_nether": {
+    "criteria": {
+      "minecraft:soul_sand_valley": "2026-12-18 12:32:40 +0000",
+      "minecraft:basalt_deltas": "2026-12-18 12:34:21 +0000"
+    },
+    "done": false
   },
   "minecraft:recipes/decorations/blue_candle": {
     "criteria": {
@@ -1878,6 +1910,12 @@
     },
     "done": true
   },
+  "minecraft:story/enter_the_nether": {
+    "criteria": {
+      "entered_nether": "2026-12-18 12:32:39 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/decorations/sandstone_wall_from_sandstone_stonecutting": {
     "criteria": {
       "has_sandstone": "2026-12-18 12:23:09 +0000"
@@ -1896,6 +1934,18 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/red_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-12-18 12:31:56 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/arrow": {
+    "criteria": {
+      "has_flint": "2026-12-18 12:32:28 +0000"
+    },
+    "done": true
+  },
   "farmersdelight:main/get_fd_seed": {
     "criteria": {
       "tomato_seeds": "2026-12-18 11:48:28 +0000"
@@ -1911,6 +1961,12 @@
   "minecraft:recipes/building_blocks/cut_sandstone": {
     "criteria": {
       "has_sandstone": "2026-12-18 12:23:09 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/black_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-12-18 12:31:56 +0000"
     },
     "done": true
   },
@@ -1935,6 +1991,12 @@
   "minecraft:story/shiny_gear": {
     "criteria": {
       "diamond_boots": "2026-12-18 10:42:07 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/pink_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-12-18 12:31:56 +0000"
     },
     "done": true
   },
@@ -1998,6 +2060,18 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/blue_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-12-18 12:31:56 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/light_blue_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-12-18 12:31:56 +0000"
+    },
+    "done": true
+  },
   "farmersdelight:recipes/food/barbecue_stick": {
     "criteria": {
       "has_tomato": "2026-12-18 11:49:52 +0000"
@@ -2028,9 +2102,21 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/yellow_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-12-18 12:31:56 +0000"
+    },
+    "done": true
+  },
   "moredelight:recipes/cooking/diced_potatoes_with_egg_and_tomato": {
     "criteria": {
       "has_any_ingredient": "2026-12-18 11:49:52 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/purple_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-12-18 12:31:56 +0000"
     },
     "done": true
   },
@@ -2154,6 +2240,12 @@
     },
     "done": true
   },
+  "minecraft:story/lava_bucket": {
+    "criteria": {
+      "lava_bucket": "2026-12-18 12:33:07 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/transportation/dark_oak_chest_boat": {
     "criteria": {
       "has_boat": "2026-12-18 11:18:17 +0000"
@@ -2232,6 +2324,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/white_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-12-18 12:31:56 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/misc/orange_dye_from_red_yellow": {
     "criteria": {
       "has_yellow_dye": "2026-12-18 11:38:46 +0000"
@@ -2250,15 +2348,33 @@
     },
     "done": true
   },
+  "minecraft:nether/root": {
+    "criteria": {
+      "entered_nether": "2026-12-18 12:32:39 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/terracotta": {
     "criteria": {
       "has_clay_block": "2026-12-18 12:25:12 +0000"
     },
     "done": true
   },
+  "minecraft:recipes/tools/flint_and_steel": {
+    "criteria": {
+      "has_flint": "2026-12-18 12:32:28 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/chiseled_sandstone_from_sandstone_stonecutting": {
     "criteria": {
       "has_sandstone": "2026-12-18 12:23:09 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/orange_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-12-18 12:31:56 +0000"
     },
     "done": true
   },
@@ -2334,6 +2450,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/magenta_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-12-18 12:31:56 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/misc/brick": {
     "criteria": {
       "has_clay_ball": "2026-12-18 11:10:17 +0000"
@@ -2373,6 +2495,12 @@
   "farmersdelight:recipes/misc/tomato_seeds": {
     "criteria": {
       "has_tomato": "2026-12-18 11:49:52 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/cyan_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-12-18 12:31:56 +0000"
     },
     "done": true
   },
@@ -2424,6 +2552,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/building_blocks/gray_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-12-18 12:31:56 +0000"
+    },
+    "done": true
+  },
   "minecraft:recipes/building_blocks/dye_green_carpet": {
     "criteria": {
       "has_needed_dye": "2026-12-18 12:08:48 +0000"
@@ -2439,6 +2573,18 @@
   "minecraft:recipes/misc/magenta_dye_from_blue_red_white_dye": {
     "criteria": {
       "has_rose_red": "2026-12-18 11:42:59 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/green_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-12-18 12:31:56 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/brown_terracotta": {
+    "criteria": {
+      "has_terracotta": "2026-12-18 12:31:56 +0000"
     },
     "done": true
   },
