@@ -6278,5 +6278,23 @@
     },
     "done": true
   },
+  "minecraft:recipes/misc/magenta_dye_from_lilac": {
+    "criteria": {
+      "has_lilac": "2026-12-18 11:40:37 +0000"
+    },
+    "done": true
+  },
+  "vinery:main/sowing_the_future": {
+    "criteria": {
+      "grapevine_stem": "2026-12-18 12:24:36 +0000"
+    },
+    "done": true
+  },
+  "refinedstorage:security": {
+    "criteria": {
+      "security_in_inventory": "2026-12-18 11:49:15 +0000"
+    },
+    "done": true
+  },
   "DataVersion": 3955
 }
