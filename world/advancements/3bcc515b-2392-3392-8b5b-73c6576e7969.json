@@ -22,6 +22,7 @@
       "minecraft:sunflower_plains": "2026-12-17 14:20:53 +0000",
       "minecraft:river": "2026-12-17 14:20:54 +0000",
       "minecraft:windswept_hills": "2026-12-16 17:25:32 +0000",
+      "minecraft:savanna": "2026-12-18 00:05:48 +0000",
       "minecraft:plains": "2026-12-16 17:28:15 +0000"
     },
     "done": false
@@ -837,7 +838,10 @@
   },
   "minecraft:adventure/kill_all_mobs": {
     "criteria": {
-      "minecraft:pillager": "2026-12-17 14:27:11 +0000"
+      "minecraft:pillager": "2026-12-17 14:27:11 +0000",
+      "minecraft:skeleton": "2026-12-17 23:50:29 +0000",
+      "minecraft:spider": "2026-12-17 23:49:58 +0000",
+      "minecraft:creeper": "2026-12-17 23:50:12 +0000"
     },
     "done": false
   },
@@ -1453,21 +1457,9 @@
     },
     "done": true
   },
-  "minecraft:story/obtain_armor": {
-    "criteria": {
-      "iron_chestplate": "2026-12-17 23:29:04 +0000"
-    },
-    "done": true
-  },
   "minecraft:recipes/building_blocks/raw_iron_block": {
     "criteria": {
       "has_raw_iron": "2026-12-17 23:25:58 +0000"
-    },
-    "done": true
-  },
-  "farm_and_charm:recipes/timber_well": {
-    "criteria": {
-      "has_bucket": "2026-12-17 23:40:01 +0000"
     },
     "done": true
   },
@@ -1480,6 +1472,48 @@
   "minecraft:recipes/misc/iron_ingot_from_blasting_raw_iron": {
     "criteria": {
       "has_raw_iron": "2026-12-17 23:25:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:story/obtain_armor": {
+    "criteria": {
+      "iron_chestplate": "2026-12-17 23:29:04 +0000"
+    },
+    "done": true
+  },
+  "farm_and_charm:recipes/timber_well": {
+    "criteria": {
+      "has_bucket": "2026-12-17 23:40:01 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/yellow_dye_from_dandelion": {
+    "criteria": {
+      "has_dandelion": "2026-12-18 00:11:06 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/flower_banner_pattern": {
+    "criteria": {
+      "has_oxeye_daisy": "2026-12-18 00:11:06 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/light_gray_dye_from_oxeye_daisy": {
+    "criteria": {
+      "has_oxeye_daisy": "2026-12-18 00:11:06 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/firework_rocket_simple": {
+    "criteria": {
+      "has_gunpowder": "2026-12-17 23:50:14 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/tnt": {
+    "criteria": {
+      "has_gunpowder": "2026-12-17 23:50:14 +0000"
     },
     "done": true
   },

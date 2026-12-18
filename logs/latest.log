@@ -1,4 +1,21 @@
-[23:46:23] [main/INFO]: Loading Minecraft 1.21.1 with Fabric Loader 0.20.1
-[23:46:24] [ForkJoinPool-1-worker-3/WARN]: Mod cpm uses the version 0.6.27a which isn't compatible with Loader's extended semantic version format (Could not parse version number component '27a'!), SemVer is recommended for reliably evaluating dependencies and prioritizing newer version
-[23:46:27] [ForkJoinPool-1-worker-4/WARN]: The mod "cosmeticarmorreworkedforked" contains invalid entries in its mod json:
-- Unsupported root entry "credits" at line 7 column 12
+[00:00:06] [Server thread/INFO]: <Ping-ULove> pelo menos seta meu nick como leafeon
+[00:00:19] [Server thread/INFO]: No player was found
+[00:00:48] [Server thread/INFO]: <Ping-ULove> a/setnick meu nickreal leafeon
+[00:02:07] [Server thread/INFO]: Unknown or incomplete command, see below for error
+[00:02:07] [Server thread/INFO]: setnick Ping-ULove leafeon<--[HERE]
+[00:02:51] [Server thread/INFO]: [Not Secure] [Server] nosso server n tem esses mod n
+[00:02:57] [Server thread/INFO]: <Ping-ULove> quer apostar?
+[00:03:06] [Server thread/INFO]: Unknown or incomplete command, see below for error
+[00:03:06] [Server thread/INFO]: <--[HERE]
+[00:03:13] [Server thread/INFO]: [Not Secure] [Server] acabei de testar
+[00:03:18] [Server thread/INFO]: <Ping-ULove> leia os mods
+[00:05:11] [Server thread/INFO]: This command is for players only
+[00:05:43] [Server thread/INFO]: No player was found
+[00:06:03] [Server thread/INFO]: There are 1 of a max of 20 players online: Ping-ULove
+[00:06:32] [Server thread/INFO]: Only one player is allowed, but the provided selector allows more than one
+[00:06:32] [Server thread/INFO]: styled-nicknames set @a leafeon<--[HERE]
+[00:07:08] [Server thread/INFO]: Changed nickname of guilhermemj to #leafeon
+[00:07:36] [Server thread/INFO]: [Not Secure] [Server] fiz, mas esse comando podia ter sido feito pelo proprio jogador
+[00:07:46] [Server thread/INFO]: [Not Secure] [Server] e é /nick
+[00:07:52] [Server thread/INFO]: <Ping-ULove> o problema, é que só posso 1x
+[00:09:26] [Server thread/INFO]: Changed nickname of guilhermemj to #leafeon
