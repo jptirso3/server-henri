@@ -2612,15 +2612,21 @@
     },
     "done": true
   },
-  "minecraft:recipes/redstone/acacia_button": {
+  "braziliandelight:recipes/building_blocks/lemon_crate_from_materials": {
     "criteria": {
-      "has_planks": "2026-12-20 21:53:00 +0000"
+      "has_ingredients": "2026-12-20 21:30:10 +0000"
     },
     "done": true
   },
-  "farmersdelight:recipes/food/bread_from_smelting": {
+  "braziliandelight:lemon_item": {
     "criteria": {
-      "has_dough": "2026-12-20 21:36:17 +0000"
+      "has_item.braziliandelight.lemon": "2026-12-20 21:30:10 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/orange_glazed_terracotta": {
+    "criteria": {
+      "has_orange_terracotta": "2026-12-20 21:31:12 +0000"
     },
     "done": true
   },
@@ -2636,9 +2642,153 @@
     },
     "done": true
   },
-  "minecraft:recipes/food/cooked_mutton_from_smoking": {
+  "minecraft:recipes/food/cooked_chicken": {
     "criteria": {
-      "has_mutton": "2026-12-20 21:55:06 +0000"
+      "has_chicken": "2026-12-20 21:36:08 +0000"
+    },
+    "done": true
+  },
+  "moredelight:recipes/cooking/diced_potatoes_with_chicken_cuts": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-20 21:36:08 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/chicken_soup": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-20 21:36:08 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_chicken_from_smoking": {
+    "criteria": {
+      "has_chicken": "2026-12-20 21:36:08 +0000"
+    },
+    "done": true
+  },
+  "moredelight:recipes/cooking/cooked_rice_with_chicken_cuts": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-20 21:36:08 +0000"
+    },
+    "done": true
+  },
+  "moredelight:recipes/cooking/creamy_pasta_with_chicken_cuts": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-20 21:36:08 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/bread_from_smelting": {
+    "criteria": {
+      "has_dough": "2026-12-20 21:36:17 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/building_blocks/chicken_pot_pie": {
+    "criteria": {
+      "has_deltaboxlib_dough_wheat": "2026-12-20 21:36:17 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/food/bread_from_smoking": {
+    "criteria": {
+      "has_dough": "2026-12-20 21:36:17 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/dumplings": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-20 21:36:17 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/misc/raw_cassava_fritters": {
+    "criteria": {
+      "has_deltaboxlib_cheese": "2026-12-20 21:36:20 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/food/minas_cheese_from_slices": {
+    "criteria": {
+      "has_ingredients": "2026-12-20 21:36:20 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/misc/coxinha_smelting": {
+    "criteria": {
+      "has_ingredients": "2026-12-20 21:36:29 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/misc/coxinha_smoking": {
+    "criteria": {
+      "has_ingredients": "2026-12-20 21:36:29 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/misc/coxinha_campfire": {
+    "criteria": {
+      "has_ingredients": "2026-12-20 21:36:29 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:coxinha_craft": {
+    "criteria": {
+      "has_item.braziliandelight.coxinha": "2026-12-20 21:39:06 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/onion_soup": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-20 21:39:14 +0000"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/balanced_diet": {
+    "criteria": {
+      "bread": "2026-12-20 21:39:19 +0000"
+    },
+    "done": false
+  },
+  "minecraft:recipes/decorations/white_bed": {
+    "criteria": {
+      "has_the_recipe": "2026-12-20 21:40:33 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/food/minas_cheese_on_a_stick": {
+    "criteria": {
+      "has_ingredients": "2026-12-20 21:45:50 +0000"
+    },
+    "done": true
+  },
+  "vinery:main/forbidden_fruit": {
+    "criteria": {
+      "apple": "2026-12-20 21:45:58 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/apple_cider": {
+    "criteria": {
+      "has_apple": "2026-12-20 21:45:58 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/acacia_wood": {
+    "criteria": {
+      "has_log": "2026-12-20 21:52:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/acacia_planks": {
+    "criteria": {
+      "has_log": "2026-12-20 21:52:44 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/acacia_button": {
+    "criteria": {
+      "has_planks": "2026-12-20 21:53:00 +0000"
     },
     "done": true
   },
@@ -2654,81 +2804,9 @@
     },
     "done": true
   },
-  "farmersdelight:recipes/cooking/onion_soup": {
-    "criteria": {
-      "has_any_ingredient": "2026-12-20 21:39:14 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/food/cooked_chicken": {
-    "criteria": {
-      "has_chicken": "2026-12-20 21:36:08 +0000"
-    },
-    "done": true
-  },
-  "moredelight:recipes/cooking/cooked_rice_with_porkchop": {
-    "criteria": {
-      "has_any_ingredient": "2026-12-20 21:55:17 +0000"
-    },
-    "done": true
-  },
-  "braziliandelight:recipes/building_blocks/chicken_pot_pie": {
-    "criteria": {
-      "has_deltaboxlib_dough_wheat": "2026-12-20 21:36:17 +0000"
-    },
-    "done": true
-  },
   "minecraft:recipes/building_blocks/acacia_slab": {
     "criteria": {
       "has_planks": "2026-12-20 21:53:00 +0000"
-    },
-    "done": true
-  },
-  "braziliandelight:recipes/misc/raw_cassava_fritters": {
-    "criteria": {
-      "has_deltaboxlib_cheese": "2026-12-20 21:36:20 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/orange_glazed_terracotta": {
-    "criteria": {
-      "has_orange_terracotta": "2026-12-20 21:31:12 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/food/beetroot_soup": {
-    "criteria": {
-      "has_beetroot": "2026-12-20 22:13:51 +0000"
-    },
-    "done": true
-  },
-  "moredelight:recipes/cooking/diced_potatoes_with_chicken_cuts": {
-    "criteria": {
-      "has_any_ingredient": "2026-12-20 21:36:08 +0000"
-    },
-    "done": true
-  },
-  "vinery:main/forbidden_fruit": {
-    "criteria": {
-      "apple": "2026-12-20 21:45:58 +0000"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/cooking/noodle_soup": {
-    "criteria": {
-      "has_any_ingredient": "2026-12-20 21:55:17 +0000"
-    },
-    "done": true
-  },
-  "braziliandelight:recipes/building_blocks/lemon_crate_from_materials": {
-    "criteria": {
-      "has_ingredients": "2026-12-20 21:30:10 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/painting": {
-    "criteria": {
-      "has_wool": "2026-12-20 21:55:06 +0000"
     },
     "done": true
   },
@@ -2738,45 +2816,9 @@
     },
     "done": true
   },
-  "farmersdelight:recipes/cooking/chicken_soup": {
-    "criteria": {
-      "has_any_ingredient": "2026-12-20 21:36:08 +0000"
-    },
-    "done": true
-  },
   "vinery:recipes/acacia_wine_rack_small": {
     "criteria": {
       "has_acacia_planks": "2026-12-20 21:53:00 +0000"
-    },
-    "done": true
-  },
-  "farm_and_charm:recipes/beetroot_bag": {
-    "criteria": {
-      "has_beetroots": "2026-12-20 22:13:51 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/emerald_block": {
-    "criteria": {
-      "has_emerald": "2026-12-20 21:56:47 +0000"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/building_blocks/beetroot_crate": {
-    "criteria": {
-      "has_beetroot": "2026-12-20 22:13:51 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/food/cooked_porkchop_from_campfire_cooking": {
-    "criteria": {
-      "has_porkchop": "2026-12-20 21:55:17 +0000"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/cooking/pumpkin_soup": {
-    "criteria": {
-      "has_any_ingredient": "2026-12-20 21:55:17 +0000"
     },
     "done": true
   },
@@ -2786,45 +2828,9 @@
     },
     "done": true
   },
-  "braziliandelight:recipes/food/minas_cheese_from_slices": {
-    "criteria": {
-      "has_ingredients": "2026-12-20 21:36:20 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/coast_armor_trim_smithing_template_smithing_trim": {
-    "criteria": {
-      "has_smithing_trim_template": "2026-12-20 21:56:49 +0000"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/cooking/apple_cider": {
-    "criteria": {
-      "has_apple": "2026-12-20 21:45:58 +0000"
-    },
-    "done": true
-  },
   "minecraft:recipes/redstone/acacia_door": {
     "criteria": {
       "has_planks": "2026-12-20 21:53:00 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/white_carpet": {
-    "criteria": {
-      "has_white_wool": "2026-12-20 21:55:06 +0000"
-    },
-    "done": true
-  },
-  "braziliandelight:recipes/misc/coxinha_smelting": {
-    "criteria": {
-      "has_ingredients": "2026-12-20 21:36:29 +0000"
-    },
-    "done": true
-  },
-  "farmersdelight:recipes/food/bread_from_smoking": {
-    "criteria": {
-      "has_dough": "2026-12-20 21:36:17 +0000"
     },
     "done": true
   },
@@ -2834,27 +2840,33 @@
     },
     "done": true
   },
-  "braziliandelight:lemon_item": {
-    "criteria": {
-      "has_item.braziliandelight.lemon": "2026-12-20 21:30:10 +0000"
-    },
-    "done": true
-  },
-  "braziliandelight:recipes/misc/coxinha_smoking": {
-    "criteria": {
-      "has_ingredients": "2026-12-20 21:36:29 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/food/cooked_porkchop": {
-    "criteria": {
-      "has_porkchop": "2026-12-20 21:55:17 +0000"
-    },
-    "done": true
-  },
   "minecraft:recipes/decorations/acacia_sign": {
     "criteria": {
       "has_planks": "2026-12-20 21:53:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/acacia_fence": {
+    "criteria": {
+      "has_planks": "2026-12-20 21:53:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_mutton_from_smoking": {
+    "criteria": {
+      "has_mutton": "2026-12-20 21:55:06 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/painting": {
+    "criteria": {
+      "has_wool": "2026-12-20 21:55:06 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/white_carpet": {
+    "criteria": {
+      "has_white_wool": "2026-12-20 21:55:06 +0000"
     },
     "done": true
   },
@@ -2864,45 +2876,9 @@
     },
     "done": true
   },
-  "farmersdelight:recipes/cooking/dumplings": {
-    "criteria": {
-      "has_any_ingredient": "2026-12-20 21:36:17 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/red_dye_from_beetroot": {
-    "criteria": {
-      "has_beetroot": "2026-12-20 22:13:51 +0000"
-    },
-    "done": true
-  },
   "minecraft:recipes/decorations/white_banner": {
     "criteria": {
       "has_white_wool": "2026-12-20 21:55:06 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/food/cooked_chicken_from_smoking": {
-    "criteria": {
-      "has_chicken": "2026-12-20 21:36:08 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/misc/coast_armor_trim_smithing_template": {
-    "criteria": {
-      "has_coast_armor_trim_smithing_template": "2026-12-20 21:56:49 +0000"
-    },
-    "done": true
-  },
-  "moredelight:recipes/cooking/cooked_rice_with_chicken_cuts": {
-    "criteria": {
-      "has_any_ingredient": "2026-12-20 21:36:08 +0000"
-    },
-    "done": true
-  },
-  "moredelight:recipes/cooking/diced_potatoes_with_porkchop": {
-    "criteria": {
-      "has_any_ingredient": "2026-12-20 21:55:17 +0000"
     },
     "done": true
   },
@@ -2918,15 +2894,39 @@
     },
     "done": true
   },
-  "minecraft:recipes/decorations/acacia_fence": {
+  "moredelight:recipes/cooking/cooked_rice_with_porkchop": {
     "criteria": {
-      "has_planks": "2026-12-20 21:53:00 +0000"
+      "has_any_ingredient": "2026-12-20 21:55:17 +0000"
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/acacia_wood": {
+  "farmersdelight:recipes/cooking/noodle_soup": {
     "criteria": {
-      "has_log": "2026-12-20 21:52:44 +0000"
+      "has_any_ingredient": "2026-12-20 21:55:17 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_porkchop_from_campfire_cooking": {
+    "criteria": {
+      "has_porkchop": "2026-12-20 21:55:17 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/pumpkin_soup": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-20 21:55:17 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_porkchop": {
+    "criteria": {
+      "has_porkchop": "2026-12-20 21:55:17 +0000"
+    },
+    "done": true
+  },
+  "moredelight:recipes/cooking/diced_potatoes_with_porkchop": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-20 21:55:17 +0000"
     },
     "done": true
   },
@@ -2936,33 +2936,51 @@
     },
     "done": true
   },
-  "farmersdelight:recipes/cooking/beetroot_soup": {
+  "minecraft:recipes/building_blocks/emerald_block": {
+    "criteria": {
+      "has_emerald": "2026-12-20 21:56:47 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/coast_armor_trim_smithing_template_smithing_trim": {
+    "criteria": {
+      "has_smithing_trim_template": "2026-12-20 21:56:49 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/coast_armor_trim_smithing_template": {
+    "criteria": {
+      "has_coast_armor_trim_smithing_template": "2026-12-20 21:56:49 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/beetroot_soup": {
     "criteria": {
       "has_beetroot": "2026-12-20 22:13:51 +0000"
     },
     "done": true
   },
-  "minecraft:recipes/decorations/white_bed": {
+  "farm_and_charm:recipes/beetroot_bag": {
     "criteria": {
-      "has_the_recipe": "2026-12-20 21:40:33 +0000"
+      "has_beetroots": "2026-12-20 22:13:51 +0000"
     },
     "done": true
   },
-  "minecraft:husbandry/balanced_diet": {
+  "farmersdelight:recipes/building_blocks/beetroot_crate": {
     "criteria": {
-      "bread": "2026-12-20 21:39:19 +0000"
-    },
-    "done": false
-  },
-  "braziliandelight:coxinha_craft": {
-    "criteria": {
-      "has_item.braziliandelight.coxinha": "2026-12-20 21:39:06 +0000"
+      "has_beetroot": "2026-12-20 22:13:51 +0000"
     },
     "done": true
   },
-  "braziliandelight:recipes/misc/coxinha_campfire": {
+  "minecraft:recipes/misc/red_dye_from_beetroot": {
     "criteria": {
-      "has_ingredients": "2026-12-20 21:36:29 +0000"
+      "has_beetroot": "2026-12-20 22:13:51 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/beetroot_soup": {
+    "criteria": {
+      "has_beetroot": "2026-12-20 22:13:51 +0000"
     },
     "done": true
   },
@@ -2972,21 +2990,9 @@
     },
     "done": true
   },
-  "braziliandelight:recipes/food/minas_cheese_on_a_stick": {
+  "minecraft:recipes/decorations/red_glazed_terracotta": {
     "criteria": {
-      "has_ingredients": "2026-12-20 21:45:50 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/building_blocks/acacia_planks": {
-    "criteria": {
-      "has_log": "2026-12-20 21:52:44 +0000"
-    },
-    "done": true
-  },
-  "moredelight:recipes/cooking/creamy_pasta_with_chicken_cuts": {
-    "criteria": {
-      "has_any_ingredient": "2026-12-20 21:36:08 +0000"
+      "has_red_terracotta": "2026-12-20 22:56:04 +0000"
     },
     "done": true
   },
