@@ -57,3 +57,35 @@
 [01:31:32] [Server thread/INFO]: [voicechat] Sent secret to AkiraTheW1ld
 [01:31:32] [Server thread/INFO]: Receiving client config
 [01:36:50] [Server thread/INFO]: AkiraTheW1ld drowned
+[01:57:14] [Server thread/INFO]: cr_yuy lost connection: Disconnected
+[01:57:14] [Server thread/INFO]: cr_yuy left the game
+[01:57:14] [Server thread/INFO]: [voicechat] Disconnecting client cr_yuy
+[01:57:49] [Server thread/INFO]: AkiraTheW1ld lost connection: Timed out
+[01:57:49] [Server thread/INFO]: AkiraTheW1ld left the game
+[01:57:49] [Server thread/INFO]: [voicechat] Disconnecting client AkiraTheW1ld
+[02:04:54] [Server thread/INFO]: AkiraTheW1ld[/127.237.177.110:46133] logged in with entity id 65036 at (-24.92479946792164, 104.0, 45.17914618273315)
+[02:04:54] [Server thread/INFO]: Sending server config values to client
+[02:04:54] [Server thread/INFO]: AkiraTheW1ld joined the game
+[02:04:54] [Server thread/INFO]: [voicechat] Received secret request of AkiraTheW1ld (20)
+[02:04:54] [Server thread/INFO]: [voicechat] Sent secret to AkiraTheW1ld
+[02:04:55] [Server thread/INFO]: Receiving client config
+[02:07:45] [Server thread/INFO]: AkiraTheW1ld lost connection: Disconnected
+[02:07:45] [Server thread/INFO]: AkiraTheW1ld left the game
+[02:07:45] [Server thread/INFO]: [voicechat] Disconnecting client AkiraTheW1ld
+[02:07:55] [Server thread/INFO]: Unknown or incomplete command, see below for error
+[02:07:55] [Server thread/INFO]: stopstop<--[HERE]
+[02:08:10] [Server thread/INFO]: Unknown or incomplete command, see below for error
+[02:08:10] [Server thread/INFO]: stopstop<--[HERE]
+[02:08:36] [Server thread/INFO]: Stopping the server
+[02:08:36] [Server thread/INFO]: Stopping server
+[02:08:36] [Server thread/INFO]: Saving players
+[02:08:36] [Server thread/INFO]: Saving worlds
+[02:08:36] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[02:08:36] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[02:08:36] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/deeperdarker:otherside
+[02:08:36] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[02:08:36] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[02:08:36] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[02:08:36] [Server thread/INFO]: ThreadedAnvilChunkStorage (otherside): All chunks are saved
+[02:08:36] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[02:08:36] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved

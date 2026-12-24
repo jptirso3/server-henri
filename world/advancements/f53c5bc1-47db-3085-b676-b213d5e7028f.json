@@ -1926,6 +1926,18 @@
     },
     "done": true
   },
+  "farmersdelight:recipes/food/grilled_salmon": {
+    "criteria": {
+      "has_salmon": "2026-12-24 01:52:34 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/fish_stew": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-24 01:52:34 +0000"
+    },
+    "done": true
+  },
   "vinery:main/budding_grapes": {
     "criteria": {
       "has_the_items": "2026-12-24 01:30:10 +0000"
@@ -1941,6 +1953,12 @@
   "minecraft:recipes/misc/pink_dye_from_pink_tulip": {
     "criteria": {
       "has_pink_tulip": "2026-12-24 01:43:38 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_salmon": {
+    "criteria": {
+      "has_salmon": "2026-12-24 01:52:34 +0000"
     },
     "done": true
   },
@@ -1976,6 +1994,12 @@
     },
     "done": true
   },
+  "farmersdelight:main/plant_all_crops": {
+    "criteria": {
+      "sugar_cane": "2026-12-24 01:52:17 +0000"
+    },
+    "done": false
+  },
   "bakery:recipes/dough": {
     "criteria": {
       "has_sugar": "2026-12-24 01:24:39 +0000"
@@ -2000,6 +2024,12 @@
     },
     "done": true
   },
+  "minecraft:recipes/food/cooked_salmon_from_smoking": {
+    "criteria": {
+      "has_salmon": "2026-12-24 01:52:34 +0000"
+    },
+    "done": true
+  },
   "vinery:main/wine_somelier": {
     "criteria": {
       "has_kelp_cider": "2026-12-24 01:23:22 +0000"
@@ -2015,6 +2045,12 @@
   "minecraft:recipes/misc/red_dye_from_beetroot": {
     "criteria": {
       "has_beetroot": "2026-12-24 01:37:23 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_salmon_from_campfire_cooking": {
+    "criteria": {
+      "has_salmon": "2026-12-24 01:52:34 +0000"
     },
     "done": true
   },
