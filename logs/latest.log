@@ -23,3 +23,25 @@
 [00:46:40] [Server thread/INFO]: [voicechat] Received secret request of AkiraTheW1ld (20)
 [00:46:40] [Server thread/INFO]: [voicechat] Sent secret to AkiraTheW1ld
 [00:46:40] [Server thread/INFO]: Receiving client config
+[00:57:43] [Server thread/INFO]: Cap1vara burned to death
+[00:58:21] [Server thread/INFO]: Cap1vara lost connection: Disconnected
+[00:58:21] [Server thread/INFO]: Cap1vara left the game
+[00:58:21] [Server thread/INFO]: [voicechat] Disconnecting client Cap1vara
+[00:59:43] [Server thread/INFO]: AkiraTheW1ld has made the advancement [Hot Stuff]
+[01:00:11] [Server thread/INFO]: AkiraTheW1ld lost connection: Timed out
+[01:00:11] [Server thread/INFO]: AkiraTheW1ld left the game
+[01:00:11] [Server thread/INFO]: [voicechat] Disconnecting client AkiraTheW1ld
+[01:05:28] [Server thread/INFO]: AkiraTheW1ld[/127.138.57.101:37145] logged in with entity id 46215 at (-156.86481385195881, 64.0, -251.4573750721777)
+[01:05:28] [Server thread/INFO]: Sending server config values to client
+[01:05:28] [Server thread/INFO]: AkiraTheW1ld joined the game
+[01:05:29] [Server thread/INFO]: [voicechat] Received secret request of AkiraTheW1ld (20)
+[01:05:29] [Server thread/INFO]: [voicechat] Sent secret to AkiraTheW1ld
+[01:05:29] [Server thread/INFO]: Receiving client config
+[01:13:16] [Server thread/INFO]: cr_yuy[/127.232.233.92:46455] logged in with entity id 48519 at (15.403367257402254, 78.41999998688698, -18.606644443912675)
+[01:13:16] [Server thread/INFO]: Sending server config values to client
+[01:13:16] [Server thread/INFO]: cr_yuy joined the game
+[01:13:18] [Server thread/INFO]: [voicechat] Received secret request of cr_yuy (20)
+[01:13:18] [Server thread/INFO]: [voicechat] Sent secret to cr_yuy
+[01:13:19] [Server thread/INFO]: Receiving client config
+[01:18:22] [Server thread/INFO]: AkiraTheW1ld drowned
+[01:20:55] [Server thread/INFO]: AkiraTheW1ld drowned
