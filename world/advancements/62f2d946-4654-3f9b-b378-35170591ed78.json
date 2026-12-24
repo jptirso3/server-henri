@@ -19,21 +19,36 @@
   },
   "minecraft:adventure/adventuring_time": {
     "criteria": {
-      "minecraft:flower_forest": "2026-12-17 15:05:40 +0000",
-      "minecraft:beach": "2026-12-15 00:44:07 +0000",
+      "minecraft:cold_ocean": "2026-12-23 23:06:24 +0000",
+      "minecraft:old_growth_pine_taiga": "2026-12-23 23:04:26 +0000",
+      "minecraft:mushroom_fields": "2026-12-23 23:07:25 +0000",
       "minecraft:forest": "2026-12-15 00:44:30 +0000",
-      "minecraft:mangrove_swamp": "2026-12-15 21:10:01 +0000",
-      "minecraft:river": "2026-12-15 00:43:42 +0000",
-      "minecraft:snowy_plains": "2026-12-17 15:23:41 +0000",
-      "minecraft:dripstone_caves": "2026-12-15 20:46:13 +0000",
+      "minecraft:taiga": "2026-12-23 23:02:24 +0000",
+      "minecraft:deep_ocean": "2026-12-23 23:06:46 +0000",
+      "minecraft:deep_cold_ocean": "2026-12-23 23:06:34 +0000",
+      "minecraft:frozen_ocean": "2026-12-23 23:34:28 +0000",
+      "minecraft:frozen_river": "2026-12-23 23:30:16 +0000",
       "minecraft:jungle": "2026-12-15 21:05:08 +0000",
       "minecraft:ocean": "2026-12-17 15:30:43 +0000",
       "minecraft:sunflower_plains": "2026-12-15 14:05:23 +0000",
-      "minecraft:swamp": "2026-12-15 21:02:42 +0000",
       "minecraft:birch_forest": "2026-12-15 21:04:43 +0000",
       "minecraft:windswept_hills": "2026-12-15 00:39:43 +0000",
-      "minecraft:savanna": "2026-12-15 20:45:33 +0000",
+      "minecraft:old_growth_spruce_taiga": "2026-12-23 23:02:21 +0000",
+      "minecraft:snowy_beach": "2026-12-23 23:34:21 +0000",
       "minecraft:windswept_savanna": "2026-12-17 15:31:32 +0000",
+      "minecraft:flower_forest": "2026-12-17 15:05:40 +0000",
+      "minecraft:beach": "2026-12-15 00:44:07 +0000",
+      "minecraft:dark_forest": "2026-12-23 23:00:21 +0000",
+      "minecraft:mangrove_swamp": "2026-12-15 21:10:01 +0000",
+      "minecraft:sparse_jungle": "2026-12-23 22:55:11 +0000",
+      "minecraft:river": "2026-12-15 00:43:42 +0000",
+      "minecraft:lukewarm_ocean": "2026-12-23 22:54:19 +0000",
+      "minecraft:snowy_plains": "2026-12-17 15:23:41 +0000",
+      "minecraft:dripstone_caves": "2026-12-15 20:46:13 +0000",
+      "minecraft:snowy_taiga": "2026-12-23 23:30:18 +0000",
+      "minecraft:swamp": "2026-12-15 21:02:42 +0000",
+      "minecraft:meadow": "2026-12-23 22:59:55 +0000",
+      "minecraft:savanna": "2026-12-15 20:45:33 +0000",
       "minecraft:plains": "2026-12-15 00:39:55 +0000"
     },
     "done": false
@@ -3528,6 +3543,144 @@
   "minecraft:recipes/redstone/dispenser": {
     "criteria": {
       "has_bow": "2026-12-23 21:17:00 +0000"
+    },
+    "done": true
+  },
+  "farm_and_charm:recipes/lettuce_from_bag": {
+    "criteria": {
+      "has_item": "2026-12-23 22:59:01 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/spruce_chest_boat": {
+    "criteria": {
+      "has_boat": "2026-12-23 23:06:03 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/jungle_chest_boat": {
+    "criteria": {
+      "has_boat": "2026-12-23 23:06:03 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/acacia_chest_boat": {
+    "criteria": {
+      "has_boat": "2026-12-23 23:06:03 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/mangrove_chest_boat": {
+    "criteria": {
+      "has_boat": "2026-12-23 23:06:03 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/oak_chest_boat": {
+    "criteria": {
+      "has_boat": "2026-12-23 23:06:03 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/cherry_chest_boat": {
+    "criteria": {
+      "has_boat": "2026-12-23 23:06:03 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/birch_chest_boat": {
+    "criteria": {
+      "has_boat": "2026-12-23 23:06:03 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/dark_oak_chest_boat": {
+    "criteria": {
+      "has_boat": "2026-12-23 23:06:03 +0000"
+    },
+    "done": true
+  },
+  "deeperdarker:recipes/transportation/bloom_chest_boat": {
+    "criteria": {
+      "has_boat": "2026-12-23 23:06:03 +0000"
+    },
+    "done": true
+  },
+  "deeperdarker:recipes/transportation/echo_chest_boat": {
+    "criteria": {
+      "has_boat": "2026-12-23 23:06:03 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/bamboo_chest_raft": {
+    "criteria": {
+      "has_boat": "2026-12-23 23:06:03 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/misc/cooked_corn_smoking": {
+    "criteria": {
+      "has_ingredients": "2026-12-23 23:27:36 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/rabbit_stew": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-23 23:38:42 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/misc/cooked_corn_campfire": {
+    "criteria": {
+      "has_ingredients": "2026-12-23 23:27:35 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_rabbit": {
+    "criteria": {
+      "has_rabbit": "2026-12-23 23:38:42 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_rabbit_from_smoking": {
+    "criteria": {
+      "has_rabbit": "2026-12-23 23:38:42 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/misc/cooked_corn_smelting": {
+    "criteria": {
+      "has_ingredients": "2026-12-23 23:27:35 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cooked_rabbit_from_campfire_cooking": {
+    "criteria": {
+      "has_rabbit": "2026-12-23 23:38:42 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/misc/kernels": {
+    "criteria": {
+      "has_ingredients": "2026-12-23 23:27:36 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:recipes/building_blocks/corn_crate_from_materials": {
+    "criteria": {
+      "has_ingredients": "2026-12-23 23:27:36 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:farmersdelight/recipes/cooking/buttered_corn_cooking_pot": {
+    "criteria": {
+      "has_ingredients": "2026-12-23 23:27:35 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:corn_crop": {
+    "criteria": {
+      "has_item.braziliandelight.corn": "2026-12-23 23:27:35 +0000"
     },
     "done": true
   },
