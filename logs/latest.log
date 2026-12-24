@@ -8,3 +8,18 @@
 [00:18:26] [Server thread/INFO]: [voicechat] Received secret request of AkiraTheW1ld (20)
 [00:18:26] [Server thread/INFO]: [voicechat] Sent secret to AkiraTheW1ld
 [00:18:26] [Server thread/INFO]: Receiving client config
+[00:24:11] [Server thread/INFO]: Cap1vara[/127.236.181.243:59311] logged in with entity id 31355 at (723.4682402875337, -41.0, -1546.2685933548103)
+[00:24:11] [Server thread/INFO]: Sending server config values to client
+[00:24:11] [Server thread/INFO]: Cap1vara joined the game
+[00:24:12] [Server thread/INFO]: [voicechat] Received secret request of Cap1vara (20)
+[00:24:12] [Server thread/INFO]: [voicechat] Sent secret to Cap1vara
+[00:24:12] [Server thread/INFO]: Receiving client config
+[00:31:32] [Server thread/INFO]: AkiraTheW1ld lost connection: Disconnected
+[00:31:32] [Server thread/INFO]: AkiraTheW1ld left the game
+[00:31:32] [Server thread/INFO]: [voicechat] Disconnecting client AkiraTheW1ld
+[00:46:40] [Server thread/INFO]: AkiraTheW1ld[/127.190.137.197:50597] logged in with entity id 40530 at (279.69999998807907, 61.0, -132.48063438181987)
+[00:46:40] [Server thread/INFO]: Sending server config values to client
+[00:46:40] [Server thread/INFO]: AkiraTheW1ld joined the game
+[00:46:40] [Server thread/INFO]: [voicechat] Received secret request of AkiraTheW1ld (20)
+[00:46:40] [Server thread/INFO]: [voicechat] Sent secret to AkiraTheW1ld
+[00:46:40] [Server thread/INFO]: Receiving client config

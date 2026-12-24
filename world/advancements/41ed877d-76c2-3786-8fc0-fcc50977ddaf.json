@@ -26,6 +26,7 @@
       "minecraft:sparse_jungle": "2026-12-15 19:56:45 +0000",
       "minecraft:river": "2026-12-15 02:27:23 +0000",
       "minecraft:lukewarm_ocean": "2026-12-15 19:57:39 +0000",
+      "minecraft:old_growth_birch_forest": "2026-12-24 00:48:18 +0000",
       "minecraft:jungle": "2026-12-15 19:57:48 +0000",
       "minecraft:ocean": "2026-12-15 20:37:19 +0000",
       "minecraft:sunflower_plains": "2026-12-15 19:23:14 +0000",
@@ -2942,6 +2943,18 @@
   "farmersdelight:recipes/cooking/apple_cider": {
     "criteria": {
       "has_apple": "2026-12-24 00:14:15 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/fletching_table": {
+    "criteria": {
+      "has_flint": "2026-12-24 00:49:36 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/flint_and_steel": {
+    "criteria": {
+      "has_flint": "2026-12-24 00:49:36 +0000"
     },
     "done": true
   },

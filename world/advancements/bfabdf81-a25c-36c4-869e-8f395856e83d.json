@@ -3834,5 +3834,11 @@
     },
     "done": true
   },
+  "minecraft:recipes/misc/raw_iron": {
+    "criteria": {
+      "has_raw_iron_block": "2026-12-24 00:30:32 +0000"
+    },
+    "done": true
+  },
   "DataVersion": 3955
 }
