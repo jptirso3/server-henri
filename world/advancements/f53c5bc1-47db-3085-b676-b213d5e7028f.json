@@ -19,10 +19,13 @@
   },
   "minecraft:adventure/adventuring_time": {
     "criteria": {
+      "minecraft:flower_forest": "2026-12-24 01:38:31 +0000",
       "minecraft:beach": "2026-12-08 00:51:17 +0000",
+      "minecraft:sunflower_plains": "2026-12-24 01:29:47 +0000",
       "minecraft:river": "2026-12-08 00:46:06 +0000",
       "minecraft:windswept_hills": "2026-12-08 00:29:51 +0000",
       "minecraft:savanna": "2026-12-08 00:37:56 +0000",
+      "minecraft:windswept_savanna": "2026-12-24 01:49:02 +0000",
       "minecraft:plains": "2026-12-08 00:36:00 +0000"
     },
     "done": false
@@ -526,7 +529,8 @@
   },
   "minecraft:husbandry/balanced_diet": {
     "criteria": {
-      "bread": "2026-12-08 00:41:18 +0000"
+      "bread": "2026-12-08 00:41:18 +0000",
+      "cooked_beef": "2026-12-24 01:44:08 +0000"
     },
     "done": false
   },
@@ -1922,11 +1926,163 @@
     },
     "done": true
   },
+  "vinery:main/budding_grapes": {
+    "criteria": {
+      "has_the_items": "2026-12-24 01:30:10 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/beetroot_soup": {
+    "criteria": {
+      "has_beetroot": "2026-12-24 01:37:23 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/pink_dye_from_pink_tulip": {
+    "criteria": {
+      "has_pink_tulip": "2026-12-24 01:43:38 +0000"
+    },
+    "done": true
+  },
+  "farm_and_charm:recipes/beetroot_bag": {
+    "criteria": {
+      "has_beetroots": "2026-12-24 01:37:23 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/building_blocks/beetroot_crate": {
+    "criteria": {
+      "has_beetroot": "2026-12-24 01:37:23 +0000"
+    },
+    "done": true
+  },
+  "bakery:main/get_everything": {
+    "criteria": {
+      "bakery:sweetberry_jam": "2026-12-24 01:25:41 +0000",
+      "bakery:strawberry_jam": "2026-12-24 01:25:28 +0000"
+    },
+    "done": false
+  },
+  "bakery:main/get_all_jams": {
+    "criteria": {
+      "bakery:sweetberry_jam": "2026-12-24 01:25:41 +0000",
+      "bakery:strawberry_jam": "2026-12-24 01:25:28 +0000"
+    },
+    "done": false
+  },
+  "bakery:recipes/sweet_dough": {
+    "criteria": {
+      "has_sugar": "2026-12-24 01:24:39 +0000"
+    },
+    "done": true
+  },
+  "bakery:recipes/dough": {
+    "criteria": {
+      "has_sugar": "2026-12-24 01:24:39 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/magenta_dye_from_allium": {
+    "criteria": {
+      "has_allium": "2026-12-24 01:45:56 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/light_gray_dye_from_white_tulip": {
+    "criteria": {
+      "has_white_tulip": "2026-12-24 01:42:54 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/light_gray_dye_from_azure_bluet": {
+    "criteria": {
+      "has_azure_bluet": "2026-12-24 01:38:00 +0000"
+    },
+    "done": true
+  },
+  "vinery:main/wine_somelier": {
+    "criteria": {
+      "has_kelp_cider": "2026-12-24 01:23:22 +0000"
+    },
+    "done": false
+  },
+  "farm_and_charm:recipes/lettuce_bag": {
+    "criteria": {
+      "has_lettuce": "2026-12-24 01:38:20 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/red_dye_from_beetroot": {
+    "criteria": {
+      "has_beetroot": "2026-12-24 01:37:23 +0000"
+    },
+    "done": true
+  },
+  "bakery:recipes/cake_dough": {
+    "criteria": {
+      "has_sugar": "2026-12-24 01:24:39 +0000"
+    },
+    "done": true
+  },
+  "farm_and_charm:recipes/oat_ball": {
+    "criteria": {
+      "has_oat": "2026-12-24 01:23:52 +0000"
+    },
+    "done": true
+  },
   "farm_and_charm:main/make_everything": {
     "criteria": {
       "farm_and_charm:oat_pancake": "2026-12-24 01:18:42 +0000"
     },
     "done": false
+  },
+  "minecraft:recipes/misc/yellow_dye_from_sunflower": {
+    "criteria": {
+      "has_sunflower": "2026-12-24 01:33:48 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/ratatouille": {
+    "criteria": {
+      "has_any_ingredient": "2026-12-24 01:37:23 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/blue_dye_from_cornflower": {
+    "criteria": {
+      "has_cornflower": "2026-12-24 01:38:01 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:recipes/cooking/beetroot_soup": {
+    "criteria": {
+      "has_beetroot": "2026-12-24 01:37:23 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/red_dye_from_tulip": {
+    "criteria": {
+      "has_red_flower": "2026-12-24 01:43:09 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/orange_dye_from_orange_tulip": {
+    "criteria": {
+      "has_orange_tulip": "2026-12-24 01:43:01 +0000"
+    },
+    "done": true
+  },
+  "braziliandelight:farmersdelight/recipes/cooking/condensed_milk_cooking_pot": {
+    "criteria": {
+      "has_ingredients": "2026-12-24 01:24:39 +0000"
+    },
+    "done": true
+  },
+  "vinery:main/the_noble_drop": {
+    "criteria": {
+      "have_any_wine": "2026-12-24 01:23:22 +0000"
+    },
+    "done": true
   },
   "farm_and_charm:main/roast_everything": {
     "criteria": {

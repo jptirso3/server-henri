@@ -372,7 +372,8 @@
       "minecraft:skeleton": "2026-12-15 13:49:15 +0000",
       "minecraft:spider": "2026-12-15 13:27:57 +0000",
       "minecraft:zombie": "2026-12-15 02:00:03 +0000",
-      "minecraft:creeper": "2026-12-15 02:23:31 +0000"
+      "minecraft:creeper": "2026-12-15 02:23:31 +0000",
+      "minecraft:zombie_villager": "2026-12-24 01:34:48 +0000"
     },
     "done": false
   },
@@ -3048,17 +3049,17 @@
     },
     "done": true
   },
-  "minecraft:recipes/food/baked_potato_from_campfire_cooking": {
-    "criteria": {
-      "has_potato": "2026-12-24 01:11:59 +0000"
-    },
-    "done": true
-  },
   "minecraft:husbandry/whole_pack": {
     "criteria": {
       "minecraft:woods": "2026-12-24 01:07:34 +0000"
     },
     "done": false
+  },
+  "minecraft:recipes/food/baked_potato_from_campfire_cooking": {
+    "criteria": {
+      "has_potato": "2026-12-24 01:11:59 +0000"
+    },
+    "done": true
   },
   "minecraft:recipes/food/baked_potato": {
     "criteria": {
@@ -3083,6 +3084,24 @@
       "has_potato": "2026-12-24 01:11:59 +0000"
     },
     "done": true
+  },
+  "minecraft:recipes/decorations/soul_torch": {
+    "criteria": {
+      "has_soul_sand": "2026-12-24 01:21:56 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/soul_campfire": {
+    "criteria": {
+      "has_soul_sand": "2026-12-24 01:21:56 +0000"
+    },
+    "done": true
+  },
+  "farmersdelight:main/plant_all_crops": {
+    "criteria": {
+      "kelp": "2026-12-24 01:31:53 +0000"
+    },
+    "done": false
   },
   "DataVersion": 3955
 }
